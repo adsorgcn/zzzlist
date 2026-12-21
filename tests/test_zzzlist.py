@@ -97,9 +97,23 @@ class TestZzzlistEngines(unittest.TestCase):
         self.assertEqual(zj.verify_homepage_backlink(hid_1x1_img)["code"], "empty_anchor_rejected")
 
     def test_ssrf_guard(self):
-        for ip in ("127.0.0.1", "10.0.0.8", "192.168.0.1", "169.254.169.254", "100.99.154.5", "::1"):
-            self.assertFalse(psr.is_public_ip(ip))
+        blocked = (
+            "127.0.0.1",
+            "10.0.0.8",
+            "192.168.0.1",
+            "169.254.169.254",
+            "100.99.154.5",
+            "::1",
+            "::ffff:127.0.0.1",
+            "::ffff:10.0.0.8",
+            "::ffff:169.254.169.254",
+            "::ffff:100.99.154.5",
+            "2002:7f00:1::",
+        )
+        for ip in blocked:
+            self.assertFalse(psr.is_public_ip(ip), f"Expected {ip} to be blocked")
         self.assertTrue(psr.is_public_ip("1.1.1.1"))
+        self.assertTrue(psr.is_public_ip("2606:4700:4700::1111"))
 
 
 if __name__ == "__main__":

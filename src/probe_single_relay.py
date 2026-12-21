@@ -29,8 +29,17 @@ CGNAT_NET = ipaddress.ip_network("100.64.0.0/10")
 
 def is_public_ip(ip_str: str) -> bool:
     ip = ipaddress.ip_address(ip_str)
+    if isinstance(ip, ipaddress.IPv6Address):
+        if ip.ipv4_mapped is not None:
+            ip = ip.ipv4_mapped
+        elif ip.sixtofour is not None:
+            ip = ip.sixtofour
+        elif ip.teredo is not None:
+            srv_ip, cli_ip = ip.teredo
+            return is_public_ip(str(srv_ip)) and is_public_ip(str(cli_ip))
     if (
-        ip.is_private
+        not ip.is_global
+        or ip.is_private
         or ip.is_loopback
         or ip.is_link_local
         or ip.is_multicast
