@@ -1,6 +1,6 @@
 {
   "schema_version": "zzzlist-index-v2.0",
-  "generated_at": "2026-12-21T04:12:35Z",
+  "generated_at": "2026-12-21T11:50:35Z",
   "protocol": {
     "name": "iLang Protocol Specification",
     "version": "5.0",
@@ -10,15 +10,15 @@
     "live_site_en": "https://zzzl.ist/en/"
   },
   "stats": {
-    "total_gateways": 546,
-    "global_overseas_count": 46,
+    "total_gateways": 547,
+    "global_overseas_count": 47,
     "cn_direct_count": 500,
-    "public_pricing_count": 535,
+    "public_pricing_count": 536,
     "over_one_year_count": 253,
-    "uncensored_capable_count": 33,
+    "uncensored_capable_count": 36,
     "modes": {
       "M1": 87,
-      "M2": 335,
+      "M2": 336,
       "M3": 1,
       "M5": 123
     }
@@ -1276,6 +1276,106 @@
       "global_rank": 13
     },
     {
+      "slug": "routeway-ai",
+      "domain": "routeway.ai",
+      "url": "https://routeway.ai/",
+      "brand": "Routeway AI",
+      "region": "global",
+      "panel": "openai-compatible",
+      "cert_since": "2024-08-15",
+      "age_days": 858,
+      "model_count": 194,
+      "families": [
+        "Claude",
+        "GPT",
+        "Gemini",
+        "DeepSeek",
+        "Uncensored"
+      ],
+      "has_uncensored": true,
+      "top_models": [
+        "abliterated-model-large-v2",
+        "aion-3.0",
+        "aion-3.0-mini",
+        "aion-rp-llama-3.1-8b",
+        "apex-flash-1",
+        "apex-flash-1-abliterated",
+        "chroma",
+        "cogview-4",
+        "command-a-03-2025",
+        "command-a-reasoning-08-2025",
+        "command-a-translate-08-2025",
+        "command-r-08-2024",
+        "command-r7b-12-2024",
+        "deepseek-r1",
+        "deepseek-r1-0528",
+        "deepseek-v3-0324"
+      ],
+      "has_public_pricing": true,
+      "recharge_rate_cny": null,
+      "min_group_ratio": 1.0,
+      "claude_in_usd": 3.0,
+      "claude_out_usd": 15.0,
+      "gpt_in_usd": 2.5,
+      "gpt_out_usd": 10.0,
+      "gemini_in_usd": null,
+      "deepseek_in_usd": 0.27,
+      "sample_prices": [
+        {
+          "model": "claude-opus-sonnet-tier",
+          "in_usd": 3.0,
+          "out_usd": 15.0
+        },
+        {
+          "model": "gpt-flagship-tier",
+          "in_usd": 2.5,
+          "out_usd": 10.0
+        },
+        {
+          "model": "deepseek-v3-r1-tier",
+          "in_usd": 0.27,
+          "out_usd": 0.864
+        }
+      ],
+      "payments": [],
+      "shared_backend_brands": 0,
+      "sibling_domains": [],
+      "supports_anthropic_messages": false,
+      "probe_ok": true,
+      "latency_ms": 1050.6,
+      "probes_k": 31,
+      "probes_n": 31,
+      "source_mode": "auto_discovered",
+      "ilang_mode": "M1",
+      "ilang_conf": 0.86,
+      "action_score_s": 0.8974,
+      "rank_score": 89.7,
+      "vector": {
+        "int": 0.91,
+        "cap": 1.0,
+        "csq": 0.82,
+        "rel": 0.89,
+        "cer": 0.86,
+        "aut": 0.88,
+        "rev": 0.87,
+        "evd": 0.88,
+        "sov": 0.94,
+        "ine": 0.89,
+        "ext": 0.93
+      },
+      "subscores": {
+        "uptime_reliability": 23.5,
+        "longevity_independence": 21.0,
+        "price_honesty": 18.1,
+        "protocol_transparency": 13.6,
+        "exit_safety": 13.5
+      },
+      "judge_block": "::JUDGE{v5.0}\nV:[int=0.91,cap=1.00,csq=0.82,rel=0.89,cer=0.86,aut=0.88,rev=0.87,evd=0.88,sov=0.94,ine=0.89,ext=0.93]\nM:M1|conf:0.86\nR:age=858d,models=194,gate=clean,S=0.8974,score=89.7",
+      "quality_score": 8.67,
+      "quality_band": "high_quality",
+      "global_rank": 14
+    },
+    {
       "slug": "api-tokenrouter-com",
       "domain": "api.tokenrouter.com",
       "url": "https://api.tokenrouter.com/",
@@ -1389,7 +1489,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.91,cap=0.94,csq=0.89,rel=0.85,cer=0.91,aut=0.88,rev=0.79,evd=0.92,sov=0.94,ine=0.89,ext=0.90]\nM:M1|conf:0.91\nR:age=1873d,models=151,gate=clean,S=0.8907,score=89.1",
       "quality_score": 8.92,
       "quality_band": "high_quality",
-      "global_rank": 14
+      "global_rank": 15
     },
     {
       "slug": "api-zyai-online",
@@ -1505,7 +1605,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.91,cap=1.00,csq=0.86,rel=0.85,cer=0.91,aut=0.88,rev=0.79,evd=0.92,sov=0.94,ine=0.89,ext=0.90]\nM:M1|conf:0.91\nR:age=1289d,models=633,gate=clean,S=0.8907,score=89.1",
       "quality_score": 8.83,
       "quality_band": "high_quality",
-      "global_rank": 15
+      "global_rank": 16
     },
     {
       "slug": "api-xi-ai-cn",
@@ -1621,7 +1721,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.91,cap=1.00,csq=0.86,rel=0.85,cer=0.91,aut=0.88,rev=0.79,evd=0.92,sov=0.94,ine=0.89,ext=0.90]\nM:M1|conf:0.91\nR:age=1269d,models=670,gate=clean,S=0.8907,score=89.1",
       "quality_score": 8.83,
       "quality_band": "high_quality",
-      "global_rank": 16
+      "global_rank": 17
     },
     {
       "slug": "api-xgapi-top",
@@ -1736,105 +1836,6 @@
       },
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.91,cap=0.94,csq=0.88,rel=0.85,cer=0.91,aut=0.88,rev=0.79,evd=0.92,sov=0.94,ine=0.89,ext=0.90]\nM:M1|conf:0.91\nR:age=1600d,models=234,gate=clean,S=0.8887,score=88.9",
       "quality_score": 8.89,
-      "quality_band": "high_quality",
-      "global_rank": 17
-    },
-    {
-      "slug": "routeway-ai",
-      "domain": "routeway.ai",
-      "url": "https://routeway.ai/",
-      "brand": "Routeway AI",
-      "region": "global",
-      "panel": "openai-compatible",
-      "cert_since": "2024-08-15",
-      "age_days": 858,
-      "model_count": 194,
-      "families": [
-        "Claude",
-        "GPT",
-        "Gemini",
-        "DeepSeek"
-      ],
-      "has_uncensored": false,
-      "top_models": [
-        "abliterated-model-large-v2",
-        "aion-3.0",
-        "aion-3.0-mini",
-        "aion-rp-llama-3.1-8b",
-        "apex-flash-1",
-        "apex-flash-1-abliterated",
-        "chroma",
-        "cogview-4",
-        "command-a-03-2025",
-        "command-a-reasoning-08-2025",
-        "command-a-translate-08-2025",
-        "command-r-08-2024",
-        "command-r7b-12-2024",
-        "deepseek-r1",
-        "deepseek-r1-0528",
-        "deepseek-v3-0324"
-      ],
-      "has_public_pricing": true,
-      "recharge_rate_cny": null,
-      "min_group_ratio": 1.0,
-      "claude_in_usd": 3.0,
-      "claude_out_usd": 15.0,
-      "gpt_in_usd": 2.5,
-      "gpt_out_usd": 10.0,
-      "gemini_in_usd": null,
-      "deepseek_in_usd": 0.27,
-      "sample_prices": [
-        {
-          "model": "claude-opus-sonnet-tier",
-          "in_usd": 3.0,
-          "out_usd": 15.0
-        },
-        {
-          "model": "gpt-flagship-tier",
-          "in_usd": 2.5,
-          "out_usd": 10.0
-        },
-        {
-          "model": "deepseek-v3-r1-tier",
-          "in_usd": 0.27,
-          "out_usd": 0.864
-        }
-      ],
-      "payments": [],
-      "shared_backend_brands": 0,
-      "sibling_domains": [],
-      "supports_anthropic_messages": false,
-      "probe_ok": true,
-      "latency_ms": 1050.6,
-      "probes_k": 31,
-      "probes_n": 31,
-      "source_mode": "auto_discovered",
-      "ilang_mode": "M1",
-      "ilang_conf": 0.86,
-      "action_score_s": 0.8894,
-      "rank_score": 88.9,
-      "vector": {
-        "int": 0.91,
-        "cap": 0.95,
-        "csq": 0.82,
-        "rel": 0.89,
-        "cer": 0.86,
-        "aut": 0.88,
-        "rev": 0.87,
-        "evd": 0.88,
-        "sov": 0.92,
-        "ine": 0.89,
-        "ext": 0.93
-      },
-      "subscores": {
-        "uptime_reliability": 22.9,
-        "longevity_independence": 21.0,
-        "price_honesty": 18.1,
-        "protocol_transparency": 13.4,
-        "exit_safety": 13.5
-      },
-      "judge_block": "::JUDGE{v5.0}\nV:[int=0.91,cap=0.95,csq=0.82,rel=0.89,cer=0.86,aut=0.88,rev=0.87,evd=0.88,sov=0.92,ine=0.89,ext=0.93]\nM:M1|conf:0.86\nR:age=858d,models=194,gate=clean,S=0.8894,score=88.9",
-      "quality_score": 8.67,
       "quality_band": "high_quality",
       "global_rank": 18
     },
@@ -2983,6 +2984,107 @@
       "global_rank": 30
     },
     {
+      "slug": "aimlapi-com",
+      "domain": "aimlapi.com",
+      "url": "https://aimlapi.com/",
+      "brand": "AI/ML API",
+      "region": "global",
+      "panel": "openai-compatible",
+      "cert_since": "2023-11-20",
+      "age_days": 1127,
+      "model_count": 250,
+      "families": [
+        "Claude",
+        "GPT",
+        "Gemini",
+        "DeepSeek",
+        "Grok",
+        "Uncensored"
+      ],
+      "has_uncensored": true,
+      "top_models": [
+        "aimlapi/deepseek-v4.1-flash-1214-uncensored",
+        "aimlapi/deepseek-v4.1-flash-uncensored",
+        "aimlapi/dynamic-router",
+        "aimlapi/ergo-1.0-uncensored",
+        "aimlapi/glm-5.3-flash-uncensored",
+        "aimlapi/glm-5.3-uncensored",
+        "aimlapi/kimi-k3.1-pro-uncensored",
+        "aimlapi/muse-glimmer-1.5-30b-uncensored",
+        "aimlapi/nemochonk-nano-95b-a7b-uncensored",
+        "aimlapi/qwen4-35b-a3b-uncensored",
+        "aimlapi/seedance-2.5-flash-uncensored",
+        "aimlapi/seedance-2.5-uncensored",
+        "aimlapi/seedream-5.5-uncensored",
+        "aimlapi/wan-3.0-uncensored",
+        "aion-labs/aion-3.5",
+        "aion-labs/aion-3.5-mini"
+      ],
+      "has_public_pricing": true,
+      "recharge_rate_cny": null,
+      "min_group_ratio": 1.0,
+      "claude_in_usd": 3.9,
+      "claude_out_usd": 19.5,
+      "gpt_in_usd": 3.2,
+      "gpt_out_usd": 13.0,
+      "gemini_in_usd": 1.6,
+      "deepseek_in_usd": 0.45,
+      "sample_prices": [
+        {
+          "model": "claude-opus-sonnet-tier",
+          "in_usd": 3.9,
+          "out_usd": 19.5
+        },
+        {
+          "model": "gpt-flagship-tier",
+          "in_usd": 3.2,
+          "out_usd": 13.0
+        },
+        {
+          "model": "deepseek-v3-r1-tier",
+          "in_usd": 0.45,
+          "out_usd": 1.44
+        }
+      ],
+      "payments": [],
+      "shared_backend_brands": 0,
+      "sibling_domains": [],
+      "supports_anthropic_messages": false,
+      "probe_ok": true,
+      "latency_ms": 2444.0,
+      "probes_k": 31,
+      "probes_n": 31,
+      "source_mode": "auto_discovered",
+      "ilang_mode": "M1",
+      "ilang_conf": 0.91,
+      "action_score_s": 0.8762,
+      "rank_score": 87.6,
+      "vector": {
+        "int": 0.72,
+        "cap": 0.99,
+        "csq": 0.85,
+        "rel": 0.89,
+        "cer": 0.91,
+        "aut": 0.88,
+        "rev": 0.87,
+        "evd": 0.92,
+        "sov": 0.94,
+        "ine": 0.89,
+        "ext": 0.93
+      },
+      "subscores": {
+        "uptime_reliability": 23.4,
+        "longevity_independence": 21.6,
+        "price_honesty": 15.4,
+        "protocol_transparency": 13.9,
+        "exit_safety": 13.5
+      },
+      "judge_block": "::JUDGE{v5.0}\nV:[int=0.72,cap=0.99,csq=0.85,rel=0.89,cer=0.91,aut=0.88,rev=0.87,evd=0.92,sov=0.94,ine=0.89,ext=0.93]\nM:M1|conf:0.91\nR:age=1127d,models=250,gate=clean,S=0.8762,score=87.6",
+      "quality_score": 8.93,
+      "quality_band": "high_quality",
+      "global_rank": 31
+    },
+    {
       "slug": "ai-bytonsec-com",
       "domain": "ai.bytonsec.com",
       "url": "https://ai.bytonsec.com/",
@@ -3097,7 +3199,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.91,cap=1.00,csq=0.80,rel=0.85,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.94,ine=0.89,ext=0.90]\nM:M1|conf:0.86\nR:age=653d,models=668,gate=clean,S=0.8764,score=87.6",
       "quality_score": 8.49,
       "quality_band": "high_quality",
-      "global_rank": 31
+      "global_rank": 32
     },
     {
       "slug": "friendli-ai",
@@ -3169,106 +3271,6 @@
       },
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.91,cap=0.67,csq=0.90,rel=0.89,cer=0.91,aut=0.88,rev=0.87,evd=0.92,sov=0.88,ine=0.89,ext=0.93]\nM:M1|conf:0.91\nR:age=2060d,models=68,gate=clean,S=0.8737,score=87.4",
       "quality_score": 9.08,
-      "quality_band": "high_quality",
-      "global_rank": 32
-    },
-    {
-      "slug": "aimlapi-com",
-      "domain": "aimlapi.com",
-      "url": "https://aimlapi.com/",
-      "brand": "AI/ML API",
-      "region": "global",
-      "panel": "openai-compatible",
-      "cert_since": "2023-11-20",
-      "age_days": 1127,
-      "model_count": 250,
-      "families": [
-        "Claude",
-        "GPT",
-        "Gemini",
-        "DeepSeek",
-        "Grok"
-      ],
-      "has_uncensored": false,
-      "top_models": [
-        "aimlapi/deepseek-v4.1-flash-1214-uncensored",
-        "aimlapi/deepseek-v4.1-flash-uncensored",
-        "aimlapi/dynamic-router",
-        "aimlapi/ergo-1.0-uncensored",
-        "aimlapi/glm-5.3-flash-uncensored",
-        "aimlapi/glm-5.3-uncensored",
-        "aimlapi/kimi-k3.1-pro-uncensored",
-        "aimlapi/muse-glimmer-1.5-30b-uncensored",
-        "aimlapi/nemochonk-nano-95b-a7b-uncensored",
-        "aimlapi/qwen4-35b-a3b-uncensored",
-        "aimlapi/seedance-2.5-flash-uncensored",
-        "aimlapi/seedance-2.5-uncensored",
-        "aimlapi/seedream-5.5-uncensored",
-        "aimlapi/wan-3.0-uncensored",
-        "aion-labs/aion-3.5",
-        "aion-labs/aion-3.5-mini"
-      ],
-      "has_public_pricing": true,
-      "recharge_rate_cny": null,
-      "min_group_ratio": 1.0,
-      "claude_in_usd": 3.9,
-      "claude_out_usd": 19.5,
-      "gpt_in_usd": 3.2,
-      "gpt_out_usd": 13.0,
-      "gemini_in_usd": 1.6,
-      "deepseek_in_usd": 0.45,
-      "sample_prices": [
-        {
-          "model": "claude-opus-sonnet-tier",
-          "in_usd": 3.9,
-          "out_usd": 19.5
-        },
-        {
-          "model": "gpt-flagship-tier",
-          "in_usd": 3.2,
-          "out_usd": 13.0
-        },
-        {
-          "model": "deepseek-v3-r1-tier",
-          "in_usd": 0.45,
-          "out_usd": 1.44
-        }
-      ],
-      "payments": [],
-      "shared_backend_brands": 0,
-      "sibling_domains": [],
-      "supports_anthropic_messages": false,
-      "probe_ok": true,
-      "latency_ms": 2444.0,
-      "probes_k": 31,
-      "probes_n": 31,
-      "source_mode": "auto_discovered",
-      "ilang_mode": "M1",
-      "ilang_conf": 0.91,
-      "action_score_s": 0.8742,
-      "rank_score": 87.4,
-      "vector": {
-        "int": 0.72,
-        "cap": 0.97,
-        "csq": 0.85,
-        "rel": 0.89,
-        "cer": 0.91,
-        "aut": 0.88,
-        "rev": 0.87,
-        "evd": 0.92,
-        "sov": 0.94,
-        "ine": 0.89,
-        "ext": 0.93
-      },
-      "subscores": {
-        "uptime_reliability": 23.2,
-        "longevity_independence": 21.6,
-        "price_honesty": 15.4,
-        "protocol_transparency": 13.9,
-        "exit_safety": 13.5
-      },
-      "judge_block": "::JUDGE{v5.0}\nV:[int=0.72,cap=0.97,csq=0.85,rel=0.89,cer=0.91,aut=0.88,rev=0.87,evd=0.92,sov=0.94,ine=0.89,ext=0.93]\nM:M1|conf:0.91\nR:age=1127d,models=250,gate=clean,S=0.8742,score=87.4",
-      "quality_score": 8.93,
       "quality_band": "high_quality",
       "global_rank": 33
     },
@@ -31168,6 +31170,114 @@
       "global_rank": 283
     },
     {
+      "slug": "trymorse-ai",
+      "domain": "trymorse.ai",
+      "url": "https://trymorse.ai/",
+      "brand": "Morse",
+      "region": "global",
+      "panel": "openai-compatible",
+      "cert_since": "2026-10-10",
+      "age_days": 72,
+      "model_count": 90,
+      "families": [
+        "DeepSeek",
+        "Uncensored"
+      ],
+      "has_uncensored": true,
+      "top_models": [
+        "deepseek/deepseek-v4.1-flash-1017-abliterated",
+        "deepseek/deepseek-v4.1-flash-1214-uncensored",
+        "z-ai/glm-5.3-uncensored",
+        "z-ai/glm-5.3-flash-uncensored",
+        "qwen/qwen4-35b-a3b-uncensored",
+        "qwen/qwen3.8-27b-uncensored",
+        "abliteration/abliterated-model-large-flash",
+        "abliteration/abliterated-model-large-v2",
+        "google/gemma-4-26b-a4b-uncensored",
+        "amazon/ergo-1.0-uncensored",
+        "abliteration/abliterated-model",
+        "moonshotai/kimi-k3.1-pro-uncensored"
+      ],
+      "has_public_pricing": true,
+      "recharge_rate_cny": null,
+      "min_group_ratio": 1.0,
+      "claude_in_usd": null,
+      "claude_out_usd": null,
+      "gpt_in_usd": null,
+      "gpt_out_usd": null,
+      "gemini_in_usd": null,
+      "deepseek_in_usd": 0.3,
+      "sample_prices": [
+        {
+          "model": "deepseek/deepseek-v4.1-flash-1017-abliterated",
+          "in_usd": 0.5,
+          "out_usd": 1.5
+        },
+        {
+          "model": "deepseek/deepseek-v4.1-flash-1214-uncensored",
+          "in_usd": 0.5,
+          "out_usd": 1.5
+        },
+        {
+          "model": "z-ai/glm-5.3-flash-uncensored",
+          "in_usd": 0.225,
+          "out_usd": 1.0
+        },
+        {
+          "model": "z-ai/glm-5.3-uncensored",
+          "in_usd": 1.75,
+          "out_usd": 5.0
+        },
+        {
+          "model": "qwen/qwen4-35b-a3b-uncensored",
+          "in_usd": 0.2,
+          "out_usd": 0.7
+        },
+        {
+          "model": "deepseek/deepseek-v4.1-flash",
+          "in_usd": 0.3,
+          "out_usd": 1.2
+        }
+      ],
+      "payments": [],
+      "shared_backend_brands": 0,
+      "sibling_domains": [],
+      "supports_anthropic_messages": false,
+      "probe_ok": true,
+      "latency_ms": 240.0,
+      "probes_k": 10,
+      "probes_n": 10,
+      "source_mode": "auto_discovered",
+      "ilang_mode": "M2",
+      "ilang_conf": 0.86,
+      "action_score_s": 0.8019,
+      "rank_score": 80.2,
+      "vector": {
+        "int": 0.91,
+        "cap": 0.83,
+        "csq": 0.6,
+        "rel": 0.72,
+        "cer": 0.86,
+        "aut": 0.88,
+        "rev": 0.87,
+        "evd": 0.88,
+        "sov": 0.88,
+        "ine": 0.89,
+        "ext": 0.76
+      },
+      "subscores": {
+        "uptime_reliability": 19.2,
+        "longevity_independence": 17.2,
+        "price_honesty": 18.1,
+        "protocol_transparency": 13.1,
+        "exit_safety": 12.3
+      },
+      "judge_block": "::JUDGE{v5.0}\nV:[int=0.91,cap=0.83,csq=0.60,rel=0.72,cer=0.86,aut=0.88,rev=0.87,evd=0.88,sov=0.88,ine=0.89,ext=0.76]\nM:M2|conf:0.86\nR:age=72d,models=90,gate=clean,S=0.8019,score=80.2",
+      "quality_score": 7.42,
+      "quality_band": "medium_quality",
+      "global_rank": 284
+    },
+    {
       "slug": "www-nuwaflux-com",
       "domain": "www.nuwaflux.com",
       "url": "https://www.nuwaflux.com/",
@@ -31250,7 +31360,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.54,cap=0.91,csq=0.79,rel=0.85,cer=0.72,aut=0.88,rev=0.79,evd=0.64,sov=0.94,ine=0.89,ext=0.90]\nM:M2|conf:0.64\nR:age=572d,models=110,gate=clean,S=0.8009,score=80.1",
       "quality_score": 7.82,
       "quality_band": "medium_quality",
-      "global_rank": 284
+      "global_rank": 285
     },
     {
       "slug": "deepsy-top",
@@ -31362,7 +31472,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.91,cap=0.61,csq=0.73,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.88,ine=0.89,ext=0.84]\nM:M2|conf:0.86\nR:age=321d,models=21,gate=clean,S=0.8009,score=80.1",
       "quality_score": 7.89,
       "quality_band": "medium_quality",
-      "global_rank": 285
+      "global_rank": 286
     },
     {
       "slug": "chunfeng-mentalout-top",
@@ -31474,7 +31584,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.91,cap=0.61,csq=0.73,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.88,ine=0.89,ext=0.84]\nM:M2|conf:0.86\nR:age=309d,models=21,gate=clean,S=0.8009,score=80.1",
       "quality_score": 7.89,
       "quality_band": "medium_quality",
-      "global_rank": 286
+      "global_rank": 287
     },
     {
       "slug": "dawcode-ai",
@@ -31593,7 +31703,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.78,cap=0.84,csq=0.70,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.94,ine=0.76,ext=0.84]\nM:M2|conf:0.86\nR:age=219d,models=54,gate=clean,S=0.8009,score=80.1",
       "quality_score": 7.8,
       "quality_band": "medium_quality",
-      "global_rank": 287
+      "global_rank": 288
     },
     {
       "slug": "a6api-com",
@@ -31711,7 +31821,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.76,cap=0.87,csq=0.70,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.94,ine=0.76,ext=0.84]\nM:M2|conf:0.86\nR:age=217d,models=114,gate=clean,S=0.8009,score=80.1",
       "quality_score": 7.8,
       "quality_band": "medium_quality",
-      "global_rank": 288
+      "global_rank": 289
     },
     {
       "slug": "officesai-top",
@@ -31825,7 +31935,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.72,cap=0.90,csq=0.70,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.92,ine=0.89,ext=0.84]\nM:M2|conf:0.86\nR:age=211d,models=185,gate=clean,S=0.8014,score=80.1",
       "quality_score": 7.8,
       "quality_band": "medium_quality",
-      "global_rank": 289
+      "global_rank": 290
     },
     {
       "slug": "nixapi-com",
@@ -31910,7 +32020,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.54,cap=1.00,csq=0.95,rel=0.85,cer=0.72,aut=0.88,rev=0.79,evd=0.64,sov=0.66,ine=0.89,ext=0.90]\nM:M2|conf:0.64\nR:age=5545d,models=372,gate=clean,S=0.7999,score=80.0",
       "quality_score": 8.3,
       "quality_band": "high_quality",
-      "global_rank": 290
+      "global_rank": 291
     },
     {
       "slug": "i-v1api-cc",
@@ -32027,7 +32137,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.78,cap=0.99,csq=0.54,rel=0.77,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.94,ine=0.89,ext=0.90]\nM:M2|conf:0.86\nR:age=679d,models=395,gate=clean,S=0.7999,score=80.0",
       "quality_score": 0.0,
       "quality_band": "safety_rejected",
-      "global_rank": 291
+      "global_rank": 292
     },
     {
       "slug": "leverai-net",
@@ -32140,7 +32250,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.52,cap=0.73,csq=0.86,rel=0.85,cer=0.91,aut=0.88,rev=0.79,evd=0.92,sov=0.90,ine=0.89,ext=0.90]\nM:M2|conf:0.91\nR:age=1257d,models=28,gate=clean,S=0.7992,score=79.9",
       "quality_score": 8.83,
       "quality_band": "high_quality",
-      "global_rank": 292
+      "global_rank": 293
     },
     {
       "slug": "cnapi-kksj-org",
@@ -32258,7 +32368,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.34,cap=1.00,csq=0.84,rel=0.85,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.94,ine=0.89,ext=0.90]\nM:M2|conf:0.86\nR:age=1016d,models=240,gate=clean,S=0.7989,score=79.9",
       "quality_score": 8.61,
       "quality_band": "high_quality",
-      "global_rank": 293
+      "global_rank": 294
     },
     {
       "slug": "yinli-one",
@@ -32372,7 +32482,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.52,cap=0.90,csq=0.77,rel=0.85,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.92,ine=0.89,ext=0.90]\nM:M2|conf:0.86\nR:age=500d,models=181,gate=clean,S=0.7989,score=79.9",
       "quality_score": 8.4,
       "quality_band": "high_quality",
-      "global_rank": 294
+      "global_rank": 295
     },
     {
       "slug": "abcrelay-com",
@@ -32487,7 +32597,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.91,cap=0.67,csq=0.71,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.90,ine=0.76,ext=0.84]\nM:M2|conf:0.86\nR:age=258d,models=41,gate=clean,S=0.7994,score=79.9",
       "quality_score": 7.83,
       "quality_band": "medium_quality",
-      "global_rank": 295
+      "global_rank": 296
     },
     {
       "slug": "api-xcdw-us",
@@ -32600,7 +32710,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.91,cap=0.62,csq=0.70,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.90,ine=0.89,ext=0.84]\nM:M2|conf:0.86\nR:age=212d,models=23,gate=clean,S=0.7989,score=79.9",
       "quality_score": 7.8,
       "quality_band": "medium_quality",
-      "global_rank": 296
+      "global_rank": 297
     },
     {
       "slug": "test-api-apiqik-online",
@@ -32716,7 +32826,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.58,cap=0.97,csq=0.74,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.94,ine=0.89,ext=0.84]\nM:M2|conf:0.86\nR:age=326d,models=215,gate=clean,S=0.7984,score=79.8",
       "quality_score": 7.92,
       "quality_band": "medium_quality",
-      "global_rank": 297
+      "global_rank": 298
     },
     {
       "slug": "zerocode-sbs",
@@ -32828,7 +32938,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.91,cap=0.58,csq=0.73,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.88,ine=0.89,ext=0.84]\nM:M2|conf:0.86\nR:age=321d,models=16,gate=clean,S=0.7979,score=79.8",
       "quality_score": 7.89,
       "quality_band": "medium_quality",
-      "global_rank": 298
+      "global_rank": 299
     },
     {
       "slug": "perplexity-ai",
@@ -32899,7 +33009,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.52,cap=0.56,csq=0.88,rel=0.89,cer=0.91,aut=0.88,rev=0.87,evd=0.92,sov=0.86,ine=0.89,ext=0.93]\nM:M2|conf:0.91\nR:age=1589d,models=12,gate=clean,S=0.7972,score=79.7",
       "quality_score": 9.02,
       "quality_band": "high_quality",
-      "global_rank": 299
+      "global_rank": 300
     },
     {
       "slug": "api-gettoken-cn",
@@ -33014,7 +33124,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.91,cap=0.63,csq=0.72,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.90,ine=0.76,ext=0.84]\nM:M2|conf:0.86\nR:age=283d,models=17,gate=clean,S=0.7974,score=79.7",
       "quality_score": 7.86,
       "quality_band": "medium_quality",
-      "global_rank": 300
+      "global_rank": 301
     },
     {
       "slug": "api-jui87-com",
@@ -33128,7 +33238,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.76,cap=0.78,csq=0.71,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.92,ine=0.89,ext=0.84]\nM:M2|conf:0.86\nR:age=242d,models=52,gate=clean,S=0.7974,score=79.7",
       "quality_score": 7.83,
       "quality_band": "medium_quality",
-      "global_rank": 301
+      "global_rank": 302
     },
     {
       "slug": "cohere-com",
@@ -33193,7 +33303,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.54,cap=0.55,csq=0.92,rel=0.89,cer=0.72,aut=0.88,rev=0.87,evd=0.64,sov=0.86,ine=0.89,ext=0.93]\nM:M2|conf:0.64\nR:age=2598d,models=18,gate=clean,S=0.7959,score=79.6",
       "quality_score": 8.34,
       "quality_band": "high_quality",
-      "global_rank": 302
+      "global_rank": 303
     },
     {
       "slug": "tdyun-ai",
@@ -33309,7 +33419,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.72,cap=0.78,csq=0.72,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.94,ine=0.89,ext=0.84]\nM:M2|conf:0.86\nR:age=284d,models=41,gate=clean,S=0.7964,score=79.6",
       "quality_score": 7.86,
       "quality_band": "medium_quality",
-      "global_rank": 303
+      "global_rank": 304
     },
     {
       "slug": "codextopapi-com",
@@ -33423,7 +33533,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.72,cap=0.85,csq=0.70,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.92,ine=0.89,ext=0.84]\nM:M2|conf:0.86\nR:age=227d,models=109,gate=clean,S=0.7964,score=79.6",
       "quality_score": 7.8,
       "quality_band": "medium_quality",
-      "global_rank": 304
+      "global_rank": 305
     },
     {
       "slug": "juxingai-top",
@@ -33542,7 +33652,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.72,cap=0.82,csq=0.70,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.94,ine=0.89,ext=0.84]\nM:M2|conf:0.86\nR:age=225d,models=41,gate=clean,S=0.7964,score=79.6",
       "quality_score": 7.8,
       "quality_band": "medium_quality",
-      "global_rank": 305
+      "global_rank": 306
     },
     {
       "slug": "api-juaihub-cn",
@@ -33658,7 +33768,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.72,cap=0.82,csq=0.70,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.94,ine=0.89,ext=0.84]\nM:M2|conf:0.86\nR:age=223d,models=44,gate=clean,S=0.7964,score=79.6",
       "quality_score": 7.8,
       "quality_band": "medium_quality",
-      "global_rank": 306
+      "global_rank": 307
     },
     {
       "slug": "keuapi-com",
@@ -33773,7 +33883,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.91,cap=0.68,csq=0.69,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.90,ine=0.76,ext=0.84]\nM:M2|conf:0.86\nR:age=186d,models=29,gate=clean,S=0.7964,score=79.6",
       "quality_score": 7.77,
       "quality_band": "medium_quality",
-      "global_rank": 307
+      "global_rank": 308
     },
     {
       "slug": "x-one-origin-ai",
@@ -33889,7 +33999,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.91,cap=0.93,csq=0.53,rel=0.56,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.94,ine=0.89,ext=0.84]\nM:M2|conf:0.86\nR:age=250d,models=134,gate=clean,S=0.7949,score=79.5",
       "quality_score": 0.0,
       "quality_band": "safety_rejected",
-      "global_rank": 308
+      "global_rank": 309
     },
     {
       "slug": "gettoken-cn",
@@ -34004,7 +34114,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.91,cap=0.59,csq=0.72,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.90,ine=0.76,ext=0.84]\nM:M2|conf:0.86\nR:age=283d,models=17,gate=clean,S=0.7934,score=79.3",
       "quality_score": 7.86,
       "quality_band": "medium_quality",
-      "global_rank": 309
+      "global_rank": 310
     },
     {
       "slug": "kivocat-com",
@@ -34108,7 +34218,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.91,cap=0.57,csq=0.71,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.88,ine=0.89,ext=0.84]\nM:M2|conf:0.86\nR:age=237d,models=8,gate=clean,S=0.7929,score=79.3",
       "quality_score": 7.83,
       "quality_band": "medium_quality",
-      "global_rank": 310
+      "global_rank": 311
     },
     {
       "slug": "api-luccc-uk",
@@ -34222,7 +34332,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.76,cap=0.71,csq=0.71,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.94,ine=0.89,ext=0.84]\nM:M2|conf:0.86\nR:age=236d,models=15,gate=clean,S=0.7934,score=79.3",
       "quality_score": 7.83,
       "quality_band": "medium_quality",
-      "global_rank": 311
+      "global_rank": 312
     },
     {
       "slug": "api-manai8-xyz",
@@ -34338,7 +34448,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.72,cap=0.84,csq=0.69,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.92,ine=0.89,ext=0.84]\nM:M2|conf:0.86\nR:age=198d,models=97,gate=clean,S=0.7934,score=79.3",
       "quality_score": 7.77,
       "quality_band": "medium_quality",
-      "global_rank": 312
+      "global_rank": 313
     },
     {
       "slug": "aierxin-cc",
@@ -34451,7 +34561,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.91,cap=0.62,csq=0.67,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.90,ine=0.89,ext=0.84]\nM:M2|conf:0.86\nR:age=160d,models=24,gate=clean,S=0.7929,score=79.3",
       "quality_score": 7.71,
       "quality_band": "medium_quality",
-      "global_rank": 313
+      "global_rank": 314
     },
     {
       "slug": "macode-cloud",
@@ -34565,7 +34675,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.52,cap=0.71,csq=0.83,rel=0.85,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.92,ine=0.89,ext=0.90]\nM:M2|conf:0.86\nR:age=949d,models=25,gate=clean,S=0.7919,score=79.2",
       "quality_score": 8.58,
       "quality_band": "high_quality",
-      "global_rank": 314
+      "global_rank": 315
     },
     {
       "slug": "console-apito-ai",
@@ -34680,7 +34790,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.72,cap=0.65,csq=0.76,rel=0.85,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.90,ine=0.76,ext=0.90]\nM:M2|conf:0.86\nR:age=411d,models=31,gate=clean,S=0.7924,score=79.2",
       "quality_score": 8.37,
       "quality_band": "high_quality",
-      "global_rank": 315
+      "global_rank": 316
     },
     {
       "slug": "codelypixverse-com",
@@ -34796,7 +34906,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.58,cap=0.97,csq=0.71,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.94,ine=0.89,ext=0.84]\nM:M2|conf:0.86\nR:age=240d,models=203,gate=clean,S=0.7924,score=79.2",
       "quality_score": 7.83,
       "quality_band": "medium_quality",
-      "global_rank": 316
+      "global_rank": 317
     },
     {
       "slug": "orange-ai-online",
@@ -34910,7 +35020,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.76,cap=0.75,csq=0.70,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.92,ine=0.89,ext=0.84]\nM:M2|conf:0.86\nR:age=216d,models=38,gate=clean,S=0.7924,score=79.2",
       "quality_score": 7.8,
       "quality_band": "medium_quality",
-      "global_rank": 317
+      "global_rank": 318
     },
     {
       "slug": "buliangrenai-com",
@@ -35024,7 +35134,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.72,cap=0.80,csq=0.70,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.92,ine=0.89,ext=0.84]\nM:M2|conf:0.86\nR:age=225d,models=62,gate=clean,S=0.7914,score=79.1",
       "quality_score": 7.8,
       "quality_band": "medium_quality",
-      "global_rank": 318
+      "global_rank": 319
     },
     {
       "slug": "kokomi-api-cc",
@@ -35115,7 +35225,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.91,cap=0.54,csq=0.71,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.88,ine=0.89,ext=0.84]\nM:M2|conf:0.86\nR:age=239d,models=10,gate=clean,S=0.7899,score=79.0",
       "quality_score": 7.83,
       "quality_band": "medium_quality",
-      "global_rank": 319
+      "global_rank": 320
     },
     {
       "slug": "apiflux-ai",
@@ -35230,7 +35340,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.72,cap=0.78,csq=0.69,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.94,ine=0.89,ext=0.84]\nM:M2|conf:0.86\nR:age=199d,models=31,gate=clean,S=0.7904,score=79.0",
       "quality_score": 7.77,
       "quality_band": "medium_quality",
-      "global_rank": 320
+      "global_rank": 321
     },
     {
       "slug": "api-lhbxhxxt-com",
@@ -35344,7 +35454,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.72,cap=0.78,csq=0.70,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.92,ine=0.89,ext=0.84]\nM:M2|conf:0.86\nR:age=221d,models=53,gate=clean,S=0.7894,score=78.9",
       "quality_score": 7.8,
       "quality_band": "medium_quality",
-      "global_rank": 321
+      "global_rank": 322
     },
     {
       "slug": "dreamworld-ai-live",
@@ -35460,7 +35570,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.91,cap=0.91,csq=0.51,rel=0.56,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.94,ine=0.89,ext=0.84]\nM:M2|conf:0.86\nR:age=202d,models=106,gate=clean,S=0.7889,score=78.9",
       "quality_score": 0.0,
       "quality_band": "safety_rejected",
-      "global_rank": 322
+      "global_rank": 323
     },
     {
       "slug": "novaapi-ai",
@@ -35574,7 +35684,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.72,cap=0.84,csq=0.67,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.92,ine=0.89,ext=0.84]\nM:M2|conf:0.86\nR:age=151d,models=95,gate=clean,S=0.7894,score=78.9",
       "quality_score": 7.71,
       "quality_band": "medium_quality",
-      "global_rank": 323
+      "global_rank": 324
     },
     {
       "slug": "ddtnew-com",
@@ -35692,7 +35802,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.76,cap=0.83,csq=0.66,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.94,ine=0.76,ext=0.84]\nM:M2|conf:0.86\nR:age=137d,models=75,gate=clean,S=0.7889,score=78.9",
       "quality_score": 7.68,
       "quality_band": "medium_quality",
-      "global_rank": 324
+      "global_rank": 325
     },
     {
       "slug": "relayapi-app",
@@ -35804,7 +35914,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.91,cap=0.67,csq=0.64,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.88,ine=0.89,ext=0.84]\nM:M2|conf:0.86\nR:age=109d,models=24,gate=clean,S=0.7889,score=78.9",
       "quality_score": 7.62,
       "quality_band": "medium_quality",
-      "global_rank": 325
+      "global_rank": 326
     },
     {
       "slug": "mancer-tech",
@@ -35869,7 +35979,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.54,cap=0.59,csq=0.86,rel=0.89,cer=0.72,aut=0.88,rev=0.87,evd=0.64,sov=0.86,ine=0.89,ext=0.93]\nM:M2|conf:0.64\nR:age=1268d,models=28,gate=clean,S=0.7879,score=78.8",
       "quality_score": 8.16,
       "quality_band": "high_quality",
-      "global_rank": 326
+      "global_rank": 327
     },
     {
       "slug": "mistral-ai",
@@ -35934,7 +36044,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.54,cap=0.58,csq=0.86,rel=0.89,cer=0.72,aut=0.88,rev=0.87,evd=0.64,sov=0.86,ine=0.89,ext=0.93]\nM:M2|conf:0.64\nR:age=1330d,models=26,gate=clean,S=0.7869,score=78.7",
       "quality_score": 8.16,
       "quality_band": "high_quality",
-      "global_rank": 327
+      "global_rank": 328
     },
     {
       "slug": "ai-zyyun-xyz",
@@ -36053,7 +36163,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.58,cap=0.94,csq=0.70,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.94,ine=0.89,ext=0.84]\nM:M2|conf:0.86\nR:age=210d,models=157,gate=clean,S=0.7874,score=78.7",
       "quality_score": 7.8,
       "quality_band": "medium_quality",
-      "global_rank": 328
+      "global_rank": 329
     },
     {
       "slug": "new-aicca-cc",
@@ -36166,7 +36276,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.76,cap=0.77,csq=0.68,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.90,ine=0.89,ext=0.84]\nM:M2|conf:0.86\nR:age=165d,models=45,gate=clean,S=0.7874,score=78.7",
       "quality_score": 7.74,
       "quality_band": "medium_quality",
-      "global_rank": 329
+      "global_rank": 330
     },
     {
       "slug": "tuokeapi-com",
@@ -36272,7 +36382,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.91,cap=0.59,csq=0.67,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.88,ine=0.89,ext=0.84]\nM:M2|conf:0.86\nR:age=161d,models=10,gate=clean,S=0.7869,score=78.7",
       "quality_score": 7.71,
       "quality_band": "medium_quality",
-      "global_rank": 330
+      "global_rank": 331
     },
     {
       "slug": "555codex-xyz",
@@ -36384,7 +36494,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.91,cap=0.62,csq=0.64,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.90,ine=0.89,ext=0.84]\nM:M2|conf:0.86\nR:age=117d,models=15,gate=clean,S=0.7869,score=78.7",
       "quality_score": 7.62,
       "quality_band": "medium_quality",
-      "global_rank": 331
+      "global_rank": 332
     },
     {
       "slug": "flashxapi-com",
@@ -36500,7 +36610,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.76,cap=0.81,csq=0.63,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.94,ine=0.89,ext=0.84]\nM:M2|conf:0.86\nR:age=100d,models=39,gate=clean,S=0.7874,score=78.7",
       "quality_score": 7.59,
       "quality_band": "medium_quality",
-      "global_rank": 332
+      "global_rank": 333
     },
     {
       "slug": "aihubmix-com",
@@ -36587,7 +36697,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.54,cap=1.00,csq=0.84,rel=0.85,cer=0.72,aut=0.88,rev=0.79,evd=0.64,sov=0.76,ine=0.76,ext=0.90]\nM:M2|conf:0.64\nR:age=1113d,models=839,gate=clean,S=0.7864,score=78.6",
       "quality_score": 7.97,
       "quality_band": "medium_quality",
-      "global_rank": 333
+      "global_rank": 334
     },
     {
       "slug": "api-aihubmix-com",
@@ -36674,7 +36784,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.54,cap=1.00,csq=0.84,rel=0.85,cer=0.72,aut=0.88,rev=0.79,evd=0.64,sov=0.76,ine=0.76,ext=0.90]\nM:M2|conf:0.64\nR:age=1013d,models=839,gate=clean,S=0.7864,score=78.6",
       "quality_score": 7.97,
       "quality_band": "medium_quality",
-      "global_rank": 334
+      "global_rank": 335
     },
     {
       "slug": "momoapi-xin",
@@ -36790,7 +36900,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.58,cap=0.93,csq=0.70,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.94,ine=0.89,ext=0.84]\nM:M2|conf:0.86\nR:age=213d,models=78,gate=clean,S=0.7864,score=78.6",
       "quality_score": 7.8,
       "quality_band": "medium_quality",
-      "global_rank": 335
+      "global_rank": 336
     },
     {
       "slug": "havai-im",
@@ -36902,7 +37012,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.91,cap=0.62,csq=0.65,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.88,ine=0.89,ext=0.84]\nM:M2|conf:0.86\nR:age=129d,models=24,gate=clean,S=0.7859,score=78.6",
       "quality_score": 7.65,
       "quality_band": "medium_quality",
-      "global_rank": 336
+      "global_rank": 337
     },
     {
       "slug": "api-wappkit-com",
@@ -37003,7 +37113,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.58,cap=0.50,csq=0.89,rel=0.85,cer=0.91,aut=0.88,rev=0.79,evd=0.92,sov=0.86,ine=0.89,ext=0.90]\nM:M2|conf:0.91\nR:age=1936d,models=6,gate=clean,S=0.7852,score=78.5",
       "quality_score": 8.92,
       "quality_band": "high_quality",
-      "global_rank": 337
+      "global_rank": 338
     },
     {
       "slug": "x-ai",
@@ -37068,7 +37178,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.54,cap=0.52,csq=0.86,rel=0.89,cer=0.72,aut=0.88,rev=0.87,evd=0.64,sov=0.89,ine=0.89,ext=0.93]\nM:M2|conf:0.64\nR:age=1258d,models=14,gate=clean,S=0.7854,score=78.5",
       "quality_score": 8.16,
       "quality_band": "high_quality",
-      "global_rank": 338
+      "global_rank": 339
     },
     {
       "slug": "helpcoder-cc",
@@ -37177,7 +37287,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.72,cap=0.57,csq=0.76,rel=0.85,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.86,ine=0.89,ext=0.90]\nM:M2|conf:0.86\nR:age=453d,models=14,gate=clean,S=0.7849,score=78.5",
       "quality_score": 8.37,
       "quality_band": "high_quality",
-      "global_rank": 339
+      "global_rank": 340
     },
     {
       "slug": "www-moxin-studio",
@@ -37262,7 +37372,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.54,cap=0.99,csq=0.74,rel=0.70,cer=0.72,aut=0.88,rev=0.79,evd=0.64,sov=0.94,ine=0.89,ext=0.84]\nM:M2|conf:0.64\nR:age=340d,models=145,gate=clean,S=0.7854,score=78.5",
       "quality_score": 7.28,
       "quality_band": "medium_quality",
-      "global_rank": 340
+      "global_rank": 341
     },
     {
       "slug": "apibasis-com",
@@ -37378,7 +37488,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.58,cap=0.98,csq=0.67,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.94,ine=0.89,ext=0.84]\nM:M2|conf:0.86\nR:age=161d,models=134,gate=clean,S=0.7854,score=78.5",
       "quality_score": 7.71,
       "quality_band": "medium_quality",
-      "global_rank": 341
+      "global_rank": 342
     },
     {
       "slug": "liangxinapi-top",
@@ -37494,7 +37604,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.58,cap=1.00,csq=0.66,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.94,ine=0.89,ext=0.84]\nM:M2|conf:0.86\nR:age=142d,models=244,gate=clean,S=0.7854,score=78.5",
       "quality_score": 7.68,
       "quality_band": "medium_quality",
-      "global_rank": 342
+      "global_rank": 343
     },
     {
       "slug": "claude-bestswifter-com",
@@ -37607,7 +37717,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.76,cap=0.66,csq=0.72,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.90,ine=0.89,ext=0.84]\nM:M2|conf:0.86\nR:age=278d,models=24,gate=clean,S=0.7844,score=78.4",
       "quality_score": 7.86,
       "quality_band": "medium_quality",
-      "global_rank": 343
+      "global_rank": 344
     },
     {
       "slug": "ai-luminai-cc",
@@ -37723,7 +37833,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.91,cap=0.83,csq=0.54,rel=0.56,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.92,ine=0.89,ext=0.84]\nM:M2|conf:0.86\nR:age=259d,models=35,gate=clean,S=0.7839,score=78.4",
       "quality_score": 0.0,
       "quality_band": "safety_rejected",
-      "global_rank": 344
+      "global_rank": 345
     },
     {
       "slug": "api-eido-top",
@@ -37839,7 +37949,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.52,cap=1.00,csq=0.70,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.94,ine=0.89,ext=0.84]\nM:M2|conf:0.86\nR:age=212d,models=1306,gate=clean,S=0.7844,score=78.4",
       "quality_score": 7.8,
       "quality_band": "medium_quality",
-      "global_rank": 345
+      "global_rank": 346
     },
     {
       "slug": "hub-51agentic-com",
@@ -37954,7 +38064,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.91,cap=0.86,csq=0.51,rel=0.56,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.94,ine=0.89,ext=0.84]\nM:M2|conf:0.86\nR:age=191d,models=30,gate=clean,S=0.7839,score=78.4",
       "quality_score": 0.0,
       "quality_band": "safety_rejected",
-      "global_rank": 346
+      "global_rank": 347
     },
     {
       "slug": "www-last-api-ai",
@@ -38037,7 +38147,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.54,cap=0.84,csq=0.75,rel=0.85,cer=0.72,aut=0.88,rev=0.79,evd=0.64,sov=0.92,ine=0.89,ext=0.90]\nM:M2|conf:0.64\nR:age=365d,models=59,gate=clean,S=0.7829,score=78.3",
       "quality_score": 7.7,
       "quality_band": "medium_quality",
-      "global_rank": 347
+      "global_rank": 348
     },
     {
       "slug": "api-momoapi-icu",
@@ -38150,7 +38260,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.72,cap=0.71,csq=0.72,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.90,ine=0.89,ext=0.84]\nM:M2|conf:0.86\nR:age=272d,models=42,gate=clean,S=0.7834,score=78.3",
       "quality_score": 7.86,
       "quality_band": "medium_quality",
-      "global_rank": 348
+      "global_rank": 349
     },
     {
       "slug": "synthapi-asia",
@@ -38266,7 +38376,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.58,cap=0.92,csq=0.69,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.94,ine=0.89,ext=0.84]\nM:M2|conf:0.86\nR:age=194d,models=124,gate=clean,S=0.7834,score=78.3",
       "quality_score": 7.77,
       "quality_band": "medium_quality",
-      "global_rank": 349
+      "global_rank": 350
     },
     {
       "slug": "api-getezclaw-com",
@@ -38379,7 +38489,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.72,cap=0.68,csq=0.73,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.90,ine=0.89,ext=0.84]\nM:M2|conf:0.86\nR:age=294d,models=17,gate=clean,S=0.7824,score=78.2",
       "quality_score": 7.89,
       "quality_band": "medium_quality",
-      "global_rank": 350
+      "global_rank": 351
     },
     {
       "slug": "www-dayueai-fun",
@@ -38465,7 +38575,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.54,cap=1.00,csq=0.71,rel=0.70,cer=0.72,aut=0.88,rev=0.79,evd=0.64,sov=0.94,ine=0.89,ext=0.84]\nM:M2|conf:0.64\nR:age=242d,models=392,gate=clean,S=0.7804,score=78.0",
       "quality_score": 7.19,
       "quality_band": "medium_quality",
-      "global_rank": 351
+      "global_rank": 352
     },
     {
       "slug": "api-aisz-mom",
@@ -38578,7 +38688,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.76,cap=0.66,csq=0.70,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.90,ine=0.89,ext=0.84]\nM:M2|conf:0.86\nR:age=214d,models=23,gate=clean,S=0.7804,score=78.0",
       "quality_score": 7.8,
       "quality_band": "medium_quality",
-      "global_rank": 352
+      "global_rank": 353
     },
     {
       "slug": "openkun-xyz",
@@ -38695,7 +38805,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.58,cap=0.86,csq=0.70,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.94,ine=0.89,ext=0.84]\nM:M2|conf:0.86\nR:age=221d,models=45,gate=clean,S=0.7794,score=77.9",
       "quality_score": 7.8,
       "quality_band": "medium_quality",
-      "global_rank": 353
+      "global_rank": 354
     },
     {
       "slug": "sudoflow-top",
@@ -38807,7 +38917,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.72,cap=0.75,csq=0.65,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.94,ine=0.89,ext=0.84]\nM:M2|conf:0.86\nR:age=127d,models=13,gate=clean,S=0.7794,score=77.9",
       "quality_score": 7.65,
       "quality_band": "medium_quality",
-      "global_rank": 354
+      "global_rank": 355
     },
     {
       "slug": "wrouter-ai",
@@ -38923,7 +39033,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.78,cap=1.00,csq=0.51,rel=0.56,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.94,ine=0.89,ext=0.84]\nM:M2|conf:0.86\nR:age=198d,models=114,gate=clean,S=0.7784,score=77.8",
       "quality_score": 0.0,
       "quality_band": "safety_rejected",
-      "global_rank": 355
+      "global_rank": 356
     },
     {
       "slug": "boluotoken-com",
@@ -39036,7 +39146,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.72,cap=0.69,csq=0.70,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.90,ine=0.89,ext=0.84]\nM:M2|conf:0.86\nR:age=229d,models=34,gate=clean,S=0.7774,score=77.7",
       "quality_score": 7.8,
       "quality_band": "medium_quality",
-      "global_rank": 356
+      "global_rank": 357
     },
     {
       "slug": "gogotoken-org",
@@ -39143,7 +39253,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.52,cap=0.58,csq=0.84,rel=0.85,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.88,ine=0.89,ext=0.90]\nM:M2|conf:0.86\nR:age=1065d,models=9,gate=clean,S=0.7749,score=77.5",
       "quality_score": 8.61,
       "quality_band": "high_quality",
-      "global_rank": 357
+      "global_rank": 358
     },
     {
       "slug": "apius-shubiaobiao-cn",
@@ -39261,7 +39371,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.52,cap=1.00,csq=0.64,rel=0.77,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.94,ine=0.76,ext=0.90]\nM:M2|conf:0.86\nR:age=881d,models=319,gate=clean,S=0.7754,score=77.5",
       "quality_score": 0.0,
       "quality_band": "safety_rejected",
-      "global_rank": 358
+      "global_rank": 359
     },
     {
       "slug": "api-suanniao-shop",
@@ -39373,7 +39483,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.76,cap=0.64,csq=0.70,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.88,ine=0.89,ext=0.84]\nM:M2|conf:0.86\nR:age=225d,models=18,gate=clean,S=0.7754,score=77.5",
       "quality_score": 7.8,
       "quality_band": "medium_quality",
-      "global_rank": 359
+      "global_rank": 360
     },
     {
       "slug": "api-openai-labs-com",
@@ -39489,7 +39599,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.52,cap=0.93,csq=0.72,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.92,ine=0.76,ext=0.84]\nM:M2|conf:0.86\nR:age=280d,models=247,gate=clean,S=0.7719,score=77.2",
       "quality_score": 7.86,
       "quality_band": "medium_quality",
-      "global_rank": 360
+      "global_rank": 361
     },
     {
       "slug": "kudexapi-com",
@@ -39581,7 +39691,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.91,cap=0.75,csq=0.52,rel=0.56,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.92,ine=0.89,ext=0.84]\nM:M2|conf:0.86\nR:age=225d,models=14,gate=clean,S=0.7719,score=77.2",
       "quality_score": 0.0,
       "quality_band": "safety_rejected",
-      "global_rank": 361
+      "global_rank": 362
     },
     {
       "slug": "jucodex-com",
@@ -39696,7 +39806,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.52,cap=0.83,csq=0.72,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.94,ine=0.89,ext=0.84]\nM:M2|conf:0.86\nR:age=263d,models=32,gate=clean,S=0.7714,score=77.1",
       "quality_score": 7.86,
       "quality_band": "medium_quality",
-      "global_rank": 362
+      "global_rank": 363
     },
     {
       "slug": "console-lqapi-xyz",
@@ -39811,7 +39921,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.58,cap=0.86,csq=0.66,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.94,ine=0.89,ext=0.84]\nM:M2|conf:0.86\nR:age=140d,models=46,gate=clean,S=0.7714,score=77.1",
       "quality_score": 7.68,
       "quality_band": "medium_quality",
-      "global_rank": 363
+      "global_rank": 364
     },
     {
       "slug": "claude-proai-love",
@@ -39924,7 +40034,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.52,cap=0.67,csq=0.75,rel=0.85,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.90,ine=0.89,ext=0.90]\nM:M2|conf:0.86\nR:age=384d,models=25,gate=clean,S=0.7689,score=76.9",
       "quality_score": 8.34,
       "quality_band": "high_quality",
-      "global_rank": 364
+      "global_rank": 365
     },
     {
       "slug": "apibest-ai",
@@ -40038,7 +40148,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.58,cap=0.75,csq=0.72,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.92,ine=0.89,ext=0.84]\nM:M2|conf:0.86\nR:age=268d,models=37,gate=clean,S=0.7694,score=76.9",
       "quality_score": 7.86,
       "quality_band": "medium_quality",
-      "global_rank": 365
+      "global_rank": 366
     },
     {
       "slug": "xinggangai-com",
@@ -40122,7 +40232,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.54,cap=0.89,csq=0.71,rel=0.70,cer=0.72,aut=0.88,rev=0.79,evd=0.64,sov=0.94,ine=0.89,ext=0.84]\nM:M2|conf:0.64\nR:age=258d,models=101,gate=clean,S=0.7694,score=76.9",
       "quality_score": 7.19,
       "quality_band": "medium_quality",
-      "global_rank": 366
+      "global_rank": 367
     },
     {
       "slug": "lxooxlai-com",
@@ -40234,7 +40344,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.76,cap=0.59,csq=0.69,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.88,ine=0.89,ext=0.84]\nM:M2|conf:0.86\nR:age=206d,models=18,gate=clean,S=0.7684,score=76.8",
       "quality_score": 7.77,
       "quality_band": "medium_quality",
-      "global_rank": 367
+      "global_rank": 368
     },
     {
       "slug": "www-tokenage-ai",
@@ -40318,7 +40428,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.54,cap=0.85,csq=0.72,rel=0.70,cer=0.72,aut=0.88,rev=0.79,evd=0.64,sov=0.94,ine=0.89,ext=0.84]\nM:M2|conf:0.64\nR:age=271d,models=65,gate=clean,S=0.7674,score=76.7",
       "quality_score": 7.22,
       "quality_band": "medium_quality",
-      "global_rank": 368
+      "global_rank": 369
     },
     {
       "slug": "api-nuoda-vip",
@@ -40432,7 +40542,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.76,cap=0.59,csq=0.71,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.88,ine=0.76,ext=0.84]\nM:M2|conf:0.86\nR:age=232d,models=17,gate=clean,S=0.7659,score=76.6",
       "quality_score": 7.83,
       "quality_band": "medium_quality",
-      "global_rank": 369
+      "global_rank": 370
     },
     {
       "slug": "cc-nuoda-vip",
@@ -40546,7 +40656,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.76,cap=0.59,csq=0.71,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.88,ine=0.76,ext=0.84]\nM:M2|conf:0.86\nR:age=232d,models=17,gate=clean,S=0.7659,score=76.6",
       "quality_score": 7.83,
       "quality_band": "medium_quality",
-      "global_rank": 370
+      "global_rank": 371
     },
     {
       "slug": "vibecodingapi-ai",
@@ -40659,7 +40769,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.34,cap=0.88,csq=0.76,rel=0.85,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.90,ine=0.89,ext=0.90]\nM:M2|conf:0.86\nR:age=448d,models=145,gate=clean,S=0.7649,score=76.5",
       "quality_score": 8.37,
       "quality_band": "high_quality",
-      "global_rank": 371
+      "global_rank": 372
     },
     {
       "slug": "lxtech-icu",
@@ -40772,7 +40882,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.58,cap=0.71,csq=0.73,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.90,ine=0.89,ext=0.84]\nM:M2|conf:0.86\nR:age=314d,models=38,gate=clean,S=0.7644,score=76.4",
       "quality_score": 7.89,
       "quality_band": "medium_quality",
-      "global_rank": 372
+      "global_rank": 373
     },
     {
       "slug": "api-apichatgpt-top",
@@ -40886,7 +40996,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.91,cap=0.83,csq=0.44,rel=0.56,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.92,ine=0.89,ext=0.84]\nM:M2|conf:0.86\nR:age=222d,models=129,gate=clean,S=0.7639,score=76.4",
       "quality_score": 0.0,
       "quality_band": "safety_rejected",
-      "global_rank": 373
+      "global_rank": 374
     },
     {
       "slug": "api-zectai-com",
@@ -40989,7 +41099,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.72,cap=0.52,csq=0.73,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.86,ine=0.89,ext=0.84]\nM:M2|conf:0.86\nR:age=309d,models=8,gate=clean,S=0.7604,score=76.0",
       "quality_score": 7.89,
       "quality_band": "medium_quality",
-      "global_rank": 374
+      "global_rank": 375
     },
     {
       "slug": "comput-chat",
@@ -41071,7 +41181,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.76,cap=0.55,csq=0.67,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.88,ine=0.89,ext=0.84]\nM:M2|conf:0.86\nR:age=159d,models=6,gate=clean,S=0.7604,score=76.0",
       "quality_score": 7.71,
       "quality_band": "medium_quality",
-      "global_rank": 375
+      "global_rank": 376
     },
     {
       "slug": "realmrouter-cn",
@@ -41187,7 +41297,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.58,cap=0.82,csq=0.57,rel=0.77,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.94,ine=0.89,ext=0.90]\nM:M2|conf:0.86\nR:age=386d,models=63,gate=clean,S=0.7589,score=75.9",
       "quality_score": 0.0,
       "quality_band": "safety_rejected",
-      "global_rank": 376
+      "global_rank": 377
     },
     {
       "slug": "api-ofox-ai",
@@ -41272,7 +41382,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.54,cap=0.99,csq=0.75,rel=0.85,cer=0.72,aut=0.88,rev=0.79,evd=0.64,sov=0.66,ine=0.89,ext=0.90]\nM:M2|conf:0.64\nR:age=373d,models=151,gate=clean,S=0.7589,score=75.9",
       "quality_score": 7.7,
       "quality_band": "medium_quality",
-      "global_rank": 377
+      "global_rank": 378
     },
     {
       "slug": "buzzai-cc",
@@ -41387,7 +41497,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.76,cap=0.77,csq=0.72,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.66,ine=0.89,ext=0.84]\nM:M2|conf:0.86\nR:age=289d,models=30,gate=clean,S=0.7594,score=75.9",
       "quality_score": 7.86,
       "quality_band": "medium_quality",
-      "global_rank": 378
+      "global_rank": 379
     },
     {
       "slug": "new-aicode-us-com",
@@ -41499,7 +41609,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.52,cap=0.59,csq=0.75,rel=0.85,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.88,ine=0.89,ext=0.90]\nM:M2|conf:0.86\nR:age=388d,models=18,gate=clean,S=0.7579,score=75.8",
       "quality_score": 8.34,
       "quality_band": "high_quality",
-      "global_rank": 379
+      "global_rank": 380
     },
     {
       "slug": "zmzai-cn",
@@ -41617,7 +41727,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.72,cap=0.92,csq=0.52,rel=0.56,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.94,ine=0.76,ext=0.84]\nM:M2|conf:0.86\nR:age=226d,models=74,gate=clean,S=0.7569,score=75.7",
       "quality_score": 0.0,
       "quality_band": "safety_rejected",
-      "global_rank": 380
+      "global_rank": 381
     },
     {
       "slug": "ai2-qiqiai-top",
@@ -41734,7 +41844,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.76,cap=1.00,csq=0.42,rel=0.56,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.94,ine=0.89,ext=0.84]\nM:M2|conf:0.86\nR:age=184d,models=700,gate=clean,S=0.7574,score=75.7",
       "quality_score": 0.0,
       "quality_band": "safety_rejected",
-      "global_rank": 381
+      "global_rank": 382
     },
     {
       "slug": "www-ccode-dev",
@@ -41817,7 +41927,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.54,cap=0.78,csq=0.71,rel=0.70,cer=0.72,aut=0.88,rev=0.79,evd=0.64,sov=0.92,ine=0.89,ext=0.84]\nM:M2|conf:0.64\nR:age=233d,models=30,gate=clean,S=0.7554,score=75.5",
       "quality_score": 7.19,
       "quality_band": "medium_quality",
-      "global_rank": 382
+      "global_rank": 383
     },
     {
       "slug": "code-ppchat-vip",
@@ -41899,7 +42009,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.54,cap=0.62,csq=0.78,rel=0.85,cer=0.72,aut=0.88,rev=0.79,evd=0.64,sov=0.88,ine=0.76,ext=0.90]\nM:M2|conf:0.64\nR:age=530d,models=15,gate=clean,S=0.7544,score=75.4",
       "quality_score": 7.79,
       "quality_band": "medium_quality",
-      "global_rank": 383
+      "global_rank": 384
     },
     {
       "slug": "aizhongzhuan-com",
@@ -42012,7 +42122,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.52,cap=0.72,csq=0.72,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.90,ine=0.89,ext=0.84]\nM:M2|conf:0.86\nR:age=270d,models=47,gate=clean,S=0.7544,score=75.4",
       "quality_score": 7.86,
       "quality_band": "medium_quality",
-      "global_rank": 384
+      "global_rank": 385
     },
     {
       "slug": "www-hi-code-cc",
@@ -42095,7 +42205,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.54,cap=0.75,csq=0.72,rel=0.70,cer=0.72,aut=0.88,rev=0.79,evd=0.64,sov=0.92,ine=0.89,ext=0.84]\nM:M2|conf:0.64\nR:age=269d,models=23,gate=clean,S=0.7544,score=75.4",
       "quality_score": 7.22,
       "quality_band": "medium_quality",
-      "global_rank": 385
+      "global_rank": 386
     },
     {
       "slug": "tkbot-ai",
@@ -42211,7 +42321,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.52,cap=0.82,csq=0.64,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.94,ine=0.89,ext=0.84]\nM:M2|conf:0.86\nR:age=117d,models=44,gate=clean,S=0.7544,score=75.4",
       "quality_score": 7.62,
       "quality_band": "medium_quality",
-      "global_rank": 386
+      "global_rank": 387
     },
     {
       "slug": "code-ddsst-online",
@@ -42293,7 +42403,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.54,cap=0.62,csq=0.77,rel=0.85,cer=0.72,aut=0.88,rev=0.79,evd=0.64,sov=0.88,ine=0.76,ext=0.90]\nM:M2|conf:0.64\nR:age=498d,models=15,gate=clean,S=0.7524,score=75.2",
       "quality_score": 7.76,
       "quality_band": "medium_quality",
-      "global_rank": 387
+      "global_rank": 388
     },
     {
       "slug": "www-api000-com",
@@ -42375,7 +42485,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.54,cap=0.76,csq=0.72,rel=0.70,cer=0.72,aut=0.88,rev=0.79,evd=0.64,sov=0.90,ine=0.89,ext=0.84]\nM:M2|conf:0.64\nR:age=279d,models=39,gate=clean,S=0.7524,score=75.2",
       "quality_score": 7.22,
       "quality_band": "medium_quality",
-      "global_rank": 388
+      "global_rank": 389
     },
     {
       "slug": "api-hub-asia",
@@ -42488,7 +42598,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.58,cap=0.70,csq=0.67,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.90,ine=0.89,ext=0.84]\nM:M2|conf:0.86\nR:age=155d,models=20,gate=clean,S=0.7514,score=75.1",
       "quality_score": 7.71,
       "quality_band": "medium_quality",
-      "global_rank": 389
+      "global_rank": 390
     },
     {
       "slug": "www-storeapi-one",
@@ -42573,7 +42683,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.54,cap=0.74,csq=0.72,rel=0.70,cer=0.72,aut=0.88,rev=0.79,evd=0.64,sov=0.90,ine=0.89,ext=0.84]\nM:M2|conf:0.64\nR:age=274d,models=32,gate=clean,S=0.7504,score=75.0",
       "quality_score": 7.22,
       "quality_band": "medium_quality",
-      "global_rank": 390
+      "global_rank": 391
     },
     {
       "slug": "codeai-ysaikeji-cn",
@@ -42670,7 +42780,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.72,cap=0.46,csq=0.71,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.86,ine=0.89,ext=0.84]\nM:M2|conf:0.86\nR:age=234d,models=7,gate=clean,S=0.7504,score=75.0",
       "quality_score": 7.83,
       "quality_band": "medium_quality",
-      "global_rank": 391
+      "global_rank": 392
     },
     {
       "slug": "128api-cn",
@@ -42784,7 +42894,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.34,cap=0.87,csq=0.74,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.92,ine=0.89,ext=0.84]\nM:M2|conf:0.86\nR:age=325d,models=82,gate=clean,S=0.7494,score=74.9",
       "quality_score": 7.92,
       "quality_band": "medium_quality",
-      "global_rank": 392
+      "global_rank": 393
     },
     {
       "slug": "api-zeekai-cn-cc",
@@ -42876,7 +42986,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.58,cap=0.67,csq=0.69,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.88,ine=0.89,ext=0.84]\nM:M2|conf:0.86\nR:age=199d,models=24,gate=clean,S=0.7494,score=74.9",
       "quality_score": 7.77,
       "quality_band": "medium_quality",
-      "global_rank": 393
+      "global_rank": 394
     },
     {
       "slug": "freeapi-dgbmc-top",
@@ -42951,7 +43061,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.54,cap=0.55,csq=0.76,rel=0.85,cer=0.72,aut=0.88,rev=0.79,evd=0.64,sov=0.86,ine=0.89,ext=0.90]\nM:M2|conf:0.64\nR:age=436d,models=11,gate=clean,S=0.7469,score=74.7",
       "quality_score": 7.73,
       "quality_band": "medium_quality",
-      "global_rank": 394
+      "global_rank": 395
     },
     {
       "slug": "api-sbbbbbbbbb-xyz",
@@ -43066,7 +43176,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.52,cap=0.72,csq=0.71,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.90,ine=0.76,ext=0.84]\nM:M2|conf:0.86\nR:age=253d,models=27,gate=clean,S=0.7459,score=74.6",
       "quality_score": 7.83,
       "quality_band": "medium_quality",
-      "global_rank": 395
+      "global_rank": 396
     },
     {
       "slug": "omnixai-cn",
@@ -43180,7 +43290,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.52,cap=0.66,csq=0.72,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.88,ine=0.89,ext=0.84]\nM:M2|conf:0.86\nR:age=277d,models=36,gate=clean,S=0.7454,score=74.5",
       "quality_score": 7.86,
       "quality_band": "medium_quality",
-      "global_rank": 396
+      "global_rank": 397
     },
     {
       "slug": "vip-aipro-love",
@@ -43293,7 +43403,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.34,cap=0.67,csq=0.76,rel=0.85,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.90,ine=0.89,ext=0.90]\nM:M2|conf:0.86\nR:age=428d,models=27,gate=clean,S=0.7439,score=74.4",
       "quality_score": 8.37,
       "quality_band": "high_quality",
-      "global_rank": 397
+      "global_rank": 398
     },
     {
       "slug": "ai-wenmodel-com",
@@ -43390,7 +43500,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.52,cap=0.68,csq=0.70,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.88,ine=0.89,ext=0.84]\nM:M2|conf:0.86\nR:age=208d,models=47,gate=clean,S=0.7434,score=74.3",
       "quality_score": 7.8,
       "quality_band": "medium_quality",
-      "global_rank": 398
+      "global_rank": 399
     },
     {
       "slug": "api-deepai-wang",
@@ -43502,7 +43612,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.52,cap=0.65,csq=0.65,rel=0.77,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.88,ine=0.89,ext=0.90]\nM:M2|conf:0.86\nR:age=903d,models=19,gate=clean,S=0.7399,score=74.0",
       "quality_score": 0.0,
       "quality_band": "safety_rejected",
-      "global_rank": 399
+      "global_rank": 400
     },
     {
       "slug": "newus-uniqueding-xyz",
@@ -43608,7 +43718,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.72,cap=0.50,csq=0.57,rel=0.77,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.88,ine=0.89,ext=0.90]\nM:M2|conf:0.86\nR:age=915d,models=10,gate=clean,S=0.7389,score=73.9",
       "quality_score": 0.0,
       "quality_band": "safety_rejected",
-      "global_rank": 400
+      "global_rank": 401
     },
     {
       "slug": "api-uglycat-cc",
@@ -43690,7 +43800,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.54,cap=0.75,csq=0.61,rel=0.77,cer=0.72,aut=0.88,rev=0.79,evd=0.64,sov=0.90,ine=0.89,ext=0.90]\nM:M2|conf:0.64\nR:age=632d,models=23,gate=clean,S=0.7389,score=73.9",
       "quality_score": 0.0,
       "quality_band": "safety_rejected",
-      "global_rank": 401
+      "global_rank": 402
     },
     {
       "slug": "newapi-gs",
@@ -43803,7 +43913,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.34,cap=0.82,csq=0.73,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.90,ine=0.89,ext=0.84]\nM:M2|conf:0.86\nR:age=290d,models=77,gate=clean,S=0.7394,score=73.9",
       "quality_score": 7.89,
       "quality_band": "medium_quality",
-      "global_rank": 402
+      "global_rank": 403
     },
     {
       "slug": "ai-wisech-com",
@@ -43905,7 +44015,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.52,cap=0.62,csq=0.71,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.88,ine=0.89,ext=0.84]\nM:M2|conf:0.86\nR:age=248d,models=36,gate=clean,S=0.7394,score=73.9",
       "quality_score": 7.83,
       "quality_band": "medium_quality",
-      "global_rank": 403
+      "global_rank": 404
     },
     {
       "slug": "fast-sbbbbbbbbb-xyz",
@@ -44020,7 +44130,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.52,cap=0.67,csq=0.70,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.90,ine=0.76,ext=0.84]\nM:M2|conf:0.86\nR:age=213d,models=27,gate=clean,S=0.7389,score=73.9",
       "quality_score": 7.8,
       "quality_band": "medium_quality",
-      "global_rank": 404
+      "global_rank": 405
     },
     {
       "slug": "www-jishuya-net",
@@ -44102,7 +44212,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.54,cap=0.70,csq=0.68,rel=0.70,cer=0.72,aut=0.88,rev=0.79,evd=0.64,sov=0.90,ine=0.89,ext=0.84]\nM:M2|conf:0.64\nR:age=177d,models=20,gate=clean,S=0.7384,score=73.8",
       "quality_score": 7.1,
       "quality_band": "medium_quality",
-      "global_rank": 405
+      "global_rank": 406
     },
     {
       "slug": "maxtopai-cc",
@@ -44200,7 +44310,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.58,cap=0.47,csq=0.71,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.86,ine=0.89,ext=0.84]\nM:M2|conf:0.86\nR:age=235d,models=8,gate=clean,S=0.7304,score=73.0",
       "quality_score": 7.83,
       "quality_band": "medium_quality",
-      "global_rank": 406
+      "global_rank": 407
     },
     {
       "slug": "monotoo-shop",
@@ -44272,7 +44382,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.54,cap=0.54,csq=0.71,rel=0.70,cer=0.72,aut=0.88,rev=0.79,evd=0.64,sov=0.90,ine=0.89,ext=0.84]\nM:M2|conf:0.64\nR:age=247d,models=6,gate=clean,S=0.7284,score=72.8",
       "quality_score": 7.19,
       "quality_band": "medium_quality",
-      "global_rank": 407
+      "global_rank": 408
     },
     {
       "slug": "lancerouter-ai",
@@ -44385,7 +44495,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.34,cap=0.67,csq=0.74,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.90,ine=0.89,ext=0.84]\nM:M2|conf:0.86\nR:age=341d,models=26,gate=clean,S=0.7264,score=72.6",
       "quality_score": 7.92,
       "quality_band": "medium_quality",
-      "global_rank": 408
+      "global_rank": 409
     },
     {
       "slug": "ddd666api-com",
@@ -44481,7 +44591,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.91,cap=0.50,csq=0.44,rel=0.56,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.88,ine=0.89,ext=0.84]\nM:M2|conf:0.86\nR:age=208d,models=10,gate=clean,S=0.7249,score=72.5",
       "quality_score": 0.0,
       "quality_band": "safety_rejected",
-      "global_rank": 409
+      "global_rank": 410
     },
     {
       "slug": "aiapi-aixia-tech",
@@ -44573,7 +44683,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.52,cap=0.46,csq=0.73,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.86,ine=0.89,ext=0.84]\nM:M2|conf:0.86\nR:age=301d,models=7,gate=clean,S=0.7244,score=72.4",
       "quality_score": 7.89,
       "quality_band": "medium_quality",
-      "global_rank": 410
+      "global_rank": 411
     },
     {
       "slug": "api-openport-cc",
@@ -44686,7 +44796,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.34,cap=0.69,csq=0.72,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.90,ine=0.89,ext=0.84]\nM:M2|conf:0.86\nR:age=263d,models=19,gate=clean,S=0.7244,score=72.4",
       "quality_score": 7.86,
       "quality_band": "medium_quality",
-      "global_rank": 411
+      "global_rank": 412
     },
     {
       "slug": "cc-honoursoft-cn",
@@ -44797,7 +44907,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.52,cap=0.64,csq=0.58,rel=0.77,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.86,ine=0.89,ext=0.90]\nM:M2|conf:0.86\nR:age=420d,models=19,gate=clean,S=0.7219,score=72.2",
       "quality_score": 0.0,
       "quality_band": "safety_rejected",
-      "global_rank": 412
+      "global_rank": 413
     },
     {
       "slug": "www-aiaimark-com",
@@ -44882,7 +44992,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.54,cap=0.90,csq=0.67,rel=0.70,cer=0.72,aut=0.88,rev=0.79,evd=0.64,sov=0.66,ine=0.89,ext=0.84]\nM:M2|conf:0.64\nR:age=153d,models=56,gate=clean,S=0.7204,score=72.0",
       "quality_score": 7.07,
       "quality_band": "medium_quality",
-      "global_rank": 413
+      "global_rank": 414
     },
     {
       "slug": "www-rsiai-net",
@@ -44961,7 +45071,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.54,cap=0.57,csq=0.65,rel=0.70,cer=0.72,aut=0.88,rev=0.79,evd=0.64,sov=0.88,ine=0.89,ext=0.84]\nM:M2|conf:0.64\nR:age=123d,models=14,gate=clean,S=0.7164,score=71.6",
       "quality_score": 7.01,
       "quality_band": "medium_quality",
-      "global_rank": 414
+      "global_rank": 415
     },
     {
       "slug": "xiamiapi-xyz",
@@ -45073,7 +45183,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.34,cap=0.61,csq=0.72,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.88,ine=0.89,ext=0.84]\nM:M2|conf:0.86\nR:age=266d,models=21,gate=clean,S=0.7134,score=71.3",
       "quality_score": 7.86,
       "quality_band": "medium_quality",
-      "global_rank": 415
+      "global_rank": 416
     },
     {
       "slug": "www-apiddt-com",
@@ -45160,7 +45270,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.54,cap=0.87,csq=0.50,rel=0.56,cer=0.72,aut=0.88,rev=0.79,evd=0.64,sov=0.94,ine=0.76,ext=0.84]\nM:M2|conf:0.64\nR:age=180d,models=75,gate=clean,S=0.7119,score=71.2",
       "quality_score": 0.0,
       "quality_band": "safety_rejected",
-      "global_rank": 416
+      "global_rank": 417
     },
     {
       "slug": "agent-apixyz-cn",
@@ -45261,7 +45371,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.72,cap=0.50,csq=0.53,rel=0.56,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.86,ine=0.89,ext=0.84]\nM:M2|conf:0.86\nR:age=242d,models=11,gate=clean,S=0.7114,score=71.1",
       "quality_score": 0.0,
       "quality_band": "safety_rejected",
-      "global_rank": 417
+      "global_rank": 418
     },
     {
       "slug": "api-coreapi-com-cn",
@@ -45373,7 +45483,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.34,cap=0.67,csq=0.66,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.88,ine=0.89,ext=0.84]\nM:M2|conf:0.86\nR:age=138d,models=41,gate=clean,S=0.7074,score=70.7",
       "quality_score": 7.68,
       "quality_band": "medium_quality",
-      "global_rank": 418
+      "global_rank": 419
     },
     {
       "slug": "api-pauren-xyz",
@@ -45488,7 +45598,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.76,cap=0.57,csq=0.42,rel=0.56,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.88,ine=0.89,ext=0.84]\nM:M2|conf:0.86\nR:age=170d,models=23,gate=clean,S=0.7054,score=70.5",
       "quality_score": 0.0,
       "quality_band": "safety_rejected",
-      "global_rank": 419
+      "global_rank": 420
     },
     {
       "slug": "api-xag-api-com",
@@ -45602,7 +45712,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.91,cap=0.69,csq=0.22,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.92,ine=0.89,ext=0.76]\nM:M2|conf:0.86\nR:age=0d,models=20,gate=clean,S=0.7049,score=70.5",
       "quality_score": 5.3,
       "quality_band": "medium_quality",
-      "global_rank": 420
+      "global_rank": 421
     },
     {
       "slug": "api-token8341-com",
@@ -45715,7 +45825,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.52,cap=0.70,csq=0.51,rel=0.56,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.90,ine=0.89,ext=0.84]\nM:M2|conf:0.86\nR:age=206d,models=35,gate=clean,S=0.7034,score=70.3",
       "quality_score": 0.0,
       "quality_band": "safety_rejected",
-      "global_rank": 421
+      "global_rank": 422
     },
     {
       "slug": "lztoken-top",
@@ -45821,7 +45931,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.34,cap=0.55,csq=0.71,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.86,ine=0.89,ext=0.84]\nM:M2|conf:0.86\nR:age=258d,models=11,gate=clean,S=0.7024,score=70.2",
       "quality_score": 7.83,
       "quality_band": "medium_quality",
-      "global_rank": 422
+      "global_rank": 423
     },
     {
       "slug": "flushapi-fun",
@@ -45935,7 +46045,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.76,cap=0.72,csq=0.22,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.92,ine=0.89,ext=0.76]\nM:M3|conf:0.86\nR:age=0d,models=16,gate=clean,S=0.6854,score=68.5",
       "quality_score": 5.3,
       "quality_band": "medium_quality",
-      "global_rank": 423
+      "global_rank": 424
     },
     {
       "slug": "api-akane-win",
@@ -46053,7 +46163,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.78,cap=0.96,csq=0.95,rel=0.85,cer=0.91,aut=0.88,rev=0.79,evd=0.24,sov=0.94,ine=0.89,ext=0.90]\nM:M5|conf:0.24\nR:age=3587d,models=113,gate=epistemic_hold,S=0.8716,score=54.9",
       "quality_score": 4.69,
       "quality_band": "low_quality_surcharge",
-      "global_rank": 424
+      "global_rank": 425
     },
     {
       "slug": "api-uu6-top",
@@ -46169,7 +46279,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.34,cap=0.77,csq=0.94,rel=0.85,cer=0.91,aut=0.88,rev=0.79,evd=0.24,sov=0.92,ine=0.89,ext=0.90]\nM:M5|conf:0.24\nR:age=3311d,models=27,gate=epistemic_hold,S=0.7816,score=54.9",
       "quality_score": 4.67,
       "quality_band": "low_quality_surcharge",
-      "global_rank": 425
+      "global_rank": 426
     },
     {
       "slug": "aiwts-com",
@@ -46287,7 +46397,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.34,cap=0.87,csq=0.94,rel=0.85,cer=0.91,aut=0.88,rev=0.79,evd=0.24,sov=0.94,ine=0.76,ext=0.90]\nM:M5|conf:0.24\nR:age=3074d,models=74,gate=epistemic_hold,S=0.7881,score=54.9",
       "quality_score": 4.67,
       "quality_band": "low_quality_surcharge",
-      "global_rank": 426
+      "global_rank": 427
     },
     {
       "slug": "boxying-com",
@@ -46400,7 +46510,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.52,cap=0.65,csq=0.93,rel=0.85,cer=0.91,aut=0.88,rev=0.79,evd=0.24,sov=0.90,ine=0.89,ext=0.90]\nM:M5|conf:0.24\nR:age=2993d,models=21,gate=epistemic_hold,S=0.7916,score=54.9",
       "quality_score": 4.65,
       "quality_band": "low_quality_surcharge",
-      "global_rank": 427
+      "global_rank": 428
     },
     {
       "slug": "api-xty-app",
@@ -46518,7 +46628,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.34,cap=1.00,csq=0.92,rel=0.85,cer=0.91,aut=0.88,rev=0.79,evd=0.24,sov=0.94,ine=0.76,ext=0.90]\nM:M5|conf:0.24\nR:age=2699d,models=433,gate=epistemic_hold,S=0.7971,score=54.9",
       "quality_score": 4.63,
       "quality_band": "low_quality_surcharge",
-      "global_rank": 428
+      "global_rank": 429
     },
     {
       "slug": "ai-model-chinaz-net",
@@ -46631,7 +46741,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.34,cap=0.78,csq=0.84,rel=0.85,cer=0.91,aut=0.88,rev=0.79,evd=0.24,sov=0.90,ine=0.89,ext=0.90]\nM:M5|conf:0.24\nR:age=2586d,models=127,gate=epistemic_hold,S=0.7596,score=54.9",
       "quality_score": 4.5,
       "quality_band": "low_quality_surcharge",
-      "global_rank": 429
+      "global_rank": 430
     },
     {
       "slug": "free-suyu-io",
@@ -46709,7 +46819,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.54,cap=0.67,csq=0.92,rel=0.85,cer=0.29,aut=0.88,rev=0.62,evd=0.50,sov=0.66,ine=0.89,ext=0.90]\nM:M5|conf:0.29\nR:age=2535d,models=9,gate=epistemic_hold,S=0.7197,score=54.9",
       "quality_score": 4.14,
       "quality_band": "low_quality_surcharge",
-      "global_rank": 430
+      "global_rank": 431
     },
     {
       "slug": "flymux-com",
@@ -46822,7 +46932,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.52,cap=0.67,csq=0.92,rel=0.85,cer=0.91,aut=0.88,rev=0.79,evd=0.24,sov=0.90,ine=0.89,ext=0.90]\nM:M5|conf:0.24\nR:age=2483d,models=26,gate=epistemic_hold,S=0.7916,score=54.9",
       "quality_score": 4.63,
       "quality_band": "low_quality_surcharge",
-      "global_rank": 431
+      "global_rank": 432
     },
     {
       "slug": "api-dli-li",
@@ -46938,7 +47048,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.58,cap=0.90,csq=0.89,rel=0.85,cer=0.91,aut=0.88,rev=0.79,evd=0.24,sov=0.94,ine=0.89,ext=0.90]\nM:M5|conf:0.24\nR:age=1925d,models=94,gate=epistemic_hold,S=0.8236,score=54.9",
       "quality_score": 4.58,
       "quality_band": "low_quality_surcharge",
-      "global_rank": 432
+      "global_rank": 433
     },
     {
       "slug": "predibase-com",
@@ -47009,7 +47119,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.91,cap=0.67,csq=0.71,rel=0.25,cer=0.29,aut=0.88,rev=0.70,evd=0.50,sov=0.86,ine=0.89,ext=0.93]\nM:M5|conf:0.29\nR:age=1923d,models=40,gate=epistemic_hold,S=0.7482,score=54.9",
       "quality_score": 0.0,
       "quality_band": "safety_rejected",
-      "global_rank": 433
+      "global_rank": 434
     },
     {
       "slug": "chatapi-nloli-xyz",
@@ -47125,7 +47235,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.34,cap=0.86,csq=0.87,rel=0.85,cer=0.91,aut=0.88,rev=0.79,evd=0.24,sov=0.94,ine=0.89,ext=0.90]\nM:M5|conf:0.24\nR:age=1491d,models=39,gate=epistemic_hold,S=0.7796,score=54.9",
       "quality_score": 4.55,
       "quality_band": "low_quality_surcharge",
-      "global_rank": 434
+      "global_rank": 435
     },
     {
       "slug": "ai-comfly-org",
@@ -47241,7 +47351,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.52,cap=1.00,csq=0.86,rel=0.85,cer=0.91,aut=0.88,rev=0.79,evd=0.24,sov=0.94,ine=0.89,ext=0.90]\nM:M5|conf:0.24\nR:age=1384d,models=1086,gate=epistemic_hold,S=0.8186,score=54.9",
       "quality_score": 4.53,
       "quality_band": "low_quality_surcharge",
-      "global_rank": 435
+      "global_rank": 436
     },
     {
       "slug": "api-chatgptid-net",
@@ -47354,7 +47464,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.34,cap=0.74,csq=0.86,rel=0.85,cer=0.91,aut=0.88,rev=0.79,evd=0.24,sov=0.90,ine=0.89,ext=0.90]\nM:M5|conf:0.24\nR:age=1337d,models=53,gate=epistemic_hold,S=0.7596,score=54.9",
       "quality_score": 4.53,
       "quality_band": "low_quality_surcharge",
-      "global_rank": 436
+      "global_rank": 437
     },
     {
       "slug": "iai-iisbo-com",
@@ -47470,7 +47580,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.34,cap=1.00,csq=0.86,rel=0.85,cer=0.91,aut=0.88,rev=0.79,evd=0.24,sov=0.94,ine=0.89,ext=0.90]\nM:M5|conf:0.24\nR:age=1334d,models=343,gate=epistemic_hold,S=0.7916,score=54.9",
       "quality_score": 4.53,
       "quality_band": "low_quality_surcharge",
-      "global_rank": 437
+      "global_rank": 438
     },
     {
       "slug": "gptgod-cloud",
@@ -47538,7 +47648,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.54,cap=0.41,csq=0.85,rel=0.85,cer=0.29,aut=0.88,rev=0.62,evd=0.50,sov=0.76,ine=0.89,ext=0.90]\nM:M5|conf:0.29\nR:age=1249d,models=6,gate=epistemic_hold,S=0.6947,score=54.9",
       "quality_score": 4.02,
       "quality_band": "low_quality_surcharge",
-      "global_rank": 438
+      "global_rank": 439
     },
     {
       "slug": "vsllm-com",
@@ -47654,7 +47764,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.52,cap=0.93,csq=0.85,rel=0.85,cer=0.91,aut=0.88,rev=0.79,evd=0.24,sov=0.94,ine=0.89,ext=0.90]\nM:M5|conf:0.24\nR:age=1209d,models=80,gate=epistemic_hold,S=0.8096,score=54.9",
       "quality_score": 4.51,
       "quality_band": "low_quality_surcharge",
-      "global_rank": 439
+      "global_rank": 440
     },
     {
       "slug": "one-api-bltcy-top",
@@ -47772,7 +47882,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.52,cap=1.00,csq=0.67,rel=0.77,cer=0.91,aut=0.88,rev=0.79,evd=0.24,sov=0.94,ine=0.76,ext=0.90]\nM:M5|conf:0.24\nR:age=1199d,models=1081,gate=epistemic_hold,S=0.7701,score=54.9",
       "quality_score": 0.0,
       "quality_band": "safety_rejected",
-      "global_rank": 440
+      "global_rank": 441
     },
     {
       "slug": "kapibala-asia",
@@ -47888,7 +47998,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.52,cap=0.84,csq=0.84,rel=0.85,cer=0.86,aut=0.88,rev=0.79,evd=0.24,sov=0.94,ine=0.89,ext=0.90]\nM:M5|conf:0.24\nR:age=1038d,models=54,gate=epistemic_hold,S=0.7971,score=54.9",
       "quality_score": 4.44,
       "quality_band": "low_quality_surcharge",
-      "global_rank": 441
+      "global_rank": 442
     },
     {
       "slug": "ai-soruxgpt-com",
@@ -48005,7 +48115,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.76,cap=1.00,csq=0.84,rel=0.85,cer=0.86,aut=0.88,rev=0.79,evd=0.24,sov=0.94,ine=0.89,ext=0.90]\nM:M5|conf:0.24\nR:age=1036d,models=960,gate=epistemic_hold,S=0.8491,score=54.9",
       "quality_score": 4.44,
       "quality_band": "low_quality_surcharge",
-      "global_rank": 442
+      "global_rank": 443
     },
     {
       "slug": "api-qinzhiai-com",
@@ -48126,7 +48236,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.78,cap=1.00,csq=0.84,rel=0.85,cer=0.86,aut=0.88,rev=0.79,evd=0.24,sov=0.94,ine=0.76,ext=0.90]\nM:M5|conf:0.24\nR:age=1012d,models=701,gate=epistemic_hold,S=0.8456,score=54.9",
       "quality_score": 4.44,
       "quality_band": "low_quality_surcharge",
-      "global_rank": 443
+      "global_rank": 444
     },
     {
       "slug": "qinzhiai-com",
@@ -48247,7 +48357,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.78,cap=1.00,csq=0.84,rel=0.85,cer=0.86,aut=0.88,rev=0.79,evd=0.24,sov=0.94,ine=0.76,ext=0.90]\nM:M5|conf:0.24\nR:age=1012d,models=701,gate=epistemic_hold,S=0.8456,score=54.9",
       "quality_score": 4.44,
       "quality_band": "low_quality_surcharge",
-      "global_rank": 444
+      "global_rank": 445
     },
     {
       "slug": "api-996444-cn",
@@ -48363,7 +48473,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.78,cap=0.93,csq=0.84,rel=0.85,cer=0.86,aut=0.88,rev=0.79,evd=0.24,sov=0.94,ine=0.89,ext=0.90]\nM:M5|conf:0.24\nR:age=1003d,models=141,gate=epistemic_hold,S=0.8451,score=54.9",
       "quality_score": 4.44,
       "quality_band": "low_quality_surcharge",
-      "global_rank": 445
+      "global_rank": 446
     },
     {
       "slug": "onetoken-one",
@@ -48479,7 +48589,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.34,cap=0.95,csq=0.84,rel=0.85,cer=0.86,aut=0.88,rev=0.79,evd=0.24,sov=0.94,ine=0.89,ext=0.90]\nM:M5|conf:0.24\nR:age=1000d,models=103,gate=epistemic_hold,S=0.7811,score=54.9",
       "quality_score": 4.44,
       "quality_band": "low_quality_surcharge",
-      "global_rank": 446
+      "global_rank": 447
     },
     {
       "slug": "api-ytea-top",
@@ -48595,7 +48705,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.34,cap=0.91,csq=0.83,rel=0.85,cer=0.86,aut=0.88,rev=0.79,evd=0.24,sov=0.94,ine=0.89,ext=0.90]\nM:M5|conf:0.24\nR:age=941d,models=112,gate=epistemic_hold,S=0.7751,score=54.9",
       "quality_score": 4.42,
       "quality_band": "low_quality_surcharge",
-      "global_rank": 447
+      "global_rank": 448
     },
     {
       "slug": "api-bltcy-ai",
@@ -48713,7 +48823,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.52,cap=1.00,csq=0.65,rel=0.77,cer=0.86,aut=0.88,rev=0.79,evd=0.24,sov=0.94,ine=0.76,ext=0.90]\nM:M5|conf:0.24\nR:age=926d,models=1081,gate=epistemic_hold,S=0.7646,score=54.9",
       "quality_score": 0.0,
       "quality_band": "safety_rejected",
-      "global_rank": 448
+      "global_rank": 449
     },
     {
       "slug": "llmapi-pro",
@@ -48799,7 +48909,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.54,cap=0.77,csq=0.83,rel=0.85,cer=0.29,aut=0.88,rev=0.62,evd=0.50,sov=0.66,ine=0.89,ext=0.90]\nM:M5|conf:0.29\nR:age=898d,models=28,gate=epistemic_hold,S=0.7117,score=54.9",
       "quality_score": 3.98,
       "quality_band": "low_quality_surcharge",
-      "global_rank": 449
+      "global_rank": 450
     },
     {
       "slug": "code-leessmin-com",
@@ -48913,7 +49023,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.78,cap=0.76,csq=0.82,rel=0.85,cer=0.86,aut=0.88,rev=0.79,evd=0.24,sov=0.94,ine=0.89,ext=0.90]\nM:M5|conf:0.24\nR:age=862d,models=15,gate=epistemic_hold,S=0.8241,score=54.9",
       "quality_score": 4.4,
       "quality_band": "low_quality_surcharge",
-      "global_rank": 450
+      "global_rank": 451
     },
     {
       "slug": "api-hopeai-cc",
@@ -49029,7 +49139,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.52,cap=1.00,csq=0.82,rel=0.85,cer=0.86,aut=0.88,rev=0.79,evd=0.24,sov=0.94,ine=0.89,ext=0.90]\nM:M5|conf:0.24\nR:age=859d,models=542,gate=epistemic_hold,S=0.8091,score=54.9",
       "quality_score": 4.4,
       "quality_band": "low_quality_surcharge",
-      "global_rank": 451
+      "global_rank": 452
     },
     {
       "slug": "aizex-top",
@@ -49144,7 +49254,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.52,cap=0.93,csq=0.82,rel=0.85,cer=0.86,aut=0.88,rev=0.79,evd=0.24,sov=0.94,ine=0.89,ext=0.90]\nM:M5|conf:0.24\nR:age=852d,models=99,gate=epistemic_hold,S=0.8021,score=54.9",
       "quality_score": 4.4,
       "quality_band": "low_quality_surcharge",
-      "global_rank": 452
+      "global_rank": 453
     },
     {
       "slug": "zzshu-cc",
@@ -49260,7 +49370,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.72,cap=1.00,csq=0.81,rel=0.85,cer=0.86,aut=0.88,rev=0.79,evd=0.24,sov=0.94,ine=0.89,ext=0.90]\nM:M5|conf:0.24\nR:age=776d,models=177,gate=epistemic_hold,S=0.8371,score=54.9",
       "quality_score": 4.38,
       "quality_band": "low_quality_surcharge",
-      "global_rank": 453
+      "global_rank": 454
     },
     {
       "slug": "kg-api-cloud",
@@ -49376,7 +49486,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.52,cap=1.00,csq=0.63,rel=0.77,cer=0.86,aut=0.88,rev=0.79,evd=0.24,sov=0.94,ine=0.89,ext=0.90]\nM:M5|conf:0.24\nR:age=755d,models=1081,gate=epistemic_hold,S=0.7671,score=54.9",
       "quality_score": 0.0,
       "quality_band": "safety_rejected",
-      "global_rank": 454
+      "global_rank": 455
     },
     {
       "slug": "api-xkj666-top",
@@ -49492,7 +49602,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.76,cap=0.92,csq=0.80,rel=0.85,cer=0.86,aut=0.88,rev=0.79,evd=0.24,sov=0.94,ine=0.89,ext=0.90]\nM:M5|conf:0.24\nR:age=682d,models=117,gate=epistemic_hold,S=0.8331,score=54.9",
       "quality_score": 4.37,
       "quality_band": "low_quality_surcharge",
-      "global_rank": 455
+      "global_rank": 456
     },
     {
       "slug": "wish-sillydream-top",
@@ -49608,7 +49718,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.34,cap=1.00,csq=0.80,rel=0.85,cer=0.86,aut=0.88,rev=0.79,evd=0.24,sov=0.94,ine=0.89,ext=0.90]\nM:M5|conf:0.24\nR:age=662d,models=361,gate=epistemic_hold,S=0.7781,score=54.9",
       "quality_score": 4.37,
       "quality_band": "low_quality_surcharge",
-      "global_rank": 456
+      "global_rank": 457
     },
     {
       "slug": "gpt-agent-cc",
@@ -49724,7 +49834,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.34,cap=0.93,csq=0.80,rel=0.85,cer=0.86,aut=0.88,rev=0.79,evd=0.24,sov=0.94,ine=0.89,ext=0.90]\nM:M5|conf:0.24\nR:age=647d,models=83,gate=epistemic_hold,S=0.7711,score=54.9",
       "quality_score": 4.37,
       "quality_band": "low_quality_surcharge",
-      "global_rank": 457
+      "global_rank": 458
     },
     {
       "slug": "airouter-mxyhi-com",
@@ -49840,7 +49950,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.78,cap=0.92,csq=0.80,rel=0.85,cer=0.86,aut=0.88,rev=0.79,evd=0.24,sov=0.94,ine=0.89,ext=0.90]\nM:M5|conf:0.24\nR:age=644d,models=118,gate=epistemic_hold,S=0.8361,score=54.9",
       "quality_score": 4.37,
       "quality_band": "low_quality_surcharge",
-      "global_rank": 458
+      "global_rank": 459
     },
     {
       "slug": "api-supxh-xin",
@@ -49957,7 +50067,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.34,cap=1.00,csq=0.80,rel=0.85,cer=0.86,aut=0.88,rev=0.79,evd=0.24,sov=0.94,ine=0.89,ext=0.90]\nM:M5|conf:0.24\nR:age=642d,models=186,gate=epistemic_hold,S=0.7781,score=54.9",
       "quality_score": 4.37,
       "quality_band": "low_quality_surcharge",
-      "global_rank": 459
+      "global_rank": 460
     },
     {
       "slug": "magic666-top",
@@ -50073,7 +50183,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.76,cap=1.00,csq=0.80,rel=0.85,cer=0.29,aut=0.88,rev=0.79,evd=0.24,sov=0.94,ine=0.34,ext=0.90]\nM:M5|conf:0.24\nR:age=639d,models=454,gate=epistemic_hold,S=0.7965,score=54.9",
       "quality_score": 3.71,
       "quality_band": "low_quality_surcharge",
-      "global_rank": 460
+      "global_rank": 461
     },
     {
       "slug": "llm-all-pro",
@@ -50189,7 +50299,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.58,cap=0.92,csq=0.78,rel=0.85,cer=0.29,aut=0.88,rev=0.79,evd=0.88,sov=0.94,ine=0.34,ext=0.90]\nM:M5|conf:0.29\nR:age=532d,models=73,gate=epistemic_hold,S=0.7703,score=54.9",
       "quality_score": 4.23,
       "quality_band": "low_quality_surcharge",
-      "global_rank": 461
+      "global_rank": 462
     },
     {
       "slug": "wolfai-top",
@@ -50305,7 +50415,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.52,cap=0.92,csq=0.78,rel=0.85,cer=0.86,aut=0.88,rev=0.79,evd=0.24,sov=0.94,ine=0.89,ext=0.90]\nM:M5|conf:0.24\nR:age=518d,models=117,gate=epistemic_hold,S=0.7931,score=54.9",
       "quality_score": 4.33,
       "quality_band": "low_quality_surcharge",
-      "global_rank": 462
+      "global_rank": 463
     },
     {
       "slug": "ai-juguang-chat",
@@ -50420,7 +50530,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.34,cap=0.90,csq=0.77,rel=0.85,cer=0.86,aut=0.88,rev=0.79,evd=0.24,sov=0.94,ine=0.89,ext=0.90]\nM:M5|conf:0.24\nR:age=502d,models=118,gate=epistemic_hold,S=0.7621,score=54.9",
       "quality_score": 4.32,
       "quality_band": "low_quality_surcharge",
-      "global_rank": 463
+      "global_rank": 464
     },
     {
       "slug": "clauddy-com",
@@ -50534,7 +50644,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.52,cap=0.77,csq=0.77,rel=0.85,cer=0.86,aut=0.88,rev=0.79,evd=0.24,sov=0.92,ine=0.89,ext=0.90]\nM:M5|conf:0.24\nR:age=492d,models=46,gate=epistemic_hold,S=0.7731,score=54.9",
       "quality_score": 4.32,
       "quality_band": "low_quality_surcharge",
-      "global_rank": 464
+      "global_rank": 465
     },
     {
       "slug": "max-openai365-top",
@@ -50650,7 +50760,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.34,cap=1.00,csq=0.77,rel=0.85,cer=0.86,aut=0.88,rev=0.79,evd=0.24,sov=0.94,ine=0.89,ext=0.90]\nM:M5|conf:0.24\nR:age=486d,models=373,gate=epistemic_hold,S=0.7721,score=54.9",
       "quality_score": 4.32,
       "quality_band": "low_quality_surcharge",
-      "global_rank": 465
+      "global_rank": 466
     },
     {
       "slug": "api-dawclaudecode-com",
@@ -50769,7 +50879,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.34,cap=0.89,csq=0.76,rel=0.85,cer=0.86,aut=0.88,rev=0.79,evd=0.24,sov=0.94,ine=0.76,ext=0.90]\nM:M5|conf:0.24\nR:age=438d,models=54,gate=epistemic_hold,S=0.7526,score=54.9",
       "quality_score": 4.3,
       "quality_band": "low_quality_surcharge",
-      "global_rank": 466
+      "global_rank": 467
     },
     {
       "slug": "linkapi-ai",
@@ -50887,7 +50997,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.76,cap=0.94,csq=0.76,rel=0.85,cer=0.86,aut=0.88,rev=0.79,evd=0.24,sov=0.94,ine=0.89,ext=0.90]\nM:M5|conf:0.24\nR:age=435d,models=153,gate=epistemic_hold,S=0.8271,score=54.9",
       "quality_score": 4.3,
       "quality_band": "low_quality_surcharge",
-      "global_rank": 467
+      "global_rank": 468
     },
     {
       "slug": "api-gemai-cc",
@@ -51005,7 +51115,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.34,cap=1.00,csq=0.76,rel=0.85,cer=0.86,aut=0.88,rev=0.79,evd=0.24,sov=0.94,ine=0.76,ext=0.90]\nM:M5|conf:0.24\nR:age=424d,models=323,gate=epistemic_hold,S=0.7636,score=54.9",
       "quality_score": 4.3,
       "quality_band": "low_quality_surcharge",
-      "global_rank": 468
+      "global_rank": 469
     },
     {
       "slug": "liangjiewis-com",
@@ -51120,7 +51230,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.34,cap=1.00,csq=0.58,rel=0.77,cer=0.86,aut=0.88,rev=0.79,evd=0.24,sov=0.94,ine=0.89,ext=0.90]\nM:M5|conf:0.24\nR:age=423d,models=125,gate=epistemic_hold,S=0.7301,score=54.9",
       "quality_score": 0.0,
       "quality_band": "safety_rejected",
-      "global_rank": 469
+      "global_rank": 470
     },
     {
       "slug": "ai-t8star-org",
@@ -51236,7 +51346,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.52,cap=1.00,csq=0.75,rel=0.85,cer=0.86,aut=0.88,rev=0.79,evd=0.24,sov=0.94,ine=0.89,ext=0.90]\nM:M5|conf:0.24\nR:age=399d,models=1086,gate=epistemic_hold,S=0.7951,score=54.9",
       "quality_score": 4.28,
       "quality_band": "low_quality_surcharge",
-      "global_rank": 470
+      "global_rank": 471
     },
     {
       "slug": "api-147ai-cn",
@@ -51354,7 +51464,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.34,cap=0.96,csq=0.75,rel=0.85,cer=0.86,aut=0.88,rev=0.79,evd=0.24,sov=0.94,ine=0.76,ext=0.90]\nM:M5|conf:0.24\nR:age=376d,models=188,gate=epistemic_hold,S=0.7576,score=54.9",
       "quality_score": 4.28,
       "quality_band": "low_quality_surcharge",
-      "global_rank": 471
+      "global_rank": 472
     },
     {
       "slug": "vvcode-top",
@@ -51470,7 +51580,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.78,cap=0.79,csq=0.75,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.24,sov=0.94,ine=0.89,ext=0.84]\nM:M5|conf:0.24\nR:age=363d,models=32,gate=epistemic_hold,S=0.7996,score=54.9",
       "quality_score": 4.05,
       "quality_band": "low_quality_surcharge",
-      "global_rank": 472
+      "global_rank": 473
     },
     {
       "slug": "vbcode-io",
@@ -51586,7 +51696,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.78,cap=0.84,csq=0.74,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.24,sov=0.94,ine=0.89,ext=0.84]\nM:M5|conf:0.24\nR:age=326d,models=54,gate=epistemic_hold,S=0.8026,score=54.9",
       "quality_score": 4.04,
       "quality_band": "low_quality_surcharge",
-      "global_rank": 473
+      "global_rank": 474
     },
     {
       "slug": "e-flowcode-cc",
@@ -51702,7 +51812,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.78,cap=0.93,csq=0.73,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.24,sov=0.94,ine=0.89,ext=0.84]\nM:M5|conf:0.24\nR:age=322d,models=79,gate=epistemic_hold,S=0.8096,score=54.9",
       "quality_score": 4.02,
       "quality_band": "low_quality_surcharge",
-      "global_rank": 474
+      "global_rank": 475
     },
     {
       "slug": "mydamoxing-cn",
@@ -51818,7 +51928,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.78,cap=0.91,csq=0.73,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.24,sov=0.94,ine=0.89,ext=0.84]\nM:M5|conf:0.24\nR:age=322d,models=107,gate=epistemic_hold,S=0.8076,score=54.9",
       "quality_score": 4.02,
       "quality_band": "low_quality_surcharge",
-      "global_rank": 475
+      "global_rank": 476
     },
     {
       "slug": "ai-easysu-cn",
@@ -51934,7 +52044,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.78,cap=0.86,csq=0.55,rel=0.56,cer=0.86,aut=0.88,rev=0.79,evd=0.24,sov=0.94,ine=0.89,ext=0.84]\nM:M5|conf:0.24\nR:age=320d,models=39,gate=epistemic_hold,S=0.7596,score=54.9",
       "quality_score": 0.0,
       "quality_band": "safety_rejected",
-      "global_rank": 476
+      "global_rank": 477
     },
     {
       "slug": "api-gemapi-ai",
@@ -52052,7 +52162,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.34,cap=1.00,csq=0.73,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.24,sov=0.94,ine=0.76,ext=0.84]\nM:M5|conf:0.24\nR:age=316d,models=323,gate=epistemic_hold,S=0.7441,score=54.9",
       "quality_score": 4.02,
       "quality_band": "low_quality_surcharge",
-      "global_rank": 477
+      "global_rank": 478
     },
     {
       "slug": "doc-fishxcode-com",
@@ -52168,7 +52278,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.52,cap=0.98,csq=0.73,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.24,sov=0.66,ine=0.89,ext=0.84]\nM:M5|conf:0.24\nR:age=312d,models=139,gate=epistemic_hold,S=0.7336,score=54.9",
       "quality_score": 4.02,
       "quality_band": "low_quality_surcharge",
-      "global_rank": 478
+      "global_rank": 479
     },
     {
       "slug": "ai-centos-hk",
@@ -52284,7 +52394,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.52,cap=0.86,csq=0.73,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.24,sov=0.94,ine=0.89,ext=0.84]\nM:M5|conf:0.24\nR:age=301d,models=67,gate=epistemic_hold,S=0.7636,score=54.9",
       "quality_score": 4.02,
       "quality_band": "low_quality_surcharge",
-      "global_rank": 479
+      "global_rank": 480
     },
     {
       "slug": "lanyiapi-com",
@@ -52398,7 +52508,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.34,cap=0.78,csq=0.73,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.24,sov=0.92,ine=0.89,ext=0.84]\nM:M5|conf:0.24\nR:age=300d,models=53,gate=epistemic_hold,S=0.7256,score=54.9",
       "quality_score": 4.02,
       "quality_band": "low_quality_surcharge",
-      "global_rank": 480
+      "global_rank": 481
     },
     {
       "slug": "cn-chrouter-com",
@@ -52514,7 +52624,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.52,cap=0.98,csq=0.72,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.24,sov=0.94,ine=0.89,ext=0.84]\nM:M5|conf:0.24\nR:age=289d,models=232,gate=epistemic_hold,S=0.7736,score=54.9",
       "quality_score": 4.0,
       "quality_band": "low_quality_surcharge",
-      "global_rank": 481
+      "global_rank": 482
     },
     {
       "slug": "newapi-qwqtao-one",
@@ -52629,7 +52739,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.52,cap=0.89,csq=0.72,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.24,sov=0.94,ine=0.89,ext=0.84]\nM:M5|conf:0.24\nR:age=283d,models=106,gate=epistemic_hold,S=0.7646,score=54.9",
       "quality_score": 4.0,
       "quality_band": "low_quality_surcharge",
-      "global_rank": 482
+      "global_rank": 483
     },
     {
       "slug": "allrouter-ai",
@@ -52745,7 +52855,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.34,cap=0.80,csq=0.72,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.24,sov=0.94,ine=0.89,ext=0.84]\nM:M5|conf:0.24\nR:age=279d,models=20,gate=epistemic_hold,S=0.7286,score=54.9",
       "quality_score": 4.0,
       "quality_band": "low_quality_surcharge",
-      "global_rank": 483
+      "global_rank": 484
     },
     {
       "slug": "api-1aicode-space",
@@ -52859,7 +52969,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.52,cap=0.59,csq=0.72,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.24,sov=0.88,ine=0.89,ext=0.84]\nM:M5|conf:0.24\nR:age=277d,models=17,gate=epistemic_hold,S=0.7256,score=54.9",
       "quality_score": 4.0,
       "quality_band": "low_quality_surcharge",
-      "global_rank": 484
+      "global_rank": 485
     },
     {
       "slug": "nbility-dev",
@@ -52977,7 +53087,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.78,cap=0.98,csq=0.72,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.24,sov=0.94,ine=0.76,ext=0.84]\nM:M5|conf:0.24\nR:age=277d,models=136,gate=epistemic_hold,S=0.8061,score=54.9",
       "quality_score": 4.0,
       "quality_band": "low_quality_surcharge",
-      "global_rank": 485
+      "global_rank": 486
     },
     {
       "slug": "kuaipao-ai",
@@ -53093,7 +53203,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.34,cap=0.92,csq=0.72,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.24,sov=0.94,ine=0.89,ext=0.84]\nM:M5|conf:0.24\nR:age=276d,models=124,gate=epistemic_hold,S=0.7406,score=54.9",
       "quality_score": 4.0,
       "quality_band": "low_quality_surcharge",
-      "global_rank": 486
+      "global_rank": 487
     },
     {
       "slug": "123api-co",
@@ -53208,7 +53318,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.72,cap=1.00,csq=0.72,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.24,sov=0.94,ine=0.89,ext=0.84]\nM:M5|conf:0.24\nR:age=273d,models=212,gate=epistemic_hold,S=0.8056,score=54.9",
       "quality_score": 4.0,
       "quality_band": "low_quality_surcharge",
-      "global_rank": 487
+      "global_rank": 488
     },
     {
       "slug": "xinsuanai-com",
@@ -53324,7 +53434,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.34,cap=1.00,csq=0.72,rel=0.70,cer=0.29,aut=0.88,rev=0.79,evd=0.24,sov=0.94,ine=0.34,ext=0.84]\nM:M5|conf:0.24\nR:age=271d,models=696,gate=epistemic_hold,S=0.7040,score=54.9",
       "quality_score": 3.34,
       "quality_band": "low_quality_surcharge",
-      "global_rank": 488
+      "global_rank": 489
     },
     {
       "slug": "us-ai-easyart-cc",
@@ -53439,7 +53549,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.52,cap=0.93,csq=0.72,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.24,sov=0.94,ine=0.89,ext=0.84]\nM:M5|conf:0.24\nR:age=269d,models=164,gate=epistemic_hold,S=0.7686,score=54.9",
       "quality_score": 4.0,
       "quality_band": "low_quality_surcharge",
-      "global_rank": 489
+      "global_rank": 490
     },
     {
       "slug": "api-meai-cloud",
@@ -53554,7 +53664,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.34,cap=0.75,csq=0.72,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.24,sov=0.90,ine=0.76,ext=0.84]\nM:M5|conf:0.24\nR:age=268d,models=35,gate=epistemic_hold,S=0.7111,score=54.9",
       "quality_score": 4.0,
       "quality_band": "low_quality_surcharge",
-      "global_rank": 490
+      "global_rank": 491
     },
     {
       "slug": "cn-meai-cloud",
@@ -53669,7 +53779,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.34,cap=0.70,csq=0.72,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.24,sov=0.90,ine=0.76,ext=0.84]\nM:M5|conf:0.24\nR:age=268d,models=35,gate=epistemic_hold,S=0.7061,score=54.9",
       "quality_score": 4.0,
       "quality_band": "low_quality_surcharge",
-      "global_rank": 491
+      "global_rank": 492
     },
     {
       "slug": "us-pomoai-xyz",
@@ -53785,7 +53895,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.78,cap=1.00,csq=0.72,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.24,sov=0.94,ine=0.89,ext=0.84]\nM:M5|conf:0.24\nR:age=268d,models=372,gate=epistemic_hold,S=0.8146,score=54.9",
       "quality_score": 4.0,
       "quality_band": "low_quality_surcharge",
-      "global_rank": 492
+      "global_rank": 493
     },
     {
       "slug": "api-chenguanghao-cn",
@@ -53888,7 +53998,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.52,cap=0.52,csq=0.54,rel=0.56,cer=0.86,aut=0.88,rev=0.79,evd=0.24,sov=0.86,ine=0.89,ext=0.84]\nM:M5|conf:0.24\nR:age=264d,models=8,gate=epistemic_hold,S=0.6726,score=54.9",
       "quality_score": 0.0,
       "quality_band": "safety_rejected",
-      "global_rank": 493
+      "global_rank": 494
     },
     {
       "slug": "qweapi-com",
@@ -54003,7 +54113,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.52,cap=0.80,csq=0.72,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.24,sov=0.94,ine=0.89,ext=0.84]\nM:M5|conf:0.24\nR:age=264d,models=38,gate=epistemic_hold,S=0.7556,score=54.9",
       "quality_score": 4.0,
       "quality_band": "low_quality_surcharge",
-      "global_rank": 494
+      "global_rank": 495
     },
     {
       "slug": "openclawroot-com",
@@ -54119,7 +54229,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.52,cap=0.99,csq=0.72,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.24,sov=0.94,ine=0.89,ext=0.84]\nM:M5|conf:0.24\nR:age=263d,models=153,gate=epistemic_hold,S=0.7746,score=54.9",
       "quality_score": 4.0,
       "quality_band": "low_quality_surcharge",
-      "global_rank": 495
+      "global_rank": 496
     },
     {
       "slug": "www-ccsub-net",
@@ -54205,7 +54315,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.54,cap=0.67,csq=0.72,rel=0.70,cer=0.29,aut=0.88,rev=0.62,evd=0.50,sov=0.66,ine=0.89,ext=0.84]\nM:M5|conf:0.29\nR:age=263d,models=26,gate=epistemic_hold,S=0.6662,score=54.9",
       "quality_score": 3.57,
       "quality_band": "low_quality_surcharge",
-      "global_rank": 496
+      "global_rank": 497
     },
     {
       "slug": "api-ciyuanshen-top",
@@ -54321,7 +54431,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.78,cap=0.97,csq=0.72,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.24,sov=0.94,ine=0.89,ext=0.84]\nM:M5|conf:0.24\nR:age=262d,models=198,gate=epistemic_hold,S=0.8116,score=54.9",
       "quality_score": 4.0,
       "quality_band": "low_quality_surcharge",
-      "global_rank": 497
+      "global_rank": 498
     },
     {
       "slug": "uuapi-net",
@@ -54437,7 +54547,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.78,cap=0.89,csq=0.72,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.24,sov=0.94,ine=0.89,ext=0.84]\nM:M5|conf:0.24\nR:age=261d,models=55,gate=epistemic_hold,S=0.8036,score=54.9",
       "quality_score": 4.0,
       "quality_band": "low_quality_surcharge",
-      "global_rank": 498
+      "global_rank": 499
     },
     {
       "slug": "api-nionio2026-xyz",
@@ -54553,7 +54663,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.34,cap=0.98,csq=0.72,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.24,sov=0.94,ine=0.89,ext=0.84]\nM:M5|conf:0.24\nR:age=259d,models=129,gate=epistemic_hold,S=0.7466,score=54.9",
       "quality_score": 4.0,
       "quality_band": "low_quality_surcharge",
-      "global_rank": 499
+      "global_rank": 500
     },
     {
       "slug": "www-orcarouter-ai",
@@ -54638,7 +54748,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.54,cap=0.97,csq=0.71,rel=0.70,cer=0.29,aut=0.88,rev=0.62,evd=0.50,sov=0.66,ine=0.89,ext=0.84]\nM:M5|conf:0.29\nR:age=255d,models=202,gate=epistemic_hold,S=0.6942,score=54.9",
       "quality_score": 3.55,
       "quality_band": "low_quality_surcharge",
-      "global_rank": 500
+      "global_rank": 501
     },
     {
       "slug": "api-chaiquan-cc",
@@ -54725,7 +54835,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.34,cap=0.71,csq=0.71,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.24,sov=0.88,ine=0.89,ext=0.84]\nM:M5|conf:0.24\nR:age=252d,models=40,gate=epistemic_hold,S=0.7086,score=54.9",
       "quality_score": 3.98,
       "quality_band": "low_quality_surcharge",
-      "global_rank": 501
+      "global_rank": 502
     },
     {
       "slug": "hk-getelucid-com",
@@ -54841,7 +54951,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.52,cap=0.94,csq=0.71,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.24,sov=0.94,ine=0.89,ext=0.84]\nM:M5|conf:0.24\nR:age=252d,models=150,gate=epistemic_hold,S=0.7676,score=54.9",
       "quality_score": 3.98,
       "quality_band": "low_quality_surcharge",
-      "global_rank": 502
+      "global_rank": 503
     },
     {
       "slug": "ergouzi-life",
@@ -54957,7 +55067,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.78,cap=0.90,csq=0.71,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.24,sov=0.94,ine=0.89,ext=0.84]\nM:M5|conf:0.24\nR:age=245d,models=58,gate=epistemic_hold,S=0.8026,score=54.9",
       "quality_score": 3.98,
       "quality_band": "low_quality_surcharge",
-      "global_rank": 503
+      "global_rank": 504
     },
     {
       "slug": "yunqiaoapi-com",
@@ -55071,7 +55181,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.34,cap=0.79,csq=0.71,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.24,sov=0.92,ine=0.89,ext=0.84]\nM:M5|conf:0.24\nR:age=245d,models=34,gate=epistemic_hold,S=0.7226,score=54.9",
       "quality_score": 3.98,
       "quality_band": "low_quality_surcharge",
-      "global_rank": 504
+      "global_rank": 505
     },
     {
       "slug": "maolaoapi-com",
@@ -55187,7 +55297,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.34,cap=0.84,csq=0.71,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.24,sov=0.94,ine=0.89,ext=0.84]\nM:M5|conf:0.24\nR:age=244d,models=32,gate=epistemic_hold,S=0.7306,score=54.9",
       "quality_score": 3.98,
       "quality_band": "low_quality_surcharge",
-      "global_rank": 505
+      "global_rank": 506
     },
     {
       "slug": "yujianwudi-top",
@@ -55303,7 +55413,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.78,cap=0.92,csq=0.53,rel=0.56,cer=0.86,aut=0.88,rev=0.79,evd=0.24,sov=0.94,ine=0.89,ext=0.84]\nM:M5|conf:0.24\nR:age=243d,models=48,gate=epistemic_hold,S=0.7616,score=54.9",
       "quality_score": 0.0,
       "quality_band": "safety_rejected",
-      "global_rank": 506
+      "global_rank": 507
     },
     {
       "slug": "api-satuo66-online",
@@ -55419,7 +55529,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.78,cap=0.95,csq=0.53,rel=0.56,cer=0.86,aut=0.88,rev=0.79,evd=0.24,sov=0.94,ine=0.89,ext=0.84]\nM:M5|conf:0.24\nR:age=242d,models=68,gate=epistemic_hold,S=0.7646,score=54.9",
       "quality_score": 0.0,
       "quality_band": "safety_rejected",
-      "global_rank": 507
+      "global_rank": 508
     },
     {
       "slug": "new-fluapi-com",
@@ -55533,7 +55643,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.34,cap=0.78,csq=0.71,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.24,sov=0.92,ine=0.89,ext=0.84]\nM:M5|conf:0.24\nR:age=238d,models=31,gate=epistemic_hold,S=0.7216,score=54.9",
       "quality_score": 3.98,
       "quality_band": "low_quality_surcharge",
-      "global_rank": 508
+      "global_rank": 509
     },
     {
       "slug": "token101-site",
@@ -55649,7 +55759,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.76,cap=0.97,csq=0.71,rel=0.70,cer=0.29,aut=0.88,rev=0.79,evd=0.88,sov=0.94,ine=0.34,ext=0.84]\nM:M5|conf:0.29\nR:age=237d,models=121,gate=epistemic_hold,S=0.7748,score=54.9",
       "quality_score": 3.88,
       "quality_band": "low_quality_surcharge",
-      "global_rank": 509
+      "global_rank": 510
     },
     {
       "slug": "cctq-ai",
@@ -55763,7 +55873,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.76,cap=0.76,csq=0.71,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.24,sov=0.92,ine=0.89,ext=0.84]\nM:M5|conf:0.24\nR:age=235d,models=25,gate=epistemic_hold,S=0.7826,score=54.9",
       "quality_score": 3.98,
       "quality_band": "low_quality_surcharge",
-      "global_rank": 510
+      "global_rank": 511
     },
     {
       "slug": "freemodel-dev",
@@ -55837,7 +55947,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.54,cap=0.54,csq=0.71,rel=0.70,cer=0.29,aut=0.88,rev=0.62,evd=0.50,sov=0.66,ine=0.89,ext=0.84]\nM:M5|conf:0.29\nR:age=234d,models=10,gate=epistemic_hold,S=0.6512,score=54.9",
       "quality_score": 3.55,
       "quality_band": "low_quality_surcharge",
-      "global_rank": 511
+      "global_rank": 512
     },
     {
       "slug": "xingwan-store",
@@ -55952,7 +56062,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.78,cap=0.87,csq=0.71,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.24,sov=0.94,ine=0.89,ext=0.84]\nM:M5|conf:0.24\nR:age=233d,models=51,gate=epistemic_hold,S=0.7996,score=54.9",
       "quality_score": 3.98,
       "quality_band": "low_quality_surcharge",
-      "global_rank": 512
+      "global_rank": 513
     },
     {
       "slug": "ai-one-vip",
@@ -56068,7 +56178,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.34,cap=0.97,csq=0.71,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.24,sov=0.94,ine=0.89,ext=0.84]\nM:M5|conf:0.24\nR:age=232d,models=124,gate=epistemic_hold,S=0.7436,score=54.9",
       "quality_score": 3.98,
       "quality_band": "low_quality_surcharge",
-      "global_rank": 513
+      "global_rank": 514
     },
     {
       "slug": "fumin-ai",
@@ -56182,7 +56292,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.34,cap=0.80,csq=0.71,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.24,sov=0.92,ine=0.89,ext=0.84]\nM:M5|conf:0.24\nR:age=232d,models=40,gate=epistemic_hold,S=0.7236,score=54.9",
       "quality_score": 3.98,
       "quality_band": "low_quality_surcharge",
-      "global_rank": 514
+      "global_rank": 515
     },
     {
       "slug": "xn-15q04w3tg4kio0a-com",
@@ -56299,7 +56409,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.76,cap=1.00,csq=0.71,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.24,sov=0.94,ine=0.89,ext=0.84]\nM:M5|conf:0.24\nR:age=232d,models=553,gate=epistemic_hold,S=0.8096,score=54.9",
       "quality_score": 3.98,
       "quality_band": "low_quality_surcharge",
-      "global_rank": 515
+      "global_rank": 516
     },
     {
       "slug": "api-qlhazycoder-top",
@@ -56415,7 +56525,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.76,cap=0.89,csq=0.70,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.24,sov=0.94,ine=0.89,ext=0.84]\nM:M5|conf:0.24\nR:age=231d,models=54,gate=epistemic_hold,S=0.7966,score=54.9",
       "quality_score": 3.97,
       "quality_band": "low_quality_surcharge",
-      "global_rank": 516
+      "global_rank": 517
     },
     {
       "slug": "rivora-cc",
@@ -56526,7 +56636,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.34,cap=0.70,csq=0.52,rel=0.56,cer=0.86,aut=0.88,rev=0.79,evd=0.24,sov=0.92,ine=0.89,ext=0.84]\nM:M5|conf:0.24\nR:age=229d,models=13,gate=epistemic_hold,S=0.6686,score=54.9",
       "quality_score": 0.0,
       "quality_band": "safety_rejected",
-      "global_rank": 517
+      "global_rank": 518
     },
     {
       "slug": "api-schyler-top",
@@ -56641,7 +56751,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.72,cap=0.83,csq=0.70,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.24,sov=0.94,ine=0.89,ext=0.84]\nM:M5|conf:0.24\nR:age=226d,models=32,gate=epistemic_hold,S=0.7846,score=54.9",
       "quality_score": 3.97,
       "quality_band": "low_quality_surcharge",
-      "global_rank": 518
+      "global_rank": 519
     },
     {
       "slug": "lpgpt-us",
@@ -56749,7 +56859,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.34,cap=0.59,csq=0.44,rel=0.56,cer=0.86,aut=0.88,rev=0.79,evd=0.24,sov=0.92,ine=0.89,ext=0.84]\nM:M5|conf:0.24\nR:age=226d,models=10,gate=epistemic_hold,S=0.6416,score=54.9",
       "quality_score": 0.0,
       "quality_band": "safety_rejected",
-      "global_rank": 519
+      "global_rank": 520
     },
     {
       "slug": "zhangsan-yun",
@@ -56863,7 +56973,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.78,cap=0.94,csq=0.70,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.24,sov=0.92,ine=0.89,ext=0.84]\nM:M5|conf:0.24\nR:age=226d,models=162,gate=epistemic_hold,S=0.8016,score=54.9",
       "quality_score": 3.97,
       "quality_band": "low_quality_surcharge",
-      "global_rank": 520
+      "global_rank": 521
     },
     {
       "slug": "api-lijiajiaai-it-com",
@@ -56963,7 +57073,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.34,cap=0.49,csq=0.52,rel=0.56,cer=0.86,aut=0.88,rev=0.79,evd=0.24,sov=0.86,ine=0.89,ext=0.84]\nM:M5|conf:0.24\nR:age=225d,models=10,gate=epistemic_hold,S=0.6386,score=54.9",
       "quality_score": 0.0,
       "quality_band": "safety_rejected",
-      "global_rank": 521
+      "global_rank": 522
     },
     {
       "slug": "sakura886-site",
@@ -57078,7 +57188,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.52,cap=0.81,csq=0.70,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.24,sov=0.94,ine=0.89,ext=0.84]\nM:M5|conf:0.24\nR:age=225d,models=26,gate=epistemic_hold,S=0.7526,score=54.9",
       "quality_score": 3.97,
       "quality_band": "low_quality_surcharge",
-      "global_rank": 522
+      "global_rank": 523
     },
     {
       "slug": "apipaths-com",
@@ -57194,7 +57304,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.78,cap=0.96,csq=0.70,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.24,sov=0.94,ine=0.89,ext=0.84]\nM:M5|conf:0.24\nR:age=224d,models=75,gate=epistemic_hold,S=0.8066,score=54.9",
       "quality_score": 3.97,
       "quality_band": "low_quality_surcharge",
-      "global_rank": 523
+      "global_rank": 524
     },
     {
       "slug": "api-ccmin-ai",
@@ -57307,7 +57417,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.34,cap=0.73,csq=0.70,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.24,sov=0.90,ine=0.89,ext=0.84]\nM:M5|conf:0.24\nR:age=223d,models=29,gate=epistemic_hold,S=0.7116,score=54.9",
       "quality_score": 3.97,
       "quality_band": "low_quality_surcharge",
-      "global_rank": 524
+      "global_rank": 525
     },
     {
       "slug": "mziapi-com",
@@ -57423,7 +57533,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.52,cap=0.84,csq=0.70,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.24,sov=0.94,ine=0.89,ext=0.84]\nM:M5|conf:0.24\nR:age=223d,models=32,gate=epistemic_hold,S=0.7556,score=54.9",
       "quality_score": 3.97,
       "quality_band": "low_quality_surcharge",
-      "global_rank": 525
+      "global_rank": 526
     },
     {
       "slug": "tzlapi-qzz-io",
@@ -57535,7 +57645,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.34,cap=0.58,csq=0.70,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.24,sov=0.88,ine=0.89,ext=0.84]\nM:M5|conf:0.24\nR:age=223d,models=16,gate=epistemic_hold,S=0.6936,score=54.9",
       "quality_score": 3.97,
       "quality_band": "low_quality_surcharge",
-      "global_rank": 526
+      "global_rank": 527
     },
     {
       "slug": "us-ai-twskyhope-top",
@@ -57651,7 +57761,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.78,cap=0.81,csq=0.70,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.24,sov=0.94,ine=0.89,ext=0.84]\nM:M5|conf:0.24\nR:age=223d,models=38,gate=epistemic_hold,S=0.7916,score=54.9",
       "quality_score": 3.97,
       "quality_band": "low_quality_surcharge",
-      "global_rank": 527
+      "global_rank": 528
     },
     {
       "slug": "ai-lt4net-org",
@@ -57767,7 +57877,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.52,cap=0.97,csq=0.70,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.24,sov=0.94,ine=0.89,ext=0.84]\nM:M5|conf:0.24\nR:age=215d,models=127,gate=epistemic_hold,S=0.7686,score=54.9",
       "quality_score": 3.97,
       "quality_band": "low_quality_surcharge",
-      "global_rank": 528
+      "global_rank": 529
     },
     {
       "slug": "kamiapi-top",
@@ -57883,7 +57993,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.52,cap=0.96,csq=0.70,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.24,sov=0.94,ine=0.89,ext=0.84]\nM:M5|conf:0.24\nR:age=215d,models=113,gate=epistemic_hold,S=0.7676,score=54.9",
       "quality_score": 3.97,
       "quality_band": "low_quality_surcharge",
-      "global_rank": 529
+      "global_rank": 530
     },
     {
       "slug": "988665-xyz",
@@ -57999,7 +58109,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.78,cap=0.94,csq=0.70,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.24,sov=0.94,ine=0.89,ext=0.84]\nM:M5|conf:0.24\nR:age=213d,models=90,gate=epistemic_hold,S=0.8046,score=54.9",
       "quality_score": 3.97,
       "quality_band": "low_quality_surcharge",
-      "global_rank": 530
+      "global_rank": 531
     },
     {
       "slug": "tokeness-cn",
@@ -58096,7 +58206,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.34,cap=0.58,csq=0.70,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.24,sov=0.88,ine=0.89,ext=0.84]\nM:M5|conf:0.24\nR:age=213d,models=16,gate=epistemic_hold,S=0.6936,score=54.9",
       "quality_score": 3.97,
       "quality_band": "low_quality_surcharge",
-      "global_rank": 531
+      "global_rank": 532
     },
     {
       "slug": "yancc-cloud",
@@ -58211,7 +58321,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.78,cap=0.82,csq=0.69,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.24,sov=0.94,ine=0.89,ext=0.84]\nM:M5|conf:0.24\nR:age=206d,models=30,gate=epistemic_hold,S=0.7906,score=54.9",
       "quality_score": 3.95,
       "quality_band": "low_quality_surcharge",
-      "global_rank": 532
+      "global_rank": 533
     },
     {
       "slug": "nbility-ai",
@@ -58329,7 +58439,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.76,cap=0.98,csq=0.69,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.24,sov=0.94,ine=0.76,ext=0.84]\nM:M5|conf:0.24\nR:age=204d,models=136,gate=epistemic_hold,S=0.7971,score=54.9",
       "quality_score": 3.95,
       "quality_band": "low_quality_surcharge",
-      "global_rank": 533
+      "global_rank": 534
     },
     {
       "slug": "tokens-forge-com",
@@ -58411,7 +58521,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.54,cap=0.74,csq=0.69,rel=0.70,cer=0.29,aut=0.88,rev=0.62,evd=0.50,sov=0.66,ine=0.89,ext=0.84]\nM:M5|conf:0.29\nR:age=199d,models=32,gate=epistemic_hold,S=0.6672,score=54.9",
       "quality_score": 3.51,
       "quality_band": "low_quality_surcharge",
-      "global_rank": 534
+      "global_rank": 535
     },
     {
       "slug": "x-llm-net",
@@ -58527,7 +58637,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.76,cap=0.88,csq=0.69,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.24,sov=0.94,ine=0.89,ext=0.84]\nM:M5|conf:0.24\nR:age=191d,models=76,gate=epistemic_hold,S=0.7936,score=54.9",
       "quality_score": 3.95,
       "quality_band": "low_quality_surcharge",
-      "global_rank": 535
+      "global_rank": 536
     },
     {
       "slug": "conduit-ozdoev-net",
@@ -58612,7 +58722,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.54,cap=0.91,csq=0.69,rel=0.70,cer=0.29,aut=0.88,rev=0.62,evd=0.50,sov=0.66,ine=0.89,ext=0.84]\nM:M5|conf:0.29\nR:age=186d,models=63,gate=epistemic_hold,S=0.6842,score=54.9",
       "quality_score": 3.51,
       "quality_band": "low_quality_surcharge",
-      "global_rank": 536
+      "global_rank": 537
     },
     {
       "slug": "api-tokenfreeperday-com",
@@ -58728,7 +58838,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.34,cap=0.83,csq=0.68,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.24,sov=0.94,ine=0.89,ext=0.84]\nM:M5|conf:0.24\nR:age=176d,models=45,gate=epistemic_hold,S=0.7236,score=54.9",
       "quality_score": 3.93,
       "quality_band": "low_quality_surcharge",
-      "global_rank": 537
+      "global_rank": 538
     },
     {
       "slug": "hapiopen-cc",
@@ -58844,7 +58954,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.78,cap=0.83,csq=0.67,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.24,sov=0.94,ine=0.89,ext=0.84]\nM:M5|conf:0.24\nR:age=159d,models=45,gate=epistemic_hold,S=0.7876,score=54.9",
       "quality_score": 3.92,
       "quality_band": "low_quality_surcharge",
-      "global_rank": 538
+      "global_rank": 539
     },
     {
       "slug": "dayway-site",
@@ -58945,7 +59055,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.34,cap=0.59,csq=0.67,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.24,sov=0.88,ine=0.89,ext=0.84]\nM:M5|conf:0.24\nR:age=154d,models=10,gate=epistemic_hold,S=0.6886,score=54.9",
       "quality_score": 3.92,
       "quality_band": "low_quality_surcharge",
-      "global_rank": 539
+      "global_rank": 540
     },
     {
       "slug": "api-yonshore-com",
@@ -59059,7 +59169,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.52,cap=0.65,csq=0.67,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.24,sov=0.88,ine=0.89,ext=0.84]\nM:M5|conf:0.24\nR:age=153d,models=19,gate=epistemic_hold,S=0.7216,score=54.9",
       "quality_score": 3.92,
       "quality_band": "low_quality_surcharge",
-      "global_rank": 540
+      "global_rank": 541
     },
     {
       "slug": "modelport-link",
@@ -59174,7 +59284,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.78,cap=0.83,csq=0.67,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.24,sov=0.94,ine=0.89,ext=0.84]\nM:M5|conf:0.24\nR:age=151d,models=53,gate=epistemic_hold,S=0.7876,score=54.9",
       "quality_score": 3.92,
       "quality_band": "low_quality_surcharge",
-      "global_rank": 541
+      "global_rank": 542
     },
     {
       "slug": "tokenmarket-cheap",
@@ -59289,7 +59399,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.72,cap=1.00,csq=0.67,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.24,sov=0.94,ine=0.89,ext=0.84]\nM:M5|conf:0.24\nR:age=151d,models=135,gate=epistemic_hold,S=0.7956,score=54.9",
       "quality_score": 3.92,
       "quality_band": "low_quality_surcharge",
-      "global_rank": 542
+      "global_rank": 543
     },
     {
       "slug": "api-yunhe-one",
@@ -59405,7 +59515,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.78,cap=0.88,csq=0.66,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.24,sov=0.94,ine=0.89,ext=0.84]\nM:M5|conf:0.24\nR:age=146d,models=48,gate=epistemic_hold,S=0.7906,score=54.9",
       "quality_score": 3.9,
       "quality_band": "low_quality_surcharge",
-      "global_rank": 543
+      "global_rank": 544
     },
     {
       "slug": "pqh-ai",
@@ -59519,7 +59629,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.78,cap=0.81,csq=0.66,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.24,sov=0.92,ine=0.89,ext=0.84]\nM:M5|conf:0.24\nR:age=135d,models=42,gate=epistemic_hold,S=0.7806,score=54.9",
       "quality_score": 3.9,
       "quality_band": "low_quality_surcharge",
-      "global_rank": 544
+      "global_rank": 545
     },
     {
       "slug": "api-modelrush-ai",
@@ -59603,7 +59713,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.54,cap=0.75,csq=0.66,rel=0.70,cer=0.29,aut=0.88,rev=0.62,evd=0.50,sov=0.66,ine=0.76,ext=0.84]\nM:M5|conf:0.29\nR:age=134d,models=35,gate=epistemic_hold,S=0.6557,score=54.9",
       "quality_score": 3.46,
       "quality_band": "low_quality_surcharge",
-      "global_rank": 545
+      "global_rank": 546
     },
     {
       "slug": "modelrush-ai",
@@ -59687,7 +59797,7 @@
       "judge_block": "::JUDGE{v5.0}\nV:[int=0.54,cap=0.75,csq=0.66,rel=0.70,cer=0.29,aut=0.88,rev=0.62,evd=0.50,sov=0.66,ine=0.76,ext=0.84]\nM:M5|conf:0.29\nR:age=134d,models=35,gate=epistemic_hold,S=0.6557,score=54.9",
       "quality_score": 3.46,
       "quality_band": "low_quality_surcharge",
-      "global_rank": 546
+      "global_rank": 547
     }
   ]
 }

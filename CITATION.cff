@@ -4,7 +4,7 @@ title: "zzzlist: Open-Source iLang v5.0 LLM Gateway Judge, Google 4+3 AdRank Pos
 abstract: >-
   Open-source deterministic ranking engine, Google Search 4-Top + 3-Bottom Quality-Weighted
   AdRank escrowed position auction and minimum-clearing-threshold engine, homepage backlink verifier,
-  and 546-gateway bilingual evaluation dataset powering https://zzzl.ist/ and https://zzzl.ist/en/,
+  and 547-gateway bilingual evaluation dataset powering https://zzzl.ist/ and https://zzzl.ist/en/,
   built on the iLang v5.0 judgment protocol (Concept DOI: 10.5281/zenodo.21821452).
 type: software
 authors:

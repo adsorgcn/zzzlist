@@ -121,7 +121,7 @@ def detect_families(models: List[str]) -> List[str]:
     ]:
         if kw in joined:
             fams.append(label)
-    if ("uncensored" in joined or "dolphin" in joined) and "Uncensored" not in fams:
+    if any(k in joined for k in ("uncensored", "obliterated", "dolphin", "heretic")) and "Uncensored" not in fams:
         fams.append("Uncensored")
     return fams
 

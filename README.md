@@ -8,7 +8,7 @@
 [![Live Benchmark (EN)](https://img.shields.io/badge/Live%20Benchmark-zzzl.ist%2Fen-9333ea)](https://zzzl.ist/en/)
 [![Live Benchmark (ZH)](https://img.shields.io/badge/%E4%B8%AD%E6%96%87%E5%AE%9E%E6%97%B6%E6%A6%9C-zzzl.ist-ec4899)](https://zzzl.ist/)
 
-**Open-source deterministic ranking algorithm, Google Search `4 Top + 3 Bottom` quality-weighted AdRank position auction & minimum-clearing-threshold engine, homepage backlink verifier, and `546`-gateway global evaluation dataset powering [zzzl.ist](https://zzzl.ist/en/).**
+**Open-source deterministic ranking algorithm, Google Search `4 Top + 3 Bottom` quality-weighted AdRank position auction & minimum-clearing-threshold engine, homepage backlink verifier, and `547`-gateway global evaluation dataset powering [zzzl.ist](https://zzzl.ist/en/).**
 
 - **Live Global English Platform**: [https://zzzl.ist/en/](https://zzzl.ist/en/)
 - **Live Simplified Chinese Platform**: [https://zzzl.ist/](https://zzzl.ist/)
@@ -20,7 +20,7 @@
 ## Three Open-Source Deterministic Engines (`src/zzzlist_judge.py`)
 
 ### 1. `IRJ-v1.0` · Non-Bribeable 11-Dimensional Gateway Judge
-- Evaluates `546` LLM API gateways (`46` overseas global routers + `500` CN-direct relays) across the frozen 11-dimensional iLang vector (`int, cap, csq, rel, cer, aut, rev, evd, sov, ine, ext`), the total-order `f_v5` cascade (`M1..M8`), Wilson 95% lower-bound reliability (`TRUST-WILSON-1`), and `DNA-2` honesty subtraction.
+- Evaluates `547` LLM API gateways (`47` overseas global routers + `500` CN-direct relays) across the frozen 11-dimensional iLang vector (`int, cap, csq, rel, cer, aut, rev, evd, sov, ine, ext`), the total-order `f_v5` cascade (`M1..M8`), Wilson 95% lower-bound reliability (`TRUST-WILSON-1`), and `DNA-2` honesty subtraction.
 - **Zero paid rank corruption**: `judge_relay()` reads zero commercial fields. Gateways hiding pricing endpoints (`unknown:evd`), sharing cloned backends (`consistency_flag`), or advertising `0.1x` top-up ratios with `>3x` hidden model markups (`overstated_claim`) are held at `M5` (capped at `54.9`). Silent model downgrades or consecutive dead probes trip `M8`.
 
 ### 2. `ADRANK-POS-v1.1` · Curated Non-Auction Showcase & Google `4 Top + 3 Bottom` AdRank Position Auction
@@ -58,8 +58,8 @@ python src/probe_single_relay.py --base-url https://openrouter.ai --known-age-da
 
 ## Open Dataset (`data/`)
 
-- [`data/relays-index.json`](data/relays-index.json): Sanitized telemetry, effective per-1M USD rates, 11-D vectors, `f_v5` modes, and Quality Scores for all `546` gateways.
-- [`data/judgments.txt`](data/judgments.txt): All `546` 4-line `::JUDGE{v5.0}` blocks (100% verified by upstream `ilang_judge_validator.py --check`).
+- [`data/relays-index.json`](data/relays-index.json): Sanitized telemetry, effective per-1M USD rates, 11-D vectors, `f_v5` modes, and Quality Scores for all `547` gateways.
+- [`data/judgments.txt`](data/judgments.txt): All `547` 4-line `::JUDGE{v5.0}` blocks (100% verified by upstream `ilang_judge_validator.py --check`).
 
 ---
 
@@ -67,7 +67,7 @@ python src/probe_single_relay.py --base-url https://openrouter.ai --known-age-da
 
 `zzzlist` 是全球中英双语大模型 API 中转站评测榜 **[zzzl.ist](https://zzzl.ist/)** 的完整开源算法与公开列表仓库（在线文档与模拟器：[adsorgcn.github.io/zzzlist/zh/](https://adsorgcn.github.io/zzzlist/zh/)），基于 **[iLang v5.0](https://ilang.ai)** 协议（概念 DOI: `10.5281/zenodo.21821452`）构建：
 
-1. **自然排行榜零买榜（`IRJ-v1.0`）**：`546` 家海内外网关完全按 SSL 首签天数、公开价格接口折算真价、Wilson 95% 置信下界在线率与 `DNA-2` 诚实减法由代码硬算排位。
+1. **自然排行榜零买榜（`IRJ-v1.0`）**：`547` 家海内外网关完全按 SSL 首签天数、公开价格接口折算真价、Wilson 95% 置信下界在线率与 `DNA-2` 诚实减法由代码硬算排位。
 2. **首屏精选不进竞价 + 列表页 Google `4 上 3 下` AdRank 锁席竞价（`ADRANK-POS-v1.1`）**：首屏 3 张精选推荐卡不进入竞价池；列表页按谷歌搜索广告位架构设置顶部 4 席（`R=15`）与底部 3 席（`R=6`），同域名唯一去重，实时试算压过下一名的最低过线日租，并严格按实际到账锁仓的 `日均 USDT × 质量分 QS` 计算 `AdRank` 排位（防恶意虚报高价锁榜），支持广告主默认勾选“仅展示广告位，不参与自然排名”。
 3. **免费自助收录首页回链校验（`BLV-v1.1`）**：站长免费自助提交新站时，实时核验其官网首页是否挂有可见且无 `nofollow` 的 `zzzl.ist` 有效链接。
 

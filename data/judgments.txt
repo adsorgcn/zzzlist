@@ -76,35 +76,35 @@ V:[int=0.91,cap=0.92,csq=0.86,rel=0.89,cer=0.91,aut=0.88,rev=0.87,evd=0.92,sov=0
 M:M1|conf:0.91
 R:age=1285d,models=140,gate=clean,S=0.8967,score=89.7
 
-# #14 api.tokenrouter.com (cn) -> M1 score=89.1
+# #14 routeway.ai (global) -> M1 score=89.7
+::JUDGE{v5.0}
+V:[int=0.91,cap=1.00,csq=0.82,rel=0.89,cer=0.86,aut=0.88,rev=0.87,evd=0.88,sov=0.94,ine=0.89,ext=0.93]
+M:M1|conf:0.86
+R:age=858d,models=194,gate=clean,S=0.8974,score=89.7
+
+# #15 api.tokenrouter.com (cn) -> M1 score=89.1
 ::JUDGE{v5.0}
 V:[int=0.91,cap=0.94,csq=0.89,rel=0.85,cer=0.91,aut=0.88,rev=0.79,evd=0.92,sov=0.94,ine=0.89,ext=0.90]
 M:M1|conf:0.91
 R:age=1873d,models=151,gate=clean,S=0.8907,score=89.1
 
-# #15 api.zyai.online (cn) -> M1 score=89.1
+# #16 api.zyai.online (cn) -> M1 score=89.1
 ::JUDGE{v5.0}
 V:[int=0.91,cap=1.00,csq=0.86,rel=0.85,cer=0.91,aut=0.88,rev=0.79,evd=0.92,sov=0.94,ine=0.89,ext=0.90]
 M:M1|conf:0.91
 R:age=1289d,models=633,gate=clean,S=0.8907,score=89.1
 
-# #16 api.xi-ai.cn (cn) -> M1 score=89.1
+# #17 api.xi-ai.cn (cn) -> M1 score=89.1
 ::JUDGE{v5.0}
 V:[int=0.91,cap=1.00,csq=0.86,rel=0.85,cer=0.91,aut=0.88,rev=0.79,evd=0.92,sov=0.94,ine=0.89,ext=0.90]
 M:M1|conf:0.91
 R:age=1269d,models=670,gate=clean,S=0.8907,score=89.1
 
-# #17 api.xgapi.top (cn) -> M1 score=88.9
+# #18 api.xgapi.top (cn) -> M1 score=88.9
 ::JUDGE{v5.0}
 V:[int=0.91,cap=0.94,csq=0.88,rel=0.85,cer=0.91,aut=0.88,rev=0.79,evd=0.92,sov=0.94,ine=0.89,ext=0.90]
 M:M1|conf:0.91
 R:age=1600d,models=234,gate=clean,S=0.8887,score=88.9
-
-# #18 routeway.ai (global) -> M1 score=88.9
-::JUDGE{v5.0}
-V:[int=0.91,cap=0.95,csq=0.82,rel=0.89,cer=0.86,aut=0.88,rev=0.87,evd=0.88,sov=0.92,ine=0.89,ext=0.93]
-M:M1|conf:0.86
-R:age=858d,models=194,gate=clean,S=0.8894,score=88.9
 
 # #19 dapicloud.com (cn) -> M1 score=88.8
 ::JUDGE{v5.0}
@@ -178,23 +178,23 @@ V:[int=0.91,cap=0.68,csq=0.93,rel=0.89,cer=0.91,aut=0.88,rev=0.87,evd=0.92,sov=0
 M:M1|conf:0.91
 R:age=2760d,models=45,gate=clean,S=0.8777,score=87.8
 
-# #31 ai.bytonsec.com (cn) -> M1 score=87.6
+# #31 aimlapi.com (global) -> M1 score=87.6
+::JUDGE{v5.0}
+V:[int=0.72,cap=0.99,csq=0.85,rel=0.89,cer=0.91,aut=0.88,rev=0.87,evd=0.92,sov=0.94,ine=0.89,ext=0.93]
+M:M1|conf:0.91
+R:age=1127d,models=250,gate=clean,S=0.8762,score=87.6
+
+# #32 ai.bytonsec.com (cn) -> M1 score=87.6
 ::JUDGE{v5.0}
 V:[int=0.91,cap=1.00,csq=0.80,rel=0.85,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.94,ine=0.89,ext=0.90]
 M:M1|conf:0.86
 R:age=653d,models=668,gate=clean,S=0.8764,score=87.6
 
-# #32 friendli.ai (global) -> M1 score=87.4
+# #33 friendli.ai (global) -> M1 score=87.4
 ::JUDGE{v5.0}
 V:[int=0.91,cap=0.67,csq=0.90,rel=0.89,cer=0.91,aut=0.88,rev=0.87,evd=0.92,sov=0.88,ine=0.89,ext=0.93]
 M:M1|conf:0.91
 R:age=2060d,models=68,gate=clean,S=0.8737,score=87.4
-
-# #33 aimlapi.com (global) -> M1 score=87.4
-::JUDGE{v5.0}
-V:[int=0.72,cap=0.97,csq=0.85,rel=0.89,cer=0.91,aut=0.88,rev=0.87,evd=0.92,sov=0.94,ine=0.89,ext=0.93]
-M:M1|conf:0.91
-R:age=1127d,models=250,gate=clean,S=0.8742,score=87.4
 
 # #34 fireworks.ai (global) -> M1 score=87.2
 ::JUDGE{v5.0}
@@ -1696,1579 +1696,1585 @@ V:[int=0.91,cap=0.76,csq=0.63,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0
 M:M2|conf:0.86
 R:age=94d,models=43,gate=clean,S=0.8019,score=80.2
 
-# #284 www.nuwaflux.com (cn) -> M2 score=80.1
+# #284 trymorse.ai (global) -> M2 score=80.2
+::JUDGE{v5.0}
+V:[int=0.91,cap=0.83,csq=0.60,rel=0.72,cer=0.86,aut=0.88,rev=0.87,evd=0.88,sov=0.88,ine=0.89,ext=0.76]
+M:M2|conf:0.86
+R:age=72d,models=90,gate=clean,S=0.8019,score=80.2
+
+# #285 www.nuwaflux.com (cn) -> M2 score=80.1
 ::JUDGE{v5.0}
 V:[int=0.54,cap=0.91,csq=0.79,rel=0.85,cer=0.72,aut=0.88,rev=0.79,evd=0.64,sov=0.94,ine=0.89,ext=0.90]
 M:M2|conf:0.64
 R:age=572d,models=110,gate=clean,S=0.8009,score=80.1
 
-# #285 deepsy.top (cn) -> M2 score=80.1
+# #286 deepsy.top (cn) -> M2 score=80.1
 ::JUDGE{v5.0}
 V:[int=0.91,cap=0.61,csq=0.73,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.88,ine=0.89,ext=0.84]
 M:M2|conf:0.86
 R:age=321d,models=21,gate=clean,S=0.8009,score=80.1
 
-# #286 chunfeng.mentalout.top (cn) -> M2 score=80.1
+# #287 chunfeng.mentalout.top (cn) -> M2 score=80.1
 ::JUDGE{v5.0}
 V:[int=0.91,cap=0.61,csq=0.73,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.88,ine=0.89,ext=0.84]
 M:M2|conf:0.86
 R:age=309d,models=21,gate=clean,S=0.8009,score=80.1
 
-# #287 dawcode.ai (cn) -> M2 score=80.1
+# #288 dawcode.ai (cn) -> M2 score=80.1
 ::JUDGE{v5.0}
 V:[int=0.78,cap=0.84,csq=0.70,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.94,ine=0.76,ext=0.84]
 M:M2|conf:0.86
 R:age=219d,models=54,gate=clean,S=0.8009,score=80.1
 
-# #288 a6api.com (cn) -> M2 score=80.1
+# #289 a6api.com (cn) -> M2 score=80.1
 ::JUDGE{v5.0}
 V:[int=0.76,cap=0.87,csq=0.70,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.94,ine=0.76,ext=0.84]
 M:M2|conf:0.86
 R:age=217d,models=114,gate=clean,S=0.8009,score=80.1
 
-# #289 officesai.top (cn) -> M2 score=80.1
+# #290 officesai.top (cn) -> M2 score=80.1
 ::JUDGE{v5.0}
 V:[int=0.72,cap=0.90,csq=0.70,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.92,ine=0.89,ext=0.84]
 M:M2|conf:0.86
 R:age=211d,models=185,gate=clean,S=0.8014,score=80.1
 
-# #290 nixapi.com (cn) -> M2 score=80.0
+# #291 nixapi.com (cn) -> M2 score=80.0
 ::JUDGE{v5.0}
 V:[int=0.54,cap=1.00,csq=0.95,rel=0.85,cer=0.72,aut=0.88,rev=0.79,evd=0.64,sov=0.66,ine=0.89,ext=0.90]
 M:M2|conf:0.64
 R:age=5545d,models=372,gate=clean,S=0.7999,score=80.0
 
-# #291 i.v1api.cc (cn) -> M2 score=80.0
+# #292 i.v1api.cc (cn) -> M2 score=80.0
 ::JUDGE{v5.0}
 V:[int=0.78,cap=0.99,csq=0.54,rel=0.77,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.94,ine=0.89,ext=0.90]
 M:M2|conf:0.86
 R:age=679d,models=395,gate=clean,S=0.7999,score=80.0
 
-# #292 leverai.net (cn) -> M2 score=79.9
+# #293 leverai.net (cn) -> M2 score=79.9
 ::JUDGE{v5.0}
 V:[int=0.52,cap=0.73,csq=0.86,rel=0.85,cer=0.91,aut=0.88,rev=0.79,evd=0.92,sov=0.90,ine=0.89,ext=0.90]
 M:M2|conf:0.91
 R:age=1257d,models=28,gate=clean,S=0.7992,score=79.9
 
-# #293 cnapi.kksj.org (cn) -> M2 score=79.9
+# #294 cnapi.kksj.org (cn) -> M2 score=79.9
 ::JUDGE{v5.0}
 V:[int=0.34,cap=1.00,csq=0.84,rel=0.85,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.94,ine=0.89,ext=0.90]
 M:M2|conf:0.86
 R:age=1016d,models=240,gate=clean,S=0.7989,score=79.9
 
-# #294 yinli.one (cn) -> M2 score=79.9
+# #295 yinli.one (cn) -> M2 score=79.9
 ::JUDGE{v5.0}
 V:[int=0.52,cap=0.90,csq=0.77,rel=0.85,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.92,ine=0.89,ext=0.90]
 M:M2|conf:0.86
 R:age=500d,models=181,gate=clean,S=0.7989,score=79.9
 
-# #295 abcrelay.com (cn) -> M2 score=79.9
+# #296 abcrelay.com (cn) -> M2 score=79.9
 ::JUDGE{v5.0}
 V:[int=0.91,cap=0.67,csq=0.71,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.90,ine=0.76,ext=0.84]
 M:M2|conf:0.86
 R:age=258d,models=41,gate=clean,S=0.7994,score=79.9
 
-# #296 api.xcdw.us (cn) -> M2 score=79.9
+# #297 api.xcdw.us (cn) -> M2 score=79.9
 ::JUDGE{v5.0}
 V:[int=0.91,cap=0.62,csq=0.70,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.90,ine=0.89,ext=0.84]
 M:M2|conf:0.86
 R:age=212d,models=23,gate=clean,S=0.7989,score=79.9
 
-# #297 test-api.apiqik.online (cn) -> M2 score=79.8
+# #298 test-api.apiqik.online (cn) -> M2 score=79.8
 ::JUDGE{v5.0}
 V:[int=0.58,cap=0.97,csq=0.74,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.94,ine=0.89,ext=0.84]
 M:M2|conf:0.86
 R:age=326d,models=215,gate=clean,S=0.7984,score=79.8
 
-# #298 zerocode.sbs (cn) -> M2 score=79.8
+# #299 zerocode.sbs (cn) -> M2 score=79.8
 ::JUDGE{v5.0}
 V:[int=0.91,cap=0.58,csq=0.73,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.88,ine=0.89,ext=0.84]
 M:M2|conf:0.86
 R:age=321d,models=16,gate=clean,S=0.7979,score=79.8
 
-# #299 perplexity.ai (global) -> M2 score=79.7
+# #300 perplexity.ai (global) -> M2 score=79.7
 ::JUDGE{v5.0}
 V:[int=0.52,cap=0.56,csq=0.88,rel=0.89,cer=0.91,aut=0.88,rev=0.87,evd=0.92,sov=0.86,ine=0.89,ext=0.93]
 M:M2|conf:0.91
 R:age=1589d,models=12,gate=clean,S=0.7972,score=79.7
 
-# #300 api.gettoken.cn (cn) -> M2 score=79.7
+# #301 api.gettoken.cn (cn) -> M2 score=79.7
 ::JUDGE{v5.0}
 V:[int=0.91,cap=0.63,csq=0.72,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.90,ine=0.76,ext=0.84]
 M:M2|conf:0.86
 R:age=283d,models=17,gate=clean,S=0.7974,score=79.7
 
-# #301 api.jui87.com (cn) -> M2 score=79.7
+# #302 api.jui87.com (cn) -> M2 score=79.7
 ::JUDGE{v5.0}
 V:[int=0.76,cap=0.78,csq=0.71,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.92,ine=0.89,ext=0.84]
 M:M2|conf:0.86
 R:age=242d,models=52,gate=clean,S=0.7974,score=79.7
 
-# #302 cohere.com (global) -> M2 score=79.6
+# #303 cohere.com (global) -> M2 score=79.6
 ::JUDGE{v5.0}
 V:[int=0.54,cap=0.55,csq=0.92,rel=0.89,cer=0.72,aut=0.88,rev=0.87,evd=0.64,sov=0.86,ine=0.89,ext=0.93]
 M:M2|conf:0.64
 R:age=2598d,models=18,gate=clean,S=0.7959,score=79.6
 
-# #303 tdyun.ai (cn) -> M2 score=79.6
+# #304 tdyun.ai (cn) -> M2 score=79.6
 ::JUDGE{v5.0}
 V:[int=0.72,cap=0.78,csq=0.72,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.94,ine=0.89,ext=0.84]
 M:M2|conf:0.86
 R:age=284d,models=41,gate=clean,S=0.7964,score=79.6
 
-# #304 codextopapi.com (cn) -> M2 score=79.6
+# #305 codextopapi.com (cn) -> M2 score=79.6
 ::JUDGE{v5.0}
 V:[int=0.72,cap=0.85,csq=0.70,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.92,ine=0.89,ext=0.84]
 M:M2|conf:0.86
 R:age=227d,models=109,gate=clean,S=0.7964,score=79.6
 
-# #305 juxingai.top (cn) -> M2 score=79.6
+# #306 juxingai.top (cn) -> M2 score=79.6
 ::JUDGE{v5.0}
 V:[int=0.72,cap=0.82,csq=0.70,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.94,ine=0.89,ext=0.84]
 M:M2|conf:0.86
 R:age=225d,models=41,gate=clean,S=0.7964,score=79.6
 
-# #306 api.juaihub.cn (cn) -> M2 score=79.6
+# #307 api.juaihub.cn (cn) -> M2 score=79.6
 ::JUDGE{v5.0}
 V:[int=0.72,cap=0.82,csq=0.70,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.94,ine=0.89,ext=0.84]
 M:M2|conf:0.86
 R:age=223d,models=44,gate=clean,S=0.7964,score=79.6
 
-# #307 keuapi.com (cn) -> M2 score=79.6
+# #308 keuapi.com (cn) -> M2 score=79.6
 ::JUDGE{v5.0}
 V:[int=0.91,cap=0.68,csq=0.69,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.90,ine=0.76,ext=0.84]
 M:M2|conf:0.86
 R:age=186d,models=29,gate=clean,S=0.7964,score=79.6
 
-# #308 x.one-origin.ai (cn) -> M2 score=79.5
+# #309 x.one-origin.ai (cn) -> M2 score=79.5
 ::JUDGE{v5.0}
 V:[int=0.91,cap=0.93,csq=0.53,rel=0.56,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.94,ine=0.89,ext=0.84]
 M:M2|conf:0.86
 R:age=250d,models=134,gate=clean,S=0.7949,score=79.5
 
-# #309 gettoken.cn (cn) -> M2 score=79.3
+# #310 gettoken.cn (cn) -> M2 score=79.3
 ::JUDGE{v5.0}
 V:[int=0.91,cap=0.59,csq=0.72,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.90,ine=0.76,ext=0.84]
 M:M2|conf:0.86
 R:age=283d,models=17,gate=clean,S=0.7934,score=79.3
 
-# #310 kivocat.com (cn) -> M2 score=79.3
+# #311 kivocat.com (cn) -> M2 score=79.3
 ::JUDGE{v5.0}
 V:[int=0.91,cap=0.57,csq=0.71,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.88,ine=0.89,ext=0.84]
 M:M2|conf:0.86
 R:age=237d,models=8,gate=clean,S=0.7929,score=79.3
 
-# #311 api.luccc.uk (cn) -> M2 score=79.3
+# #312 api.luccc.uk (cn) -> M2 score=79.3
 ::JUDGE{v5.0}
 V:[int=0.76,cap=0.71,csq=0.71,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.94,ine=0.89,ext=0.84]
 M:M2|conf:0.86
 R:age=236d,models=15,gate=clean,S=0.7934,score=79.3
 
-# #312 api.manai8.xyz (cn) -> M2 score=79.3
+# #313 api.manai8.xyz (cn) -> M2 score=79.3
 ::JUDGE{v5.0}
 V:[int=0.72,cap=0.84,csq=0.69,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.92,ine=0.89,ext=0.84]
 M:M2|conf:0.86
 R:age=198d,models=97,gate=clean,S=0.7934,score=79.3
 
-# #313 aierxin.cc (cn) -> M2 score=79.3
+# #314 aierxin.cc (cn) -> M2 score=79.3
 ::JUDGE{v5.0}
 V:[int=0.91,cap=0.62,csq=0.67,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.90,ine=0.89,ext=0.84]
 M:M2|conf:0.86
 R:age=160d,models=24,gate=clean,S=0.7929,score=79.3
 
-# #314 macode.cloud (cn) -> M2 score=79.2
+# #315 macode.cloud (cn) -> M2 score=79.2
 ::JUDGE{v5.0}
 V:[int=0.52,cap=0.71,csq=0.83,rel=0.85,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.92,ine=0.89,ext=0.90]
 M:M2|conf:0.86
 R:age=949d,models=25,gate=clean,S=0.7919,score=79.2
 
-# #315 console.apito.ai (cn) -> M2 score=79.2
+# #316 console.apito.ai (cn) -> M2 score=79.2
 ::JUDGE{v5.0}
 V:[int=0.72,cap=0.65,csq=0.76,rel=0.85,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.90,ine=0.76,ext=0.90]
 M:M2|conf:0.86
 R:age=411d,models=31,gate=clean,S=0.7924,score=79.2
 
-# #316 codelypixverse.com (cn) -> M2 score=79.2
+# #317 codelypixverse.com (cn) -> M2 score=79.2
 ::JUDGE{v5.0}
 V:[int=0.58,cap=0.97,csq=0.71,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.94,ine=0.89,ext=0.84]
 M:M2|conf:0.86
 R:age=240d,models=203,gate=clean,S=0.7924,score=79.2
 
-# #317 orange-ai.online (cn) -> M2 score=79.2
+# #318 orange-ai.online (cn) -> M2 score=79.2
 ::JUDGE{v5.0}
 V:[int=0.76,cap=0.75,csq=0.70,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.92,ine=0.89,ext=0.84]
 M:M2|conf:0.86
 R:age=216d,models=38,gate=clean,S=0.7924,score=79.2
 
-# #318 buliangrenai.com (cn) -> M2 score=79.1
+# #319 buliangrenai.com (cn) -> M2 score=79.1
 ::JUDGE{v5.0}
 V:[int=0.72,cap=0.80,csq=0.70,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.92,ine=0.89,ext=0.84]
 M:M2|conf:0.86
 R:age=225d,models=62,gate=clean,S=0.7914,score=79.1
 
-# #319 kokomi-api.cc (cn) -> M2 score=79.0
+# #320 kokomi-api.cc (cn) -> M2 score=79.0
 ::JUDGE{v5.0}
 V:[int=0.91,cap=0.54,csq=0.71,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.88,ine=0.89,ext=0.84]
 M:M2|conf:0.86
 R:age=239d,models=10,gate=clean,S=0.7899,score=79.0
 
-# #320 apiflux.ai (cn) -> M2 score=79.0
+# #321 apiflux.ai (cn) -> M2 score=79.0
 ::JUDGE{v5.0}
 V:[int=0.72,cap=0.78,csq=0.69,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.94,ine=0.89,ext=0.84]
 M:M2|conf:0.86
 R:age=199d,models=31,gate=clean,S=0.7904,score=79.0
 
-# #321 api.lhbxhxxt.com (cn) -> M2 score=78.9
+# #322 api.lhbxhxxt.com (cn) -> M2 score=78.9
 ::JUDGE{v5.0}
 V:[int=0.72,cap=0.78,csq=0.70,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.92,ine=0.89,ext=0.84]
 M:M2|conf:0.86
 R:age=221d,models=53,gate=clean,S=0.7894,score=78.9
 
-# #322 dreamworld-ai.live (cn) -> M2 score=78.9
+# #323 dreamworld-ai.live (cn) -> M2 score=78.9
 ::JUDGE{v5.0}
 V:[int=0.91,cap=0.91,csq=0.51,rel=0.56,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.94,ine=0.89,ext=0.84]
 M:M2|conf:0.86
 R:age=202d,models=106,gate=clean,S=0.7889,score=78.9
 
-# #323 novaapi.ai (cn) -> M2 score=78.9
+# #324 novaapi.ai (cn) -> M2 score=78.9
 ::JUDGE{v5.0}
 V:[int=0.72,cap=0.84,csq=0.67,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.92,ine=0.89,ext=0.84]
 M:M2|conf:0.86
 R:age=151d,models=95,gate=clean,S=0.7894,score=78.9
 
-# #324 ddtnew.com (cn) -> M2 score=78.9
+# #325 ddtnew.com (cn) -> M2 score=78.9
 ::JUDGE{v5.0}
 V:[int=0.76,cap=0.83,csq=0.66,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.94,ine=0.76,ext=0.84]
 M:M2|conf:0.86
 R:age=137d,models=75,gate=clean,S=0.7889,score=78.9
 
-# #325 relayapi.app (cn) -> M2 score=78.9
+# #326 relayapi.app (cn) -> M2 score=78.9
 ::JUDGE{v5.0}
 V:[int=0.91,cap=0.67,csq=0.64,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.88,ine=0.89,ext=0.84]
 M:M2|conf:0.86
 R:age=109d,models=24,gate=clean,S=0.7889,score=78.9
 
-# #326 mancer.tech (global) -> M2 score=78.8
+# #327 mancer.tech (global) -> M2 score=78.8
 ::JUDGE{v5.0}
 V:[int=0.54,cap=0.59,csq=0.86,rel=0.89,cer=0.72,aut=0.88,rev=0.87,evd=0.64,sov=0.86,ine=0.89,ext=0.93]
 M:M2|conf:0.64
 R:age=1268d,models=28,gate=clean,S=0.7879,score=78.8
 
-# #327 mistral.ai (global) -> M2 score=78.7
+# #328 mistral.ai (global) -> M2 score=78.7
 ::JUDGE{v5.0}
 V:[int=0.54,cap=0.58,csq=0.86,rel=0.89,cer=0.72,aut=0.88,rev=0.87,evd=0.64,sov=0.86,ine=0.89,ext=0.93]
 M:M2|conf:0.64
 R:age=1330d,models=26,gate=clean,S=0.7869,score=78.7
 
-# #328 ai.zyyun.xyz (cn) -> M2 score=78.7
+# #329 ai.zyyun.xyz (cn) -> M2 score=78.7
 ::JUDGE{v5.0}
 V:[int=0.58,cap=0.94,csq=0.70,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.94,ine=0.89,ext=0.84]
 M:M2|conf:0.86
 R:age=210d,models=157,gate=clean,S=0.7874,score=78.7
 
-# #329 new.aicca.cc (cn) -> M2 score=78.7
+# #330 new.aicca.cc (cn) -> M2 score=78.7
 ::JUDGE{v5.0}
 V:[int=0.76,cap=0.77,csq=0.68,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.90,ine=0.89,ext=0.84]
 M:M2|conf:0.86
 R:age=165d,models=45,gate=clean,S=0.7874,score=78.7
 
-# #330 tuokeapi.com (cn) -> M2 score=78.7
+# #331 tuokeapi.com (cn) -> M2 score=78.7
 ::JUDGE{v5.0}
 V:[int=0.91,cap=0.59,csq=0.67,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.88,ine=0.89,ext=0.84]
 M:M2|conf:0.86
 R:age=161d,models=10,gate=clean,S=0.7869,score=78.7
 
-# #331 555codex.xyz (cn) -> M2 score=78.7
+# #332 555codex.xyz (cn) -> M2 score=78.7
 ::JUDGE{v5.0}
 V:[int=0.91,cap=0.62,csq=0.64,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.90,ine=0.89,ext=0.84]
 M:M2|conf:0.86
 R:age=117d,models=15,gate=clean,S=0.7869,score=78.7
 
-# #332 flashxapi.com (cn) -> M2 score=78.7
+# #333 flashxapi.com (cn) -> M2 score=78.7
 ::JUDGE{v5.0}
 V:[int=0.76,cap=0.81,csq=0.63,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.94,ine=0.89,ext=0.84]
 M:M2|conf:0.86
 R:age=100d,models=39,gate=clean,S=0.7874,score=78.7
 
-# #333 aihubmix.com (cn) -> M2 score=78.6
+# #334 aihubmix.com (cn) -> M2 score=78.6
 ::JUDGE{v5.0}
 V:[int=0.54,cap=1.00,csq=0.84,rel=0.85,cer=0.72,aut=0.88,rev=0.79,evd=0.64,sov=0.76,ine=0.76,ext=0.90]
 M:M2|conf:0.64
 R:age=1113d,models=839,gate=clean,S=0.7864,score=78.6
 
-# #334 api.aihubmix.com (cn) -> M2 score=78.6
+# #335 api.aihubmix.com (cn) -> M2 score=78.6
 ::JUDGE{v5.0}
 V:[int=0.54,cap=1.00,csq=0.84,rel=0.85,cer=0.72,aut=0.88,rev=0.79,evd=0.64,sov=0.76,ine=0.76,ext=0.90]
 M:M2|conf:0.64
 R:age=1013d,models=839,gate=clean,S=0.7864,score=78.6
 
-# #335 momoapi.xin (cn) -> M2 score=78.6
+# #336 momoapi.xin (cn) -> M2 score=78.6
 ::JUDGE{v5.0}
 V:[int=0.58,cap=0.93,csq=0.70,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.94,ine=0.89,ext=0.84]
 M:M2|conf:0.86
 R:age=213d,models=78,gate=clean,S=0.7864,score=78.6
 
-# #336 havai.im (cn) -> M2 score=78.6
+# #337 havai.im (cn) -> M2 score=78.6
 ::JUDGE{v5.0}
 V:[int=0.91,cap=0.62,csq=0.65,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.88,ine=0.89,ext=0.84]
 M:M2|conf:0.86
 R:age=129d,models=24,gate=clean,S=0.7859,score=78.6
 
-# #337 api.wappkit.com (cn) -> M2 score=78.5
+# #338 api.wappkit.com (cn) -> M2 score=78.5
 ::JUDGE{v5.0}
 V:[int=0.58,cap=0.50,csq=0.89,rel=0.85,cer=0.91,aut=0.88,rev=0.79,evd=0.92,sov=0.86,ine=0.89,ext=0.90]
 M:M2|conf:0.91
 R:age=1936d,models=6,gate=clean,S=0.7852,score=78.5
 
-# #338 x.ai (global) -> M2 score=78.5
+# #339 x.ai (global) -> M2 score=78.5
 ::JUDGE{v5.0}
 V:[int=0.54,cap=0.52,csq=0.86,rel=0.89,cer=0.72,aut=0.88,rev=0.87,evd=0.64,sov=0.89,ine=0.89,ext=0.93]
 M:M2|conf:0.64
 R:age=1258d,models=14,gate=clean,S=0.7854,score=78.5
 
-# #339 helpcoder.cc (cn) -> M2 score=78.5
+# #340 helpcoder.cc (cn) -> M2 score=78.5
 ::JUDGE{v5.0}
 V:[int=0.72,cap=0.57,csq=0.76,rel=0.85,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.86,ine=0.89,ext=0.90]
 M:M2|conf:0.86
 R:age=453d,models=14,gate=clean,S=0.7849,score=78.5
 
-# #340 www.moxin.studio (cn) -> M2 score=78.5
+# #341 www.moxin.studio (cn) -> M2 score=78.5
 ::JUDGE{v5.0}
 V:[int=0.54,cap=0.99,csq=0.74,rel=0.70,cer=0.72,aut=0.88,rev=0.79,evd=0.64,sov=0.94,ine=0.89,ext=0.84]
 M:M2|conf:0.64
 R:age=340d,models=145,gate=clean,S=0.7854,score=78.5
 
-# #341 apibasis.com (cn) -> M2 score=78.5
+# #342 apibasis.com (cn) -> M2 score=78.5
 ::JUDGE{v5.0}
 V:[int=0.58,cap=0.98,csq=0.67,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.94,ine=0.89,ext=0.84]
 M:M2|conf:0.86
 R:age=161d,models=134,gate=clean,S=0.7854,score=78.5
 
-# #342 liangxinapi.top (cn) -> M2 score=78.5
+# #343 liangxinapi.top (cn) -> M2 score=78.5
 ::JUDGE{v5.0}
 V:[int=0.58,cap=1.00,csq=0.66,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.94,ine=0.89,ext=0.84]
 M:M2|conf:0.86
 R:age=142d,models=244,gate=clean,S=0.7854,score=78.5
 
-# #343 claude.bestswifter.com (cn) -> M2 score=78.4
+# #344 claude.bestswifter.com (cn) -> M2 score=78.4
 ::JUDGE{v5.0}
 V:[int=0.76,cap=0.66,csq=0.72,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.90,ine=0.89,ext=0.84]
 M:M2|conf:0.86
 R:age=278d,models=24,gate=clean,S=0.7844,score=78.4
 
-# #344 ai.luminai.cc (cn) -> M2 score=78.4
+# #345 ai.luminai.cc (cn) -> M2 score=78.4
 ::JUDGE{v5.0}
 V:[int=0.91,cap=0.83,csq=0.54,rel=0.56,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.92,ine=0.89,ext=0.84]
 M:M2|conf:0.86
 R:age=259d,models=35,gate=clean,S=0.7839,score=78.4
 
-# #345 api.eido.top (cn) -> M2 score=78.4
+# #346 api.eido.top (cn) -> M2 score=78.4
 ::JUDGE{v5.0}
 V:[int=0.52,cap=1.00,csq=0.70,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.94,ine=0.89,ext=0.84]
 M:M2|conf:0.86
 R:age=212d,models=1306,gate=clean,S=0.7844,score=78.4
 
-# #346 hub.51agentic.com (cn) -> M2 score=78.4
+# #347 hub.51agentic.com (cn) -> M2 score=78.4
 ::JUDGE{v5.0}
 V:[int=0.91,cap=0.86,csq=0.51,rel=0.56,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.94,ine=0.89,ext=0.84]
 M:M2|conf:0.86
 R:age=191d,models=30,gate=clean,S=0.7839,score=78.4
 
-# #347 www.last-api.ai (cn) -> M2 score=78.3
+# #348 www.last-api.ai (cn) -> M2 score=78.3
 ::JUDGE{v5.0}
 V:[int=0.54,cap=0.84,csq=0.75,rel=0.85,cer=0.72,aut=0.88,rev=0.79,evd=0.64,sov=0.92,ine=0.89,ext=0.90]
 M:M2|conf:0.64
 R:age=365d,models=59,gate=clean,S=0.7829,score=78.3
 
-# #348 api.momoapi.icu (cn) -> M2 score=78.3
+# #349 api.momoapi.icu (cn) -> M2 score=78.3
 ::JUDGE{v5.0}
 V:[int=0.72,cap=0.71,csq=0.72,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.90,ine=0.89,ext=0.84]
 M:M2|conf:0.86
 R:age=272d,models=42,gate=clean,S=0.7834,score=78.3
 
-# #349 synthapi.asia (cn) -> M2 score=78.3
+# #350 synthapi.asia (cn) -> M2 score=78.3
 ::JUDGE{v5.0}
 V:[int=0.58,cap=0.92,csq=0.69,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.94,ine=0.89,ext=0.84]
 M:M2|conf:0.86
 R:age=194d,models=124,gate=clean,S=0.7834,score=78.3
 
-# #350 api.getezclaw.com (cn) -> M2 score=78.2
+# #351 api.getezclaw.com (cn) -> M2 score=78.2
 ::JUDGE{v5.0}
 V:[int=0.72,cap=0.68,csq=0.73,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.90,ine=0.89,ext=0.84]
 M:M2|conf:0.86
 R:age=294d,models=17,gate=clean,S=0.7824,score=78.2
 
-# #351 www.dayueai.fun (cn) -> M2 score=78.0
+# #352 www.dayueai.fun (cn) -> M2 score=78.0
 ::JUDGE{v5.0}
 V:[int=0.54,cap=1.00,csq=0.71,rel=0.70,cer=0.72,aut=0.88,rev=0.79,evd=0.64,sov=0.94,ine=0.89,ext=0.84]
 M:M2|conf:0.64
 R:age=242d,models=392,gate=clean,S=0.7804,score=78.0
 
-# #352 api.aisz.mom (cn) -> M2 score=78.0
+# #353 api.aisz.mom (cn) -> M2 score=78.0
 ::JUDGE{v5.0}
 V:[int=0.76,cap=0.66,csq=0.70,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.90,ine=0.89,ext=0.84]
 M:M2|conf:0.86
 R:age=214d,models=23,gate=clean,S=0.7804,score=78.0
 
-# #353 openkun.xyz (cn) -> M2 score=77.9
+# #354 openkun.xyz (cn) -> M2 score=77.9
 ::JUDGE{v5.0}
 V:[int=0.58,cap=0.86,csq=0.70,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.94,ine=0.89,ext=0.84]
 M:M2|conf:0.86
 R:age=221d,models=45,gate=clean,S=0.7794,score=77.9
 
-# #354 sudoflow.top (cn) -> M2 score=77.9
+# #355 sudoflow.top (cn) -> M2 score=77.9
 ::JUDGE{v5.0}
 V:[int=0.72,cap=0.75,csq=0.65,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.94,ine=0.89,ext=0.84]
 M:M2|conf:0.86
 R:age=127d,models=13,gate=clean,S=0.7794,score=77.9
 
-# #355 wrouter.ai (cn) -> M2 score=77.8
+# #356 wrouter.ai (cn) -> M2 score=77.8
 ::JUDGE{v5.0}
 V:[int=0.78,cap=1.00,csq=0.51,rel=0.56,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.94,ine=0.89,ext=0.84]
 M:M2|conf:0.86
 R:age=198d,models=114,gate=clean,S=0.7784,score=77.8
 
-# #356 boluotoken.com (cn) -> M2 score=77.7
+# #357 boluotoken.com (cn) -> M2 score=77.7
 ::JUDGE{v5.0}
 V:[int=0.72,cap=0.69,csq=0.70,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.90,ine=0.89,ext=0.84]
 M:M2|conf:0.86
 R:age=229d,models=34,gate=clean,S=0.7774,score=77.7
 
-# #357 gogotoken.org (cn) -> M2 score=77.5
+# #358 gogotoken.org (cn) -> M2 score=77.5
 ::JUDGE{v5.0}
 V:[int=0.52,cap=0.58,csq=0.84,rel=0.85,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.88,ine=0.89,ext=0.90]
 M:M2|conf:0.86
 R:age=1065d,models=9,gate=clean,S=0.7749,score=77.5
 
-# #358 apius.shubiaobiao.cn (cn) -> M2 score=77.5
+# #359 apius.shubiaobiao.cn (cn) -> M2 score=77.5
 ::JUDGE{v5.0}
 V:[int=0.52,cap=1.00,csq=0.64,rel=0.77,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.94,ine=0.76,ext=0.90]
 M:M2|conf:0.86
 R:age=881d,models=319,gate=clean,S=0.7754,score=77.5
 
-# #359 api.suanniao.shop (cn) -> M2 score=77.5
+# #360 api.suanniao.shop (cn) -> M2 score=77.5
 ::JUDGE{v5.0}
 V:[int=0.76,cap=0.64,csq=0.70,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.88,ine=0.89,ext=0.84]
 M:M2|conf:0.86
 R:age=225d,models=18,gate=clean,S=0.7754,score=77.5
 
-# #360 api.openai-labs.com (cn) -> M2 score=77.2
+# #361 api.openai-labs.com (cn) -> M2 score=77.2
 ::JUDGE{v5.0}
 V:[int=0.52,cap=0.93,csq=0.72,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.92,ine=0.76,ext=0.84]
 M:M2|conf:0.86
 R:age=280d,models=247,gate=clean,S=0.7719,score=77.2
 
-# #361 kudexapi.com (cn) -> M2 score=77.2
+# #362 kudexapi.com (cn) -> M2 score=77.2
 ::JUDGE{v5.0}
 V:[int=0.91,cap=0.75,csq=0.52,rel=0.56,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.92,ine=0.89,ext=0.84]
 M:M2|conf:0.86
 R:age=225d,models=14,gate=clean,S=0.7719,score=77.2
 
-# #362 jucodex.com (cn) -> M2 score=77.1
+# #363 jucodex.com (cn) -> M2 score=77.1
 ::JUDGE{v5.0}
 V:[int=0.52,cap=0.83,csq=0.72,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.94,ine=0.89,ext=0.84]
 M:M2|conf:0.86
 R:age=263d,models=32,gate=clean,S=0.7714,score=77.1
 
-# #363 console.lqapi.xyz (cn) -> M2 score=77.1
+# #364 console.lqapi.xyz (cn) -> M2 score=77.1
 ::JUDGE{v5.0}
 V:[int=0.58,cap=0.86,csq=0.66,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.94,ine=0.89,ext=0.84]
 M:M2|conf:0.86
 R:age=140d,models=46,gate=clean,S=0.7714,score=77.1
 
-# #364 claude.proai.love (cn) -> M2 score=76.9
+# #365 claude.proai.love (cn) -> M2 score=76.9
 ::JUDGE{v5.0}
 V:[int=0.52,cap=0.67,csq=0.75,rel=0.85,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.90,ine=0.89,ext=0.90]
 M:M2|conf:0.86
 R:age=384d,models=25,gate=clean,S=0.7689,score=76.9
 
-# #365 apibest.ai (cn) -> M2 score=76.9
+# #366 apibest.ai (cn) -> M2 score=76.9
 ::JUDGE{v5.0}
 V:[int=0.58,cap=0.75,csq=0.72,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.92,ine=0.89,ext=0.84]
 M:M2|conf:0.86
 R:age=268d,models=37,gate=clean,S=0.7694,score=76.9
 
-# #366 xinggangai.com (cn) -> M2 score=76.9
+# #367 xinggangai.com (cn) -> M2 score=76.9
 ::JUDGE{v5.0}
 V:[int=0.54,cap=0.89,csq=0.71,rel=0.70,cer=0.72,aut=0.88,rev=0.79,evd=0.64,sov=0.94,ine=0.89,ext=0.84]
 M:M2|conf:0.64
 R:age=258d,models=101,gate=clean,S=0.7694,score=76.9
 
-# #367 lxooxlai.com (cn) -> M2 score=76.8
+# #368 lxooxlai.com (cn) -> M2 score=76.8
 ::JUDGE{v5.0}
 V:[int=0.76,cap=0.59,csq=0.69,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.88,ine=0.89,ext=0.84]
 M:M2|conf:0.86
 R:age=206d,models=18,gate=clean,S=0.7684,score=76.8
 
-# #368 www.tokenage.ai (cn) -> M2 score=76.7
+# #369 www.tokenage.ai (cn) -> M2 score=76.7
 ::JUDGE{v5.0}
 V:[int=0.54,cap=0.85,csq=0.72,rel=0.70,cer=0.72,aut=0.88,rev=0.79,evd=0.64,sov=0.94,ine=0.89,ext=0.84]
 M:M2|conf:0.64
 R:age=271d,models=65,gate=clean,S=0.7674,score=76.7
 
-# #369 api.nuoda.vip (cn) -> M2 score=76.6
+# #370 api.nuoda.vip (cn) -> M2 score=76.6
 ::JUDGE{v5.0}
 V:[int=0.76,cap=0.59,csq=0.71,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.88,ine=0.76,ext=0.84]
 M:M2|conf:0.86
 R:age=232d,models=17,gate=clean,S=0.7659,score=76.6
 
-# #370 cc.nuoda.vip (cn) -> M2 score=76.6
+# #371 cc.nuoda.vip (cn) -> M2 score=76.6
 ::JUDGE{v5.0}
 V:[int=0.76,cap=0.59,csq=0.71,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.88,ine=0.76,ext=0.84]
 M:M2|conf:0.86
 R:age=232d,models=17,gate=clean,S=0.7659,score=76.6
 
-# #371 vibecodingapi.ai (cn) -> M2 score=76.5
+# #372 vibecodingapi.ai (cn) -> M2 score=76.5
 ::JUDGE{v5.0}
 V:[int=0.34,cap=0.88,csq=0.76,rel=0.85,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.90,ine=0.89,ext=0.90]
 M:M2|conf:0.86
 R:age=448d,models=145,gate=clean,S=0.7649,score=76.5
 
-# #372 lxtech.icu (cn) -> M2 score=76.4
+# #373 lxtech.icu (cn) -> M2 score=76.4
 ::JUDGE{v5.0}
 V:[int=0.58,cap=0.71,csq=0.73,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.90,ine=0.89,ext=0.84]
 M:M2|conf:0.86
 R:age=314d,models=38,gate=clean,S=0.7644,score=76.4
 
-# #373 api.apichatgpt.top (cn) -> M2 score=76.4
+# #374 api.apichatgpt.top (cn) -> M2 score=76.4
 ::JUDGE{v5.0}
 V:[int=0.91,cap=0.83,csq=0.44,rel=0.56,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.92,ine=0.89,ext=0.84]
 M:M2|conf:0.86
 R:age=222d,models=129,gate=clean,S=0.7639,score=76.4
 
-# #374 api.zectai.com (cn) -> M2 score=76.0
+# #375 api.zectai.com (cn) -> M2 score=76.0
 ::JUDGE{v5.0}
 V:[int=0.72,cap=0.52,csq=0.73,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.86,ine=0.89,ext=0.84]
 M:M2|conf:0.86
 R:age=309d,models=8,gate=clean,S=0.7604,score=76.0
 
-# #375 comput.chat (cn) -> M2 score=76.0
+# #376 comput.chat (cn) -> M2 score=76.0
 ::JUDGE{v5.0}
 V:[int=0.76,cap=0.55,csq=0.67,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.88,ine=0.89,ext=0.84]
 M:M2|conf:0.86
 R:age=159d,models=6,gate=clean,S=0.7604,score=76.0
 
-# #376 realmrouter.cn (cn) -> M2 score=75.9
+# #377 realmrouter.cn (cn) -> M2 score=75.9
 ::JUDGE{v5.0}
 V:[int=0.58,cap=0.82,csq=0.57,rel=0.77,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.94,ine=0.89,ext=0.90]
 M:M2|conf:0.86
 R:age=386d,models=63,gate=clean,S=0.7589,score=75.9
 
-# #377 api.ofox.ai (cn) -> M2 score=75.9
+# #378 api.ofox.ai (cn) -> M2 score=75.9
 ::JUDGE{v5.0}
 V:[int=0.54,cap=0.99,csq=0.75,rel=0.85,cer=0.72,aut=0.88,rev=0.79,evd=0.64,sov=0.66,ine=0.89,ext=0.90]
 M:M2|conf:0.64
 R:age=373d,models=151,gate=clean,S=0.7589,score=75.9
 
-# #378 buzzai.cc (cn) -> M2 score=75.9
+# #379 buzzai.cc (cn) -> M2 score=75.9
 ::JUDGE{v5.0}
 V:[int=0.76,cap=0.77,csq=0.72,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.66,ine=0.89,ext=0.84]
 M:M2|conf:0.86
 R:age=289d,models=30,gate=clean,S=0.7594,score=75.9
 
-# #379 new.aicode.us.com (cn) -> M2 score=75.8
+# #380 new.aicode.us.com (cn) -> M2 score=75.8
 ::JUDGE{v5.0}
 V:[int=0.52,cap=0.59,csq=0.75,rel=0.85,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.88,ine=0.89,ext=0.90]
 M:M2|conf:0.86
 R:age=388d,models=18,gate=clean,S=0.7579,score=75.8
 
-# #380 zmzai.cn (cn) -> M2 score=75.7
+# #381 zmzai.cn (cn) -> M2 score=75.7
 ::JUDGE{v5.0}
 V:[int=0.72,cap=0.92,csq=0.52,rel=0.56,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.94,ine=0.76,ext=0.84]
 M:M2|conf:0.86
 R:age=226d,models=74,gate=clean,S=0.7569,score=75.7
 
-# #381 ai2.qiqiai.top (cn) -> M2 score=75.7
+# #382 ai2.qiqiai.top (cn) -> M2 score=75.7
 ::JUDGE{v5.0}
 V:[int=0.76,cap=1.00,csq=0.42,rel=0.56,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.94,ine=0.89,ext=0.84]
 M:M2|conf:0.86
 R:age=184d,models=700,gate=clean,S=0.7574,score=75.7
 
-# #382 www.ccode.dev (cn) -> M2 score=75.5
+# #383 www.ccode.dev (cn) -> M2 score=75.5
 ::JUDGE{v5.0}
 V:[int=0.54,cap=0.78,csq=0.71,rel=0.70,cer=0.72,aut=0.88,rev=0.79,evd=0.64,sov=0.92,ine=0.89,ext=0.84]
 M:M2|conf:0.64
 R:age=233d,models=30,gate=clean,S=0.7554,score=75.5
 
-# #383 code.ppchat.vip (cn) -> M2 score=75.4
+# #384 code.ppchat.vip (cn) -> M2 score=75.4
 ::JUDGE{v5.0}
 V:[int=0.54,cap=0.62,csq=0.78,rel=0.85,cer=0.72,aut=0.88,rev=0.79,evd=0.64,sov=0.88,ine=0.76,ext=0.90]
 M:M2|conf:0.64
 R:age=530d,models=15,gate=clean,S=0.7544,score=75.4
 
-# #384 aizhongzhuan.com (cn) -> M2 score=75.4
+# #385 aizhongzhuan.com (cn) -> M2 score=75.4
 ::JUDGE{v5.0}
 V:[int=0.52,cap=0.72,csq=0.72,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.90,ine=0.89,ext=0.84]
 M:M2|conf:0.86
 R:age=270d,models=47,gate=clean,S=0.7544,score=75.4
 
-# #385 www.hi-code.cc (cn) -> M2 score=75.4
+# #386 www.hi-code.cc (cn) -> M2 score=75.4
 ::JUDGE{v5.0}
 V:[int=0.54,cap=0.75,csq=0.72,rel=0.70,cer=0.72,aut=0.88,rev=0.79,evd=0.64,sov=0.92,ine=0.89,ext=0.84]
 M:M2|conf:0.64
 R:age=269d,models=23,gate=clean,S=0.7544,score=75.4
 
-# #386 tkbot.ai (cn) -> M2 score=75.4
+# #387 tkbot.ai (cn) -> M2 score=75.4
 ::JUDGE{v5.0}
 V:[int=0.52,cap=0.82,csq=0.64,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.94,ine=0.89,ext=0.84]
 M:M2|conf:0.86
 R:age=117d,models=44,gate=clean,S=0.7544,score=75.4
 
-# #387 code.ddsst.online (cn) -> M2 score=75.2
+# #388 code.ddsst.online (cn) -> M2 score=75.2
 ::JUDGE{v5.0}
 V:[int=0.54,cap=0.62,csq=0.77,rel=0.85,cer=0.72,aut=0.88,rev=0.79,evd=0.64,sov=0.88,ine=0.76,ext=0.90]
 M:M2|conf:0.64
 R:age=498d,models=15,gate=clean,S=0.7524,score=75.2
 
-# #388 www.api000.com (cn) -> M2 score=75.2
+# #389 www.api000.com (cn) -> M2 score=75.2
 ::JUDGE{v5.0}
 V:[int=0.54,cap=0.76,csq=0.72,rel=0.70,cer=0.72,aut=0.88,rev=0.79,evd=0.64,sov=0.90,ine=0.89,ext=0.84]
 M:M2|conf:0.64
 R:age=279d,models=39,gate=clean,S=0.7524,score=75.2
 
-# #389 api-hub.asia (cn) -> M2 score=75.1
+# #390 api-hub.asia (cn) -> M2 score=75.1
 ::JUDGE{v5.0}
 V:[int=0.58,cap=0.70,csq=0.67,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.90,ine=0.89,ext=0.84]
 M:M2|conf:0.86
 R:age=155d,models=20,gate=clean,S=0.7514,score=75.1
 
-# #390 www.storeapi.one (cn) -> M2 score=75.0
+# #391 www.storeapi.one (cn) -> M2 score=75.0
 ::JUDGE{v5.0}
 V:[int=0.54,cap=0.74,csq=0.72,rel=0.70,cer=0.72,aut=0.88,rev=0.79,evd=0.64,sov=0.90,ine=0.89,ext=0.84]
 M:M2|conf:0.64
 R:age=274d,models=32,gate=clean,S=0.7504,score=75.0
 
-# #391 codeai.ysaikeji.cn (cn) -> M2 score=75.0
+# #392 codeai.ysaikeji.cn (cn) -> M2 score=75.0
 ::JUDGE{v5.0}
 V:[int=0.72,cap=0.46,csq=0.71,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.86,ine=0.89,ext=0.84]
 M:M2|conf:0.86
 R:age=234d,models=7,gate=clean,S=0.7504,score=75.0
 
-# #392 128api.cn (cn) -> M2 score=74.9
+# #393 128api.cn (cn) -> M2 score=74.9
 ::JUDGE{v5.0}
 V:[int=0.34,cap=0.87,csq=0.74,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.92,ine=0.89,ext=0.84]
 M:M2|conf:0.86
 R:age=325d,models=82,gate=clean,S=0.7494,score=74.9
 
-# #393 api.zeekai-cn.cc (cn) -> M2 score=74.9
+# #394 api.zeekai-cn.cc (cn) -> M2 score=74.9
 ::JUDGE{v5.0}
 V:[int=0.58,cap=0.67,csq=0.69,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.88,ine=0.89,ext=0.84]
 M:M2|conf:0.86
 R:age=199d,models=24,gate=clean,S=0.7494,score=74.9
 
-# #394 freeapi.dgbmc.top (cn) -> M2 score=74.7
+# #395 freeapi.dgbmc.top (cn) -> M2 score=74.7
 ::JUDGE{v5.0}
 V:[int=0.54,cap=0.55,csq=0.76,rel=0.85,cer=0.72,aut=0.88,rev=0.79,evd=0.64,sov=0.86,ine=0.89,ext=0.90]
 M:M2|conf:0.64
 R:age=436d,models=11,gate=clean,S=0.7469,score=74.7
 
-# #395 api.sbbbbbbbbb.xyz (cn) -> M2 score=74.6
+# #396 api.sbbbbbbbbb.xyz (cn) -> M2 score=74.6
 ::JUDGE{v5.0}
 V:[int=0.52,cap=0.72,csq=0.71,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.90,ine=0.76,ext=0.84]
 M:M2|conf:0.86
 R:age=253d,models=27,gate=clean,S=0.7459,score=74.6
 
-# #396 omnixai.cn (cn) -> M2 score=74.5
+# #397 omnixai.cn (cn) -> M2 score=74.5
 ::JUDGE{v5.0}
 V:[int=0.52,cap=0.66,csq=0.72,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.88,ine=0.89,ext=0.84]
 M:M2|conf:0.86
 R:age=277d,models=36,gate=clean,S=0.7454,score=74.5
 
-# #397 vip.aipro.love (cn) -> M2 score=74.4
+# #398 vip.aipro.love (cn) -> M2 score=74.4
 ::JUDGE{v5.0}
 V:[int=0.34,cap=0.67,csq=0.76,rel=0.85,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.90,ine=0.89,ext=0.90]
 M:M2|conf:0.86
 R:age=428d,models=27,gate=clean,S=0.7439,score=74.4
 
-# #398 ai.wenmodel.com (cn) -> M2 score=74.3
+# #399 ai.wenmodel.com (cn) -> M2 score=74.3
 ::JUDGE{v5.0}
 V:[int=0.52,cap=0.68,csq=0.70,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.88,ine=0.89,ext=0.84]
 M:M2|conf:0.86
 R:age=208d,models=47,gate=clean,S=0.7434,score=74.3
 
-# #399 api.deepai.wang (cn) -> M2 score=74.0
+# #400 api.deepai.wang (cn) -> M2 score=74.0
 ::JUDGE{v5.0}
 V:[int=0.52,cap=0.65,csq=0.65,rel=0.77,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.88,ine=0.89,ext=0.90]
 M:M2|conf:0.86
 R:age=903d,models=19,gate=clean,S=0.7399,score=74.0
 
-# #400 newus.uniqueding.xyz (cn) -> M2 score=73.9
+# #401 newus.uniqueding.xyz (cn) -> M2 score=73.9
 ::JUDGE{v5.0}
 V:[int=0.72,cap=0.50,csq=0.57,rel=0.77,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.88,ine=0.89,ext=0.90]
 M:M2|conf:0.86
 R:age=915d,models=10,gate=clean,S=0.7389,score=73.9
 
-# #401 api.uglycat.cc (cn) -> M2 score=73.9
+# #402 api.uglycat.cc (cn) -> M2 score=73.9
 ::JUDGE{v5.0}
 V:[int=0.54,cap=0.75,csq=0.61,rel=0.77,cer=0.72,aut=0.88,rev=0.79,evd=0.64,sov=0.90,ine=0.89,ext=0.90]
 M:M2|conf:0.64
 R:age=632d,models=23,gate=clean,S=0.7389,score=73.9
 
-# #402 newapi.gs (cn) -> M2 score=73.9
+# #403 newapi.gs (cn) -> M2 score=73.9
 ::JUDGE{v5.0}
 V:[int=0.34,cap=0.82,csq=0.73,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.90,ine=0.89,ext=0.84]
 M:M2|conf:0.86
 R:age=290d,models=77,gate=clean,S=0.7394,score=73.9
 
-# #403 ai.wisech.com (cn) -> M2 score=73.9
+# #404 ai.wisech.com (cn) -> M2 score=73.9
 ::JUDGE{v5.0}
 V:[int=0.52,cap=0.62,csq=0.71,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.88,ine=0.89,ext=0.84]
 M:M2|conf:0.86
 R:age=248d,models=36,gate=clean,S=0.7394,score=73.9
 
-# #404 fast.sbbbbbbbbb.xyz (cn) -> M2 score=73.9
+# #405 fast.sbbbbbbbbb.xyz (cn) -> M2 score=73.9
 ::JUDGE{v5.0}
 V:[int=0.52,cap=0.67,csq=0.70,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.90,ine=0.76,ext=0.84]
 M:M2|conf:0.86
 R:age=213d,models=27,gate=clean,S=0.7389,score=73.9
 
-# #405 www.jishuya.net (cn) -> M2 score=73.8
+# #406 www.jishuya.net (cn) -> M2 score=73.8
 ::JUDGE{v5.0}
 V:[int=0.54,cap=0.70,csq=0.68,rel=0.70,cer=0.72,aut=0.88,rev=0.79,evd=0.64,sov=0.90,ine=0.89,ext=0.84]
 M:M2|conf:0.64
 R:age=177d,models=20,gate=clean,S=0.7384,score=73.8
 
-# #406 maxtopai.cc (cn) -> M2 score=73.0
+# #407 maxtopai.cc (cn) -> M2 score=73.0
 ::JUDGE{v5.0}
 V:[int=0.58,cap=0.47,csq=0.71,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.86,ine=0.89,ext=0.84]
 M:M2|conf:0.86
 R:age=235d,models=8,gate=clean,S=0.7304,score=73.0
 
-# #407 monotoo.shop (cn) -> M2 score=72.8
+# #408 monotoo.shop (cn) -> M2 score=72.8
 ::JUDGE{v5.0}
 V:[int=0.54,cap=0.54,csq=0.71,rel=0.70,cer=0.72,aut=0.88,rev=0.79,evd=0.64,sov=0.90,ine=0.89,ext=0.84]
 M:M2|conf:0.64
 R:age=247d,models=6,gate=clean,S=0.7284,score=72.8
 
-# #408 lancerouter.ai (cn) -> M2 score=72.6
+# #409 lancerouter.ai (cn) -> M2 score=72.6
 ::JUDGE{v5.0}
 V:[int=0.34,cap=0.67,csq=0.74,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.90,ine=0.89,ext=0.84]
 M:M2|conf:0.86
 R:age=341d,models=26,gate=clean,S=0.7264,score=72.6
 
-# #409 ddd666api.com (cn) -> M2 score=72.5
+# #410 ddd666api.com (cn) -> M2 score=72.5
 ::JUDGE{v5.0}
 V:[int=0.91,cap=0.50,csq=0.44,rel=0.56,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.88,ine=0.89,ext=0.84]
 M:M2|conf:0.86
 R:age=208d,models=10,gate=clean,S=0.7249,score=72.5
 
-# #410 aiapi.aixia.tech (cn) -> M2 score=72.4
+# #411 aiapi.aixia.tech (cn) -> M2 score=72.4
 ::JUDGE{v5.0}
 V:[int=0.52,cap=0.46,csq=0.73,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.86,ine=0.89,ext=0.84]
 M:M2|conf:0.86
 R:age=301d,models=7,gate=clean,S=0.7244,score=72.4
 
-# #411 api.openport.cc (cn) -> M2 score=72.4
+# #412 api.openport.cc (cn) -> M2 score=72.4
 ::JUDGE{v5.0}
 V:[int=0.34,cap=0.69,csq=0.72,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.90,ine=0.89,ext=0.84]
 M:M2|conf:0.86
 R:age=263d,models=19,gate=clean,S=0.7244,score=72.4
 
-# #412 cc.honoursoft.cn (cn) -> M2 score=72.2
+# #413 cc.honoursoft.cn (cn) -> M2 score=72.2
 ::JUDGE{v5.0}
 V:[int=0.52,cap=0.64,csq=0.58,rel=0.77,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.86,ine=0.89,ext=0.90]
 M:M2|conf:0.86
 R:age=420d,models=19,gate=clean,S=0.7219,score=72.2
 
-# #413 www.aiaimark.com (cn) -> M2 score=72.0
+# #414 www.aiaimark.com (cn) -> M2 score=72.0
 ::JUDGE{v5.0}
 V:[int=0.54,cap=0.90,csq=0.67,rel=0.70,cer=0.72,aut=0.88,rev=0.79,evd=0.64,sov=0.66,ine=0.89,ext=0.84]
 M:M2|conf:0.64
 R:age=153d,models=56,gate=clean,S=0.7204,score=72.0
 
-# #414 www.rsiai.net (cn) -> M2 score=71.6
+# #415 www.rsiai.net (cn) -> M2 score=71.6
 ::JUDGE{v5.0}
 V:[int=0.54,cap=0.57,csq=0.65,rel=0.70,cer=0.72,aut=0.88,rev=0.79,evd=0.64,sov=0.88,ine=0.89,ext=0.84]
 M:M2|conf:0.64
 R:age=123d,models=14,gate=clean,S=0.7164,score=71.6
 
-# #415 xiamiapi.xyz (cn) -> M2 score=71.3
+# #416 xiamiapi.xyz (cn) -> M2 score=71.3
 ::JUDGE{v5.0}
 V:[int=0.34,cap=0.61,csq=0.72,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.88,ine=0.89,ext=0.84]
 M:M2|conf:0.86
 R:age=266d,models=21,gate=clean,S=0.7134,score=71.3
 
-# #416 www.apiddt.com (cn) -> M2 score=71.2
+# #417 www.apiddt.com (cn) -> M2 score=71.2
 ::JUDGE{v5.0}
 V:[int=0.54,cap=0.87,csq=0.50,rel=0.56,cer=0.72,aut=0.88,rev=0.79,evd=0.64,sov=0.94,ine=0.76,ext=0.84]
 M:M2|conf:0.64
 R:age=180d,models=75,gate=clean,S=0.7119,score=71.2
 
-# #417 agent.apixyz.cn (cn) -> M2 score=71.1
+# #418 agent.apixyz.cn (cn) -> M2 score=71.1
 ::JUDGE{v5.0}
 V:[int=0.72,cap=0.50,csq=0.53,rel=0.56,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.86,ine=0.89,ext=0.84]
 M:M2|conf:0.86
 R:age=242d,models=11,gate=clean,S=0.7114,score=71.1
 
-# #418 api.coreapi.com.cn (cn) -> M2 score=70.7
+# #419 api.coreapi.com.cn (cn) -> M2 score=70.7
 ::JUDGE{v5.0}
 V:[int=0.34,cap=0.67,csq=0.66,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.88,ine=0.89,ext=0.84]
 M:M2|conf:0.86
 R:age=138d,models=41,gate=clean,S=0.7074,score=70.7
 
-# #419 api.pauren.xyz (cn) -> M2 score=70.5
+# #420 api.pauren.xyz (cn) -> M2 score=70.5
 ::JUDGE{v5.0}
 V:[int=0.76,cap=0.57,csq=0.42,rel=0.56,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.88,ine=0.89,ext=0.84]
 M:M2|conf:0.86
 R:age=170d,models=23,gate=clean,S=0.7054,score=70.5
 
-# #420 api.xag-api.com (cn) -> M2 score=70.5
+# #421 api.xag-api.com (cn) -> M2 score=70.5
 ::JUDGE{v5.0}
 V:[int=0.91,cap=0.69,csq=0.22,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.92,ine=0.89,ext=0.76]
 M:M2|conf:0.86
 R:age=0d,models=20,gate=clean,S=0.7049,score=70.5
 
-# #421 api.token8341.com (cn) -> M2 score=70.3
+# #422 api.token8341.com (cn) -> M2 score=70.3
 ::JUDGE{v5.0}
 V:[int=0.52,cap=0.70,csq=0.51,rel=0.56,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.90,ine=0.89,ext=0.84]
 M:M2|conf:0.86
 R:age=206d,models=35,gate=clean,S=0.7034,score=70.3
 
-# #422 lztoken.top (cn) -> M2 score=70.2
+# #423 lztoken.top (cn) -> M2 score=70.2
 ::JUDGE{v5.0}
 V:[int=0.34,cap=0.55,csq=0.71,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.86,ine=0.89,ext=0.84]
 M:M2|conf:0.86
 R:age=258d,models=11,gate=clean,S=0.7024,score=70.2
 
-# #423 flushapi.fun (cn) -> M3 score=68.5
+# #424 flushapi.fun (cn) -> M3 score=68.5
 ::JUDGE{v5.0}
 V:[int=0.76,cap=0.72,csq=0.22,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.88,sov=0.92,ine=0.89,ext=0.76]
 M:M3|conf:0.86
 R:age=0d,models=16,gate=clean,S=0.6854,score=68.5
 
-# #424 api.akane.win (cn) -> M5 score=54.9
+# #425 api.akane.win (cn) -> M5 score=54.9
 ::JUDGE{v5.0}
 V:[int=0.78,cap=0.96,csq=0.95,rel=0.85,cer=0.91,aut=0.88,rev=0.79,evd=0.24,sov=0.94,ine=0.89,ext=0.90]
 M:M5|conf:0.24
 R:age=3587d,models=113,gate=epistemic_hold,S=0.8716,score=54.9
 
-# #425 api.uu6.top (cn) -> M5 score=54.9
+# #426 api.uu6.top (cn) -> M5 score=54.9
 ::JUDGE{v5.0}
 V:[int=0.34,cap=0.77,csq=0.94,rel=0.85,cer=0.91,aut=0.88,rev=0.79,evd=0.24,sov=0.92,ine=0.89,ext=0.90]
 M:M5|conf:0.24
 R:age=3311d,models=27,gate=epistemic_hold,S=0.7816,score=54.9
 
-# #426 aiwts.com (cn) -> M5 score=54.9
+# #427 aiwts.com (cn) -> M5 score=54.9
 ::JUDGE{v5.0}
 V:[int=0.34,cap=0.87,csq=0.94,rel=0.85,cer=0.91,aut=0.88,rev=0.79,evd=0.24,sov=0.94,ine=0.76,ext=0.90]
 M:M5|conf:0.24
 R:age=3074d,models=74,gate=epistemic_hold,S=0.7881,score=54.9
 
-# #427 boxying.com (cn) -> M5 score=54.9
+# #428 boxying.com (cn) -> M5 score=54.9
 ::JUDGE{v5.0}
 V:[int=0.52,cap=0.65,csq=0.93,rel=0.85,cer=0.91,aut=0.88,rev=0.79,evd=0.24,sov=0.90,ine=0.89,ext=0.90]
 M:M5|conf:0.24
 R:age=2993d,models=21,gate=epistemic_hold,S=0.7916,score=54.9
 
-# #428 api.xty.app (cn) -> M5 score=54.9
+# #429 api.xty.app (cn) -> M5 score=54.9
 ::JUDGE{v5.0}
 V:[int=0.34,cap=1.00,csq=0.92,rel=0.85,cer=0.91,aut=0.88,rev=0.79,evd=0.24,sov=0.94,ine=0.76,ext=0.90]
 M:M5|conf:0.24
 R:age=2699d,models=433,gate=epistemic_hold,S=0.7971,score=54.9
 
-# #429 ai-model.chinaz.net (cn) -> M5 score=54.9
+# #430 ai-model.chinaz.net (cn) -> M5 score=54.9
 ::JUDGE{v5.0}
 V:[int=0.34,cap=0.78,csq=0.84,rel=0.85,cer=0.91,aut=0.88,rev=0.79,evd=0.24,sov=0.90,ine=0.89,ext=0.90]
 M:M5|conf:0.24
 R:age=2586d,models=127,gate=epistemic_hold,S=0.7596,score=54.9
 
-# #430 free.suyu.io (cn) -> M5 score=54.9
+# #431 free.suyu.io (cn) -> M5 score=54.9
 ::JUDGE{v5.0}
 V:[int=0.54,cap=0.67,csq=0.92,rel=0.85,cer=0.29,aut=0.88,rev=0.62,evd=0.50,sov=0.66,ine=0.89,ext=0.90]
 M:M5|conf:0.29
 R:age=2535d,models=9,gate=epistemic_hold,S=0.7197,score=54.9
 
-# #431 flymux.com (cn) -> M5 score=54.9
+# #432 flymux.com (cn) -> M5 score=54.9
 ::JUDGE{v5.0}
 V:[int=0.52,cap=0.67,csq=0.92,rel=0.85,cer=0.91,aut=0.88,rev=0.79,evd=0.24,sov=0.90,ine=0.89,ext=0.90]
 M:M5|conf:0.24
 R:age=2483d,models=26,gate=epistemic_hold,S=0.7916,score=54.9
 
-# #432 api.dli.li (cn) -> M5 score=54.9
+# #433 api.dli.li (cn) -> M5 score=54.9
 ::JUDGE{v5.0}
 V:[int=0.58,cap=0.90,csq=0.89,rel=0.85,cer=0.91,aut=0.88,rev=0.79,evd=0.24,sov=0.94,ine=0.89,ext=0.90]
 M:M5|conf:0.24
 R:age=1925d,models=94,gate=epistemic_hold,S=0.8236,score=54.9
 
-# #433 predibase.com (global) -> M5 score=54.9
+# #434 predibase.com (global) -> M5 score=54.9
 ::JUDGE{v5.0}
 V:[int=0.91,cap=0.67,csq=0.71,rel=0.25,cer=0.29,aut=0.88,rev=0.70,evd=0.50,sov=0.86,ine=0.89,ext=0.93]
 M:M5|conf:0.29
 R:age=1923d,models=40,gate=epistemic_hold,S=0.7482,score=54.9
 
-# #434 chatapi.nloli.xyz (cn) -> M5 score=54.9
+# #435 chatapi.nloli.xyz (cn) -> M5 score=54.9
 ::JUDGE{v5.0}
 V:[int=0.34,cap=0.86,csq=0.87,rel=0.85,cer=0.91,aut=0.88,rev=0.79,evd=0.24,sov=0.94,ine=0.89,ext=0.90]
 M:M5|conf:0.24
 R:age=1491d,models=39,gate=epistemic_hold,S=0.7796,score=54.9
 
-# #435 ai.comfly.org (cn) -> M5 score=54.9
+# #436 ai.comfly.org (cn) -> M5 score=54.9
 ::JUDGE{v5.0}
 V:[int=0.52,cap=1.00,csq=0.86,rel=0.85,cer=0.91,aut=0.88,rev=0.79,evd=0.24,sov=0.94,ine=0.89,ext=0.90]
 M:M5|conf:0.24
 R:age=1384d,models=1086,gate=epistemic_hold,S=0.8186,score=54.9
 
-# #436 api.chatgptid.net (cn) -> M5 score=54.9
+# #437 api.chatgptid.net (cn) -> M5 score=54.9
 ::JUDGE{v5.0}
 V:[int=0.34,cap=0.74,csq=0.86,rel=0.85,cer=0.91,aut=0.88,rev=0.79,evd=0.24,sov=0.90,ine=0.89,ext=0.90]
 M:M5|conf:0.24
 R:age=1337d,models=53,gate=epistemic_hold,S=0.7596,score=54.9
 
-# #437 iai.iisbo.com (cn) -> M5 score=54.9
+# #438 iai.iisbo.com (cn) -> M5 score=54.9
 ::JUDGE{v5.0}
 V:[int=0.34,cap=1.00,csq=0.86,rel=0.85,cer=0.91,aut=0.88,rev=0.79,evd=0.24,sov=0.94,ine=0.89,ext=0.90]
 M:M5|conf:0.24
 R:age=1334d,models=343,gate=epistemic_hold,S=0.7916,score=54.9
 
-# #438 gptgod.cloud (cn) -> M5 score=54.9
+# #439 gptgod.cloud (cn) -> M5 score=54.9
 ::JUDGE{v5.0}
 V:[int=0.54,cap=0.41,csq=0.85,rel=0.85,cer=0.29,aut=0.88,rev=0.62,evd=0.50,sov=0.76,ine=0.89,ext=0.90]
 M:M5|conf:0.29
 R:age=1249d,models=6,gate=epistemic_hold,S=0.6947,score=54.9
 
-# #439 vsllm.com (cn) -> M5 score=54.9
+# #440 vsllm.com (cn) -> M5 score=54.9
 ::JUDGE{v5.0}
 V:[int=0.52,cap=0.93,csq=0.85,rel=0.85,cer=0.91,aut=0.88,rev=0.79,evd=0.24,sov=0.94,ine=0.89,ext=0.90]
 M:M5|conf:0.24
 R:age=1209d,models=80,gate=epistemic_hold,S=0.8096,score=54.9
 
-# #440 one-api.bltcy.top (cn) -> M5 score=54.9
+# #441 one-api.bltcy.top (cn) -> M5 score=54.9
 ::JUDGE{v5.0}
 V:[int=0.52,cap=1.00,csq=0.67,rel=0.77,cer=0.91,aut=0.88,rev=0.79,evd=0.24,sov=0.94,ine=0.76,ext=0.90]
 M:M5|conf:0.24
 R:age=1199d,models=1081,gate=epistemic_hold,S=0.7701,score=54.9
 
-# #441 kapibala.asia (cn) -> M5 score=54.9
+# #442 kapibala.asia (cn) -> M5 score=54.9
 ::JUDGE{v5.0}
 V:[int=0.52,cap=0.84,csq=0.84,rel=0.85,cer=0.86,aut=0.88,rev=0.79,evd=0.24,sov=0.94,ine=0.89,ext=0.90]
 M:M5|conf:0.24
 R:age=1038d,models=54,gate=epistemic_hold,S=0.7971,score=54.9
 
-# #442 ai.soruxgpt.com (cn) -> M5 score=54.9
+# #443 ai.soruxgpt.com (cn) -> M5 score=54.9
 ::JUDGE{v5.0}
 V:[int=0.76,cap=1.00,csq=0.84,rel=0.85,cer=0.86,aut=0.88,rev=0.79,evd=0.24,sov=0.94,ine=0.89,ext=0.90]
 M:M5|conf:0.24
 R:age=1036d,models=960,gate=epistemic_hold,S=0.8491,score=54.9
 
-# #443 api.qinzhiai.com (cn) -> M5 score=54.9
+# #444 api.qinzhiai.com (cn) -> M5 score=54.9
 ::JUDGE{v5.0}
 V:[int=0.78,cap=1.00,csq=0.84,rel=0.85,cer=0.86,aut=0.88,rev=0.79,evd=0.24,sov=0.94,ine=0.76,ext=0.90]
 M:M5|conf:0.24
 R:age=1012d,models=701,gate=epistemic_hold,S=0.8456,score=54.9
 
-# #444 qinzhiai.com (cn) -> M5 score=54.9
+# #445 qinzhiai.com (cn) -> M5 score=54.9
 ::JUDGE{v5.0}
 V:[int=0.78,cap=1.00,csq=0.84,rel=0.85,cer=0.86,aut=0.88,rev=0.79,evd=0.24,sov=0.94,ine=0.76,ext=0.90]
 M:M5|conf:0.24
 R:age=1012d,models=701,gate=epistemic_hold,S=0.8456,score=54.9
 
-# #445 api.996444.cn (cn) -> M5 score=54.9
+# #446 api.996444.cn (cn) -> M5 score=54.9
 ::JUDGE{v5.0}
 V:[int=0.78,cap=0.93,csq=0.84,rel=0.85,cer=0.86,aut=0.88,rev=0.79,evd=0.24,sov=0.94,ine=0.89,ext=0.90]
 M:M5|conf:0.24
 R:age=1003d,models=141,gate=epistemic_hold,S=0.8451,score=54.9
 
-# #446 onetoken.one (cn) -> M5 score=54.9
+# #447 onetoken.one (cn) -> M5 score=54.9
 ::JUDGE{v5.0}
 V:[int=0.34,cap=0.95,csq=0.84,rel=0.85,cer=0.86,aut=0.88,rev=0.79,evd=0.24,sov=0.94,ine=0.89,ext=0.90]
 M:M5|conf:0.24
 R:age=1000d,models=103,gate=epistemic_hold,S=0.7811,score=54.9
 
-# #447 api.ytea.top (cn) -> M5 score=54.9
+# #448 api.ytea.top (cn) -> M5 score=54.9
 ::JUDGE{v5.0}
 V:[int=0.34,cap=0.91,csq=0.83,rel=0.85,cer=0.86,aut=0.88,rev=0.79,evd=0.24,sov=0.94,ine=0.89,ext=0.90]
 M:M5|conf:0.24
 R:age=941d,models=112,gate=epistemic_hold,S=0.7751,score=54.9
 
-# #448 api.bltcy.ai (cn) -> M5 score=54.9
+# #449 api.bltcy.ai (cn) -> M5 score=54.9
 ::JUDGE{v5.0}
 V:[int=0.52,cap=1.00,csq=0.65,rel=0.77,cer=0.86,aut=0.88,rev=0.79,evd=0.24,sov=0.94,ine=0.76,ext=0.90]
 M:M5|conf:0.24
 R:age=926d,models=1081,gate=epistemic_hold,S=0.7646,score=54.9
 
-# #449 llmapi.pro (cn) -> M5 score=54.9
+# #450 llmapi.pro (cn) -> M5 score=54.9
 ::JUDGE{v5.0}
 V:[int=0.54,cap=0.77,csq=0.83,rel=0.85,cer=0.29,aut=0.88,rev=0.62,evd=0.50,sov=0.66,ine=0.89,ext=0.90]
 M:M5|conf:0.29
 R:age=898d,models=28,gate=epistemic_hold,S=0.7117,score=54.9
 
-# #450 code.leessmin.com (cn) -> M5 score=54.9
+# #451 code.leessmin.com (cn) -> M5 score=54.9
 ::JUDGE{v5.0}
 V:[int=0.78,cap=0.76,csq=0.82,rel=0.85,cer=0.86,aut=0.88,rev=0.79,evd=0.24,sov=0.94,ine=0.89,ext=0.90]
 M:M5|conf:0.24
 R:age=862d,models=15,gate=epistemic_hold,S=0.8241,score=54.9
 
-# #451 api.hopeai.cc (cn) -> M5 score=54.9
+# #452 api.hopeai.cc (cn) -> M5 score=54.9
 ::JUDGE{v5.0}
 V:[int=0.52,cap=1.00,csq=0.82,rel=0.85,cer=0.86,aut=0.88,rev=0.79,evd=0.24,sov=0.94,ine=0.89,ext=0.90]
 M:M5|conf:0.24
 R:age=859d,models=542,gate=epistemic_hold,S=0.8091,score=54.9
 
-# #452 aizex.top (cn) -> M5 score=54.9
+# #453 aizex.top (cn) -> M5 score=54.9
 ::JUDGE{v5.0}
 V:[int=0.52,cap=0.93,csq=0.82,rel=0.85,cer=0.86,aut=0.88,rev=0.79,evd=0.24,sov=0.94,ine=0.89,ext=0.90]
 M:M5|conf:0.24
 R:age=852d,models=99,gate=epistemic_hold,S=0.8021,score=54.9
 
-# #453 zzshu.cc (cn) -> M5 score=54.9
+# #454 zzshu.cc (cn) -> M5 score=54.9
 ::JUDGE{v5.0}
 V:[int=0.72,cap=1.00,csq=0.81,rel=0.85,cer=0.86,aut=0.88,rev=0.79,evd=0.24,sov=0.94,ine=0.89,ext=0.90]
 M:M5|conf:0.24
 R:age=776d,models=177,gate=epistemic_hold,S=0.8371,score=54.9
 
-# #454 kg-api.cloud (cn) -> M5 score=54.9
+# #455 kg-api.cloud (cn) -> M5 score=54.9
 ::JUDGE{v5.0}
 V:[int=0.52,cap=1.00,csq=0.63,rel=0.77,cer=0.86,aut=0.88,rev=0.79,evd=0.24,sov=0.94,ine=0.89,ext=0.90]
 M:M5|conf:0.24
 R:age=755d,models=1081,gate=epistemic_hold,S=0.7671,score=54.9
 
-# #455 api.xkj666.top (cn) -> M5 score=54.9
+# #456 api.xkj666.top (cn) -> M5 score=54.9
 ::JUDGE{v5.0}
 V:[int=0.76,cap=0.92,csq=0.80,rel=0.85,cer=0.86,aut=0.88,rev=0.79,evd=0.24,sov=0.94,ine=0.89,ext=0.90]
 M:M5|conf:0.24
 R:age=682d,models=117,gate=epistemic_hold,S=0.8331,score=54.9
 
-# #456 wish.sillydream.top (cn) -> M5 score=54.9
+# #457 wish.sillydream.top (cn) -> M5 score=54.9
 ::JUDGE{v5.0}
 V:[int=0.34,cap=1.00,csq=0.80,rel=0.85,cer=0.86,aut=0.88,rev=0.79,evd=0.24,sov=0.94,ine=0.89,ext=0.90]
 M:M5|conf:0.24
 R:age=662d,models=361,gate=epistemic_hold,S=0.7781,score=54.9
 
-# #457 gpt-agent.cc (cn) -> M5 score=54.9
+# #458 gpt-agent.cc (cn) -> M5 score=54.9
 ::JUDGE{v5.0}
 V:[int=0.34,cap=0.93,csq=0.80,rel=0.85,cer=0.86,aut=0.88,rev=0.79,evd=0.24,sov=0.94,ine=0.89,ext=0.90]
 M:M5|conf:0.24
 R:age=647d,models=83,gate=epistemic_hold,S=0.7711,score=54.9
 
-# #458 airouter.mxyhi.com (cn) -> M5 score=54.9
+# #459 airouter.mxyhi.com (cn) -> M5 score=54.9
 ::JUDGE{v5.0}
 V:[int=0.78,cap=0.92,csq=0.80,rel=0.85,cer=0.86,aut=0.88,rev=0.79,evd=0.24,sov=0.94,ine=0.89,ext=0.90]
 M:M5|conf:0.24
 R:age=644d,models=118,gate=epistemic_hold,S=0.8361,score=54.9
 
-# #459 api.supxh.xin (cn) -> M5 score=54.9
+# #460 api.supxh.xin (cn) -> M5 score=54.9
 ::JUDGE{v5.0}
 V:[int=0.34,cap=1.00,csq=0.80,rel=0.85,cer=0.86,aut=0.88,rev=0.79,evd=0.24,sov=0.94,ine=0.89,ext=0.90]
 M:M5|conf:0.24
 R:age=642d,models=186,gate=epistemic_hold,S=0.7781,score=54.9
 
-# #460 magic666.top (cn) -> M5 score=54.9
+# #461 magic666.top (cn) -> M5 score=54.9
 ::JUDGE{v5.0}
 V:[int=0.76,cap=1.00,csq=0.80,rel=0.85,cer=0.29,aut=0.88,rev=0.79,evd=0.24,sov=0.94,ine=0.34,ext=0.90]
 M:M5|conf:0.24
 R:age=639d,models=454,gate=epistemic_hold,S=0.7965,score=54.9
 
-# #461 llm-all.pro (cn) -> M5 score=54.9
+# #462 llm-all.pro (cn) -> M5 score=54.9
 ::JUDGE{v5.0}
 V:[int=0.58,cap=0.92,csq=0.78,rel=0.85,cer=0.29,aut=0.88,rev=0.79,evd=0.88,sov=0.94,ine=0.34,ext=0.90]
 M:M5|conf:0.29
 R:age=532d,models=73,gate=epistemic_hold,S=0.7703,score=54.9
 
-# #462 wolfai.top (cn) -> M5 score=54.9
+# #463 wolfai.top (cn) -> M5 score=54.9
 ::JUDGE{v5.0}
 V:[int=0.52,cap=0.92,csq=0.78,rel=0.85,cer=0.86,aut=0.88,rev=0.79,evd=0.24,sov=0.94,ine=0.89,ext=0.90]
 M:M5|conf:0.24
 R:age=518d,models=117,gate=epistemic_hold,S=0.7931,score=54.9
 
-# #463 ai.juguang.chat (cn) -> M5 score=54.9
+# #464 ai.juguang.chat (cn) -> M5 score=54.9
 ::JUDGE{v5.0}
 V:[int=0.34,cap=0.90,csq=0.77,rel=0.85,cer=0.86,aut=0.88,rev=0.79,evd=0.24,sov=0.94,ine=0.89,ext=0.90]
 M:M5|conf:0.24
 R:age=502d,models=118,gate=epistemic_hold,S=0.7621,score=54.9
 
-# #464 clauddy.com (cn) -> M5 score=54.9
+# #465 clauddy.com (cn) -> M5 score=54.9
 ::JUDGE{v5.0}
 V:[int=0.52,cap=0.77,csq=0.77,rel=0.85,cer=0.86,aut=0.88,rev=0.79,evd=0.24,sov=0.92,ine=0.89,ext=0.90]
 M:M5|conf:0.24
 R:age=492d,models=46,gate=epistemic_hold,S=0.7731,score=54.9
 
-# #465 max.openai365.top (cn) -> M5 score=54.9
+# #466 max.openai365.top (cn) -> M5 score=54.9
 ::JUDGE{v5.0}
 V:[int=0.34,cap=1.00,csq=0.77,rel=0.85,cer=0.86,aut=0.88,rev=0.79,evd=0.24,sov=0.94,ine=0.89,ext=0.90]
 M:M5|conf:0.24
 R:age=486d,models=373,gate=epistemic_hold,S=0.7721,score=54.9
 
-# #466 api.dawclaudecode.com (cn) -> M5 score=54.9
+# #467 api.dawclaudecode.com (cn) -> M5 score=54.9
 ::JUDGE{v5.0}
 V:[int=0.34,cap=0.89,csq=0.76,rel=0.85,cer=0.86,aut=0.88,rev=0.79,evd=0.24,sov=0.94,ine=0.76,ext=0.90]
 M:M5|conf:0.24
 R:age=438d,models=54,gate=epistemic_hold,S=0.7526,score=54.9
 
-# #467 linkapi.ai (cn) -> M5 score=54.9
+# #468 linkapi.ai (cn) -> M5 score=54.9
 ::JUDGE{v5.0}
 V:[int=0.76,cap=0.94,csq=0.76,rel=0.85,cer=0.86,aut=0.88,rev=0.79,evd=0.24,sov=0.94,ine=0.89,ext=0.90]
 M:M5|conf:0.24
 R:age=435d,models=153,gate=epistemic_hold,S=0.8271,score=54.9
 
-# #468 api.gemai.cc (cn) -> M5 score=54.9
+# #469 api.gemai.cc (cn) -> M5 score=54.9
 ::JUDGE{v5.0}
 V:[int=0.34,cap=1.00,csq=0.76,rel=0.85,cer=0.86,aut=0.88,rev=0.79,evd=0.24,sov=0.94,ine=0.76,ext=0.90]
 M:M5|conf:0.24
 R:age=424d,models=323,gate=epistemic_hold,S=0.7636,score=54.9
 
-# #469 liangjiewis.com (cn) -> M5 score=54.9
+# #470 liangjiewis.com (cn) -> M5 score=54.9
 ::JUDGE{v5.0}
 V:[int=0.34,cap=1.00,csq=0.58,rel=0.77,cer=0.86,aut=0.88,rev=0.79,evd=0.24,sov=0.94,ine=0.89,ext=0.90]
 M:M5|conf:0.24
 R:age=423d,models=125,gate=epistemic_hold,S=0.7301,score=54.9
 
-# #470 ai.t8star.org (cn) -> M5 score=54.9
+# #471 ai.t8star.org (cn) -> M5 score=54.9
 ::JUDGE{v5.0}
 V:[int=0.52,cap=1.00,csq=0.75,rel=0.85,cer=0.86,aut=0.88,rev=0.79,evd=0.24,sov=0.94,ine=0.89,ext=0.90]
 M:M5|conf:0.24
 R:age=399d,models=1086,gate=epistemic_hold,S=0.7951,score=54.9
 
-# #471 api.147ai.cn (cn) -> M5 score=54.9
+# #472 api.147ai.cn (cn) -> M5 score=54.9
 ::JUDGE{v5.0}
 V:[int=0.34,cap=0.96,csq=0.75,rel=0.85,cer=0.86,aut=0.88,rev=0.79,evd=0.24,sov=0.94,ine=0.76,ext=0.90]
 M:M5|conf:0.24
 R:age=376d,models=188,gate=epistemic_hold,S=0.7576,score=54.9
 
-# #472 vvcode.top (cn) -> M5 score=54.9
+# #473 vvcode.top (cn) -> M5 score=54.9
 ::JUDGE{v5.0}
 V:[int=0.78,cap=0.79,csq=0.75,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.24,sov=0.94,ine=0.89,ext=0.84]
 M:M5|conf:0.24
 R:age=363d,models=32,gate=epistemic_hold,S=0.7996,score=54.9
 
-# #473 vbcode.io (cn) -> M5 score=54.9
+# #474 vbcode.io (cn) -> M5 score=54.9
 ::JUDGE{v5.0}
 V:[int=0.78,cap=0.84,csq=0.74,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.24,sov=0.94,ine=0.89,ext=0.84]
 M:M5|conf:0.24
 R:age=326d,models=54,gate=epistemic_hold,S=0.8026,score=54.9
 
-# #474 e-flowcode.cc (cn) -> M5 score=54.9
+# #475 e-flowcode.cc (cn) -> M5 score=54.9
 ::JUDGE{v5.0}
 V:[int=0.78,cap=0.93,csq=0.73,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.24,sov=0.94,ine=0.89,ext=0.84]
 M:M5|conf:0.24
 R:age=322d,models=79,gate=epistemic_hold,S=0.8096,score=54.9
 
-# #475 mydamoxing.cn (cn) -> M5 score=54.9
+# #476 mydamoxing.cn (cn) -> M5 score=54.9
 ::JUDGE{v5.0}
 V:[int=0.78,cap=0.91,csq=0.73,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.24,sov=0.94,ine=0.89,ext=0.84]
 M:M5|conf:0.24
 R:age=322d,models=107,gate=epistemic_hold,S=0.8076,score=54.9
 
-# #476 ai.easysu.cn (cn) -> M5 score=54.9
+# #477 ai.easysu.cn (cn) -> M5 score=54.9
 ::JUDGE{v5.0}
 V:[int=0.78,cap=0.86,csq=0.55,rel=0.56,cer=0.86,aut=0.88,rev=0.79,evd=0.24,sov=0.94,ine=0.89,ext=0.84]
 M:M5|conf:0.24
 R:age=320d,models=39,gate=epistemic_hold,S=0.7596,score=54.9
 
-# #477 api.gemapi.ai (cn) -> M5 score=54.9
+# #478 api.gemapi.ai (cn) -> M5 score=54.9
 ::JUDGE{v5.0}
 V:[int=0.34,cap=1.00,csq=0.73,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.24,sov=0.94,ine=0.76,ext=0.84]
 M:M5|conf:0.24
 R:age=316d,models=323,gate=epistemic_hold,S=0.7441,score=54.9
 
-# #478 doc.fishxcode.com (cn) -> M5 score=54.9
+# #479 doc.fishxcode.com (cn) -> M5 score=54.9
 ::JUDGE{v5.0}
 V:[int=0.52,cap=0.98,csq=0.73,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.24,sov=0.66,ine=0.89,ext=0.84]
 M:M5|conf:0.24
 R:age=312d,models=139,gate=epistemic_hold,S=0.7336,score=54.9
 
-# #479 ai.centos.hk (cn) -> M5 score=54.9
+# #480 ai.centos.hk (cn) -> M5 score=54.9
 ::JUDGE{v5.0}
 V:[int=0.52,cap=0.86,csq=0.73,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.24,sov=0.94,ine=0.89,ext=0.84]
 M:M5|conf:0.24
 R:age=301d,models=67,gate=epistemic_hold,S=0.7636,score=54.9
 
-# #480 lanyiapi.com (cn) -> M5 score=54.9
+# #481 lanyiapi.com (cn) -> M5 score=54.9
 ::JUDGE{v5.0}
 V:[int=0.34,cap=0.78,csq=0.73,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.24,sov=0.92,ine=0.89,ext=0.84]
 M:M5|conf:0.24
 R:age=300d,models=53,gate=epistemic_hold,S=0.7256,score=54.9
 
-# #481 cn.chrouter.com (cn) -> M5 score=54.9
+# #482 cn.chrouter.com (cn) -> M5 score=54.9
 ::JUDGE{v5.0}
 V:[int=0.52,cap=0.98,csq=0.72,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.24,sov=0.94,ine=0.89,ext=0.84]
 M:M5|conf:0.24
 R:age=289d,models=232,gate=epistemic_hold,S=0.7736,score=54.9
 
-# #482 newapi.qwqtao.one (cn) -> M5 score=54.9
+# #483 newapi.qwqtao.one (cn) -> M5 score=54.9
 ::JUDGE{v5.0}
 V:[int=0.52,cap=0.89,csq=0.72,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.24,sov=0.94,ine=0.89,ext=0.84]
 M:M5|conf:0.24
 R:age=283d,models=106,gate=epistemic_hold,S=0.7646,score=54.9
 
-# #483 allrouter.ai (cn) -> M5 score=54.9
+# #484 allrouter.ai (cn) -> M5 score=54.9
 ::JUDGE{v5.0}
 V:[int=0.34,cap=0.80,csq=0.72,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.24,sov=0.94,ine=0.89,ext=0.84]
 M:M5|conf:0.24
 R:age=279d,models=20,gate=epistemic_hold,S=0.7286,score=54.9
 
-# #484 api.1aicode.space (cn) -> M5 score=54.9
+# #485 api.1aicode.space (cn) -> M5 score=54.9
 ::JUDGE{v5.0}
 V:[int=0.52,cap=0.59,csq=0.72,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.24,sov=0.88,ine=0.89,ext=0.84]
 M:M5|conf:0.24
 R:age=277d,models=17,gate=epistemic_hold,S=0.7256,score=54.9
 
-# #485 nbility.dev (cn) -> M5 score=54.9
+# #486 nbility.dev (cn) -> M5 score=54.9
 ::JUDGE{v5.0}
 V:[int=0.78,cap=0.98,csq=0.72,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.24,sov=0.94,ine=0.76,ext=0.84]
 M:M5|conf:0.24
 R:age=277d,models=136,gate=epistemic_hold,S=0.8061,score=54.9
 
-# #486 kuaipao.ai (cn) -> M5 score=54.9
+# #487 kuaipao.ai (cn) -> M5 score=54.9
 ::JUDGE{v5.0}
 V:[int=0.34,cap=0.92,csq=0.72,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.24,sov=0.94,ine=0.89,ext=0.84]
 M:M5|conf:0.24
 R:age=276d,models=124,gate=epistemic_hold,S=0.7406,score=54.9
 
-# #487 123api.co (cn) -> M5 score=54.9
+# #488 123api.co (cn) -> M5 score=54.9
 ::JUDGE{v5.0}
 V:[int=0.72,cap=1.00,csq=0.72,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.24,sov=0.94,ine=0.89,ext=0.84]
 M:M5|conf:0.24
 R:age=273d,models=212,gate=epistemic_hold,S=0.8056,score=54.9
 
-# #488 xinsuanai.com (cn) -> M5 score=54.9
+# #489 xinsuanai.com (cn) -> M5 score=54.9
 ::JUDGE{v5.0}
 V:[int=0.34,cap=1.00,csq=0.72,rel=0.70,cer=0.29,aut=0.88,rev=0.79,evd=0.24,sov=0.94,ine=0.34,ext=0.84]
 M:M5|conf:0.24
 R:age=271d,models=696,gate=epistemic_hold,S=0.7040,score=54.9
 
-# #489 us.ai.easyart.cc (cn) -> M5 score=54.9
+# #490 us.ai.easyart.cc (cn) -> M5 score=54.9
 ::JUDGE{v5.0}
 V:[int=0.52,cap=0.93,csq=0.72,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.24,sov=0.94,ine=0.89,ext=0.84]
 M:M5|conf:0.24
 R:age=269d,models=164,gate=epistemic_hold,S=0.7686,score=54.9
 
-# #490 api.meai.cloud (cn) -> M5 score=54.9
+# #491 api.meai.cloud (cn) -> M5 score=54.9
 ::JUDGE{v5.0}
 V:[int=0.34,cap=0.75,csq=0.72,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.24,sov=0.90,ine=0.76,ext=0.84]
 M:M5|conf:0.24
 R:age=268d,models=35,gate=epistemic_hold,S=0.7111,score=54.9
 
-# #491 cn.meai.cloud (cn) -> M5 score=54.9
+# #492 cn.meai.cloud (cn) -> M5 score=54.9
 ::JUDGE{v5.0}
 V:[int=0.34,cap=0.70,csq=0.72,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.24,sov=0.90,ine=0.76,ext=0.84]
 M:M5|conf:0.24
 R:age=268d,models=35,gate=epistemic_hold,S=0.7061,score=54.9
 
-# #492 us.pomoai.xyz (cn) -> M5 score=54.9
+# #493 us.pomoai.xyz (cn) -> M5 score=54.9
 ::JUDGE{v5.0}
 V:[int=0.78,cap=1.00,csq=0.72,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.24,sov=0.94,ine=0.89,ext=0.84]
 M:M5|conf:0.24
 R:age=268d,models=372,gate=epistemic_hold,S=0.8146,score=54.9
 
-# #493 api.chenguanghao.cn (cn) -> M5 score=54.9
+# #494 api.chenguanghao.cn (cn) -> M5 score=54.9
 ::JUDGE{v5.0}
 V:[int=0.52,cap=0.52,csq=0.54,rel=0.56,cer=0.86,aut=0.88,rev=0.79,evd=0.24,sov=0.86,ine=0.89,ext=0.84]
 M:M5|conf:0.24
 R:age=264d,models=8,gate=epistemic_hold,S=0.6726,score=54.9
 
-# #494 qweapi.com (cn) -> M5 score=54.9
+# #495 qweapi.com (cn) -> M5 score=54.9
 ::JUDGE{v5.0}
 V:[int=0.52,cap=0.80,csq=0.72,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.24,sov=0.94,ine=0.89,ext=0.84]
 M:M5|conf:0.24
 R:age=264d,models=38,gate=epistemic_hold,S=0.7556,score=54.9
 
-# #495 openclawroot.com (cn) -> M5 score=54.9
+# #496 openclawroot.com (cn) -> M5 score=54.9
 ::JUDGE{v5.0}
 V:[int=0.52,cap=0.99,csq=0.72,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.24,sov=0.94,ine=0.89,ext=0.84]
 M:M5|conf:0.24
 R:age=263d,models=153,gate=epistemic_hold,S=0.7746,score=54.9
 
-# #496 www.ccsub.net (cn) -> M5 score=54.9
+# #497 www.ccsub.net (cn) -> M5 score=54.9
 ::JUDGE{v5.0}
 V:[int=0.54,cap=0.67,csq=0.72,rel=0.70,cer=0.29,aut=0.88,rev=0.62,evd=0.50,sov=0.66,ine=0.89,ext=0.84]
 M:M5|conf:0.29
 R:age=263d,models=26,gate=epistemic_hold,S=0.6662,score=54.9
 
-# #497 api.ciyuanshen.top (cn) -> M5 score=54.9
+# #498 api.ciyuanshen.top (cn) -> M5 score=54.9
 ::JUDGE{v5.0}
 V:[int=0.78,cap=0.97,csq=0.72,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.24,sov=0.94,ine=0.89,ext=0.84]
 M:M5|conf:0.24
 R:age=262d,models=198,gate=epistemic_hold,S=0.8116,score=54.9
 
-# #498 uuapi.net (cn) -> M5 score=54.9
+# #499 uuapi.net (cn) -> M5 score=54.9
 ::JUDGE{v5.0}
 V:[int=0.78,cap=0.89,csq=0.72,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.24,sov=0.94,ine=0.89,ext=0.84]
 M:M5|conf:0.24
 R:age=261d,models=55,gate=epistemic_hold,S=0.8036,score=54.9
 
-# #499 api.nionio2026.xyz (cn) -> M5 score=54.9
+# #500 api.nionio2026.xyz (cn) -> M5 score=54.9
 ::JUDGE{v5.0}
 V:[int=0.34,cap=0.98,csq=0.72,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.24,sov=0.94,ine=0.89,ext=0.84]
 M:M5|conf:0.24
 R:age=259d,models=129,gate=epistemic_hold,S=0.7466,score=54.9
 
-# #500 www.orcarouter.ai (cn) -> M5 score=54.9
+# #501 www.orcarouter.ai (cn) -> M5 score=54.9
 ::JUDGE{v5.0}
 V:[int=0.54,cap=0.97,csq=0.71,rel=0.70,cer=0.29,aut=0.88,rev=0.62,evd=0.50,sov=0.66,ine=0.89,ext=0.84]
 M:M5|conf:0.29
 R:age=255d,models=202,gate=epistemic_hold,S=0.6942,score=54.9
 
-# #501 api.chaiquan.cc (cn) -> M5 score=54.9
+# #502 api.chaiquan.cc (cn) -> M5 score=54.9
 ::JUDGE{v5.0}
 V:[int=0.34,cap=0.71,csq=0.71,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.24,sov=0.88,ine=0.89,ext=0.84]
 M:M5|conf:0.24
 R:age=252d,models=40,gate=epistemic_hold,S=0.7086,score=54.9
 
-# #502 hk.getelucid.com (cn) -> M5 score=54.9
+# #503 hk.getelucid.com (cn) -> M5 score=54.9
 ::JUDGE{v5.0}
 V:[int=0.52,cap=0.94,csq=0.71,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.24,sov=0.94,ine=0.89,ext=0.84]
 M:M5|conf:0.24
 R:age=252d,models=150,gate=epistemic_hold,S=0.7676,score=54.9
 
-# #503 ergouzi.life (cn) -> M5 score=54.9
+# #504 ergouzi.life (cn) -> M5 score=54.9
 ::JUDGE{v5.0}
 V:[int=0.78,cap=0.90,csq=0.71,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.24,sov=0.94,ine=0.89,ext=0.84]
 M:M5|conf:0.24
 R:age=245d,models=58,gate=epistemic_hold,S=0.8026,score=54.9
 
-# #504 yunqiaoapi.com (cn) -> M5 score=54.9
+# #505 yunqiaoapi.com (cn) -> M5 score=54.9
 ::JUDGE{v5.0}
 V:[int=0.34,cap=0.79,csq=0.71,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.24,sov=0.92,ine=0.89,ext=0.84]
 M:M5|conf:0.24
 R:age=245d,models=34,gate=epistemic_hold,S=0.7226,score=54.9
 
-# #505 maolaoapi.com (cn) -> M5 score=54.9
+# #506 maolaoapi.com (cn) -> M5 score=54.9
 ::JUDGE{v5.0}
 V:[int=0.34,cap=0.84,csq=0.71,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.24,sov=0.94,ine=0.89,ext=0.84]
 M:M5|conf:0.24
 R:age=244d,models=32,gate=epistemic_hold,S=0.7306,score=54.9
 
-# #506 yujianwudi.top (cn) -> M5 score=54.9
+# #507 yujianwudi.top (cn) -> M5 score=54.9
 ::JUDGE{v5.0}
 V:[int=0.78,cap=0.92,csq=0.53,rel=0.56,cer=0.86,aut=0.88,rev=0.79,evd=0.24,sov=0.94,ine=0.89,ext=0.84]
 M:M5|conf:0.24
 R:age=243d,models=48,gate=epistemic_hold,S=0.7616,score=54.9
 
-# #507 api.satuo66.online (cn) -> M5 score=54.9
+# #508 api.satuo66.online (cn) -> M5 score=54.9
 ::JUDGE{v5.0}
 V:[int=0.78,cap=0.95,csq=0.53,rel=0.56,cer=0.86,aut=0.88,rev=0.79,evd=0.24,sov=0.94,ine=0.89,ext=0.84]
 M:M5|conf:0.24
 R:age=242d,models=68,gate=epistemic_hold,S=0.7646,score=54.9
 
-# #508 new.fluapi.com (cn) -> M5 score=54.9
+# #509 new.fluapi.com (cn) -> M5 score=54.9
 ::JUDGE{v5.0}
 V:[int=0.34,cap=0.78,csq=0.71,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.24,sov=0.92,ine=0.89,ext=0.84]
 M:M5|conf:0.24
 R:age=238d,models=31,gate=epistemic_hold,S=0.7216,score=54.9
 
-# #509 token101.site (cn) -> M5 score=54.9
+# #510 token101.site (cn) -> M5 score=54.9
 ::JUDGE{v5.0}
 V:[int=0.76,cap=0.97,csq=0.71,rel=0.70,cer=0.29,aut=0.88,rev=0.79,evd=0.88,sov=0.94,ine=0.34,ext=0.84]
 M:M5|conf:0.29
 R:age=237d,models=121,gate=epistemic_hold,S=0.7748,score=54.9
 
-# #510 cctq.ai (cn) -> M5 score=54.9
+# #511 cctq.ai (cn) -> M5 score=54.9
 ::JUDGE{v5.0}
 V:[int=0.76,cap=0.76,csq=0.71,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.24,sov=0.92,ine=0.89,ext=0.84]
 M:M5|conf:0.24
 R:age=235d,models=25,gate=epistemic_hold,S=0.7826,score=54.9
 
-# #511 freemodel.dev (cn) -> M5 score=54.9
+# #512 freemodel.dev (cn) -> M5 score=54.9
 ::JUDGE{v5.0}
 V:[int=0.54,cap=0.54,csq=0.71,rel=0.70,cer=0.29,aut=0.88,rev=0.62,evd=0.50,sov=0.66,ine=0.89,ext=0.84]
 M:M5|conf:0.29
 R:age=234d,models=10,gate=epistemic_hold,S=0.6512,score=54.9
 
-# #512 xingwan.store (cn) -> M5 score=54.9
+# #513 xingwan.store (cn) -> M5 score=54.9
 ::JUDGE{v5.0}
 V:[int=0.78,cap=0.87,csq=0.71,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.24,sov=0.94,ine=0.89,ext=0.84]
 M:M5|conf:0.24
 R:age=233d,models=51,gate=epistemic_hold,S=0.7996,score=54.9
 
-# #513 ai-one.vip (cn) -> M5 score=54.9
+# #514 ai-one.vip (cn) -> M5 score=54.9
 ::JUDGE{v5.0}
 V:[int=0.34,cap=0.97,csq=0.71,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.24,sov=0.94,ine=0.89,ext=0.84]
 M:M5|conf:0.24
 R:age=232d,models=124,gate=epistemic_hold,S=0.7436,score=54.9
 
-# #514 fumin.ai (cn) -> M5 score=54.9
+# #515 fumin.ai (cn) -> M5 score=54.9
 ::JUDGE{v5.0}
 V:[int=0.34,cap=0.80,csq=0.71,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.24,sov=0.92,ine=0.89,ext=0.84]
 M:M5|conf:0.24
 R:age=232d,models=40,gate=epistemic_hold,S=0.7236,score=54.9
 
-# #515 xn--15q04w3tg4kio0a.com (cn) -> M5 score=54.9
+# #516 xn--15q04w3tg4kio0a.com (cn) -> M5 score=54.9
 ::JUDGE{v5.0}
 V:[int=0.76,cap=1.00,csq=0.71,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.24,sov=0.94,ine=0.89,ext=0.84]
 M:M5|conf:0.24
 R:age=232d,models=553,gate=epistemic_hold,S=0.8096,score=54.9
 
-# #516 api.qlhazycoder.top (cn) -> M5 score=54.9
+# #517 api.qlhazycoder.top (cn) -> M5 score=54.9
 ::JUDGE{v5.0}
 V:[int=0.76,cap=0.89,csq=0.70,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.24,sov=0.94,ine=0.89,ext=0.84]
 M:M5|conf:0.24
 R:age=231d,models=54,gate=epistemic_hold,S=0.7966,score=54.9
 
-# #517 rivora.cc (cn) -> M5 score=54.9
+# #518 rivora.cc (cn) -> M5 score=54.9
 ::JUDGE{v5.0}
 V:[int=0.34,cap=0.70,csq=0.52,rel=0.56,cer=0.86,aut=0.88,rev=0.79,evd=0.24,sov=0.92,ine=0.89,ext=0.84]
 M:M5|conf:0.24
 R:age=229d,models=13,gate=epistemic_hold,S=0.6686,score=54.9
 
-# #518 api.schyler.top (cn) -> M5 score=54.9
+# #519 api.schyler.top (cn) -> M5 score=54.9
 ::JUDGE{v5.0}
 V:[int=0.72,cap=0.83,csq=0.70,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.24,sov=0.94,ine=0.89,ext=0.84]
 M:M5|conf:0.24
 R:age=226d,models=32,gate=epistemic_hold,S=0.7846,score=54.9
 
-# #519 lpgpt.us (cn) -> M5 score=54.9
+# #520 lpgpt.us (cn) -> M5 score=54.9
 ::JUDGE{v5.0}
 V:[int=0.34,cap=0.59,csq=0.44,rel=0.56,cer=0.86,aut=0.88,rev=0.79,evd=0.24,sov=0.92,ine=0.89,ext=0.84]
 M:M5|conf:0.24
 R:age=226d,models=10,gate=epistemic_hold,S=0.6416,score=54.9
 
-# #520 zhangsan.yun (cn) -> M5 score=54.9
+# #521 zhangsan.yun (cn) -> M5 score=54.9
 ::JUDGE{v5.0}
 V:[int=0.78,cap=0.94,csq=0.70,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.24,sov=0.92,ine=0.89,ext=0.84]
 M:M5|conf:0.24
 R:age=226d,models=162,gate=epistemic_hold,S=0.8016,score=54.9
 
-# #521 api.lijiajiaai.it.com (cn) -> M5 score=54.9
+# #522 api.lijiajiaai.it.com (cn) -> M5 score=54.9
 ::JUDGE{v5.0}
 V:[int=0.34,cap=0.49,csq=0.52,rel=0.56,cer=0.86,aut=0.88,rev=0.79,evd=0.24,sov=0.86,ine=0.89,ext=0.84]
 M:M5|conf:0.24
 R:age=225d,models=10,gate=epistemic_hold,S=0.6386,score=54.9
 
-# #522 sakura886.site (cn) -> M5 score=54.9
+# #523 sakura886.site (cn) -> M5 score=54.9
 ::JUDGE{v5.0}
 V:[int=0.52,cap=0.81,csq=0.70,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.24,sov=0.94,ine=0.89,ext=0.84]
 M:M5|conf:0.24
 R:age=225d,models=26,gate=epistemic_hold,S=0.7526,score=54.9
 
-# #523 apipaths.com (cn) -> M5 score=54.9
+# #524 apipaths.com (cn) -> M5 score=54.9
 ::JUDGE{v5.0}
 V:[int=0.78,cap=0.96,csq=0.70,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.24,sov=0.94,ine=0.89,ext=0.84]
 M:M5|conf:0.24
 R:age=224d,models=75,gate=epistemic_hold,S=0.8066,score=54.9
 
-# #524 api.ccmin.ai (cn) -> M5 score=54.9
+# #525 api.ccmin.ai (cn) -> M5 score=54.9
 ::JUDGE{v5.0}
 V:[int=0.34,cap=0.73,csq=0.70,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.24,sov=0.90,ine=0.89,ext=0.84]
 M:M5|conf:0.24
 R:age=223d,models=29,gate=epistemic_hold,S=0.7116,score=54.9
 
-# #525 mziapi.com (cn) -> M5 score=54.9
+# #526 mziapi.com (cn) -> M5 score=54.9
 ::JUDGE{v5.0}
 V:[int=0.52,cap=0.84,csq=0.70,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.24,sov=0.94,ine=0.89,ext=0.84]
 M:M5|conf:0.24
 R:age=223d,models=32,gate=epistemic_hold,S=0.7556,score=54.9
 
-# #526 tzlapi.qzz.io (cn) -> M5 score=54.9
+# #527 tzlapi.qzz.io (cn) -> M5 score=54.9
 ::JUDGE{v5.0}
 V:[int=0.34,cap=0.58,csq=0.70,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.24,sov=0.88,ine=0.89,ext=0.84]
 M:M5|conf:0.24
 R:age=223d,models=16,gate=epistemic_hold,S=0.6936,score=54.9
 
-# #527 us-ai.twskyhope.top (cn) -> M5 score=54.9
+# #528 us-ai.twskyhope.top (cn) -> M5 score=54.9
 ::JUDGE{v5.0}
 V:[int=0.78,cap=0.81,csq=0.70,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.24,sov=0.94,ine=0.89,ext=0.84]
 M:M5|conf:0.24
 R:age=223d,models=38,gate=epistemic_hold,S=0.7916,score=54.9
 
-# #528 ai.lt4net.org (cn) -> M5 score=54.9
+# #529 ai.lt4net.org (cn) -> M5 score=54.9
 ::JUDGE{v5.0}
 V:[int=0.52,cap=0.97,csq=0.70,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.24,sov=0.94,ine=0.89,ext=0.84]
 M:M5|conf:0.24
 R:age=215d,models=127,gate=epistemic_hold,S=0.7686,score=54.9
 
-# #529 kamiapi.top (cn) -> M5 score=54.9
+# #530 kamiapi.top (cn) -> M5 score=54.9
 ::JUDGE{v5.0}
 V:[int=0.52,cap=0.96,csq=0.70,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.24,sov=0.94,ine=0.89,ext=0.84]
 M:M5|conf:0.24
 R:age=215d,models=113,gate=epistemic_hold,S=0.7676,score=54.9
 
-# #530 988665.xyz (cn) -> M5 score=54.9
+# #531 988665.xyz (cn) -> M5 score=54.9
 ::JUDGE{v5.0}
 V:[int=0.78,cap=0.94,csq=0.70,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.24,sov=0.94,ine=0.89,ext=0.84]
 M:M5|conf:0.24
 R:age=213d,models=90,gate=epistemic_hold,S=0.8046,score=54.9
 
-# #531 tokeness.cn (cn) -> M5 score=54.9
+# #532 tokeness.cn (cn) -> M5 score=54.9
 ::JUDGE{v5.0}
 V:[int=0.34,cap=0.58,csq=0.70,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.24,sov=0.88,ine=0.89,ext=0.84]
 M:M5|conf:0.24
 R:age=213d,models=16,gate=epistemic_hold,S=0.6936,score=54.9
 
-# #532 yancc.cloud (cn) -> M5 score=54.9
+# #533 yancc.cloud (cn) -> M5 score=54.9
 ::JUDGE{v5.0}
 V:[int=0.78,cap=0.82,csq=0.69,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.24,sov=0.94,ine=0.89,ext=0.84]
 M:M5|conf:0.24
 R:age=206d,models=30,gate=epistemic_hold,S=0.7906,score=54.9
 
-# #533 nbility.ai (cn) -> M5 score=54.9
+# #534 nbility.ai (cn) -> M5 score=54.9
 ::JUDGE{v5.0}
 V:[int=0.76,cap=0.98,csq=0.69,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.24,sov=0.94,ine=0.76,ext=0.84]
 M:M5|conf:0.24
 R:age=204d,models=136,gate=epistemic_hold,S=0.7971,score=54.9
 
-# #534 tokens-forge.com (cn) -> M5 score=54.9
+# #535 tokens-forge.com (cn) -> M5 score=54.9
 ::JUDGE{v5.0}
 V:[int=0.54,cap=0.74,csq=0.69,rel=0.70,cer=0.29,aut=0.88,rev=0.62,evd=0.50,sov=0.66,ine=0.89,ext=0.84]
 M:M5|conf:0.29
 R:age=199d,models=32,gate=epistemic_hold,S=0.6672,score=54.9
 
-# #535 x-llm.net (cn) -> M5 score=54.9
+# #536 x-llm.net (cn) -> M5 score=54.9
 ::JUDGE{v5.0}
 V:[int=0.76,cap=0.88,csq=0.69,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.24,sov=0.94,ine=0.89,ext=0.84]
 M:M5|conf:0.24
 R:age=191d,models=76,gate=epistemic_hold,S=0.7936,score=54.9
 
-# #536 conduit.ozdoev.net (cn) -> M5 score=54.9
+# #537 conduit.ozdoev.net (cn) -> M5 score=54.9
 ::JUDGE{v5.0}
 V:[int=0.54,cap=0.91,csq=0.69,rel=0.70,cer=0.29,aut=0.88,rev=0.62,evd=0.50,sov=0.66,ine=0.89,ext=0.84]
 M:M5|conf:0.29
 R:age=186d,models=63,gate=epistemic_hold,S=0.6842,score=54.9
 
-# #537 api.tokenfreeperday.com (cn) -> M5 score=54.9
+# #538 api.tokenfreeperday.com (cn) -> M5 score=54.9
 ::JUDGE{v5.0}
 V:[int=0.34,cap=0.83,csq=0.68,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.24,sov=0.94,ine=0.89,ext=0.84]
 M:M5|conf:0.24
 R:age=176d,models=45,gate=epistemic_hold,S=0.7236,score=54.9
 
-# #538 hapiopen.cc (cn) -> M5 score=54.9
+# #539 hapiopen.cc (cn) -> M5 score=54.9
 ::JUDGE{v5.0}
 V:[int=0.78,cap=0.83,csq=0.67,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.24,sov=0.94,ine=0.89,ext=0.84]
 M:M5|conf:0.24
 R:age=159d,models=45,gate=epistemic_hold,S=0.7876,score=54.9
 
-# #539 dayway.site (cn) -> M5 score=54.9
+# #540 dayway.site (cn) -> M5 score=54.9
 ::JUDGE{v5.0}
 V:[int=0.34,cap=0.59,csq=0.67,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.24,sov=0.88,ine=0.89,ext=0.84]
 M:M5|conf:0.24
 R:age=154d,models=10,gate=epistemic_hold,S=0.6886,score=54.9
 
-# #540 api.yonshore.com (cn) -> M5 score=54.9
+# #541 api.yonshore.com (cn) -> M5 score=54.9
 ::JUDGE{v5.0}
 V:[int=0.52,cap=0.65,csq=0.67,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.24,sov=0.88,ine=0.89,ext=0.84]
 M:M5|conf:0.24
 R:age=153d,models=19,gate=epistemic_hold,S=0.7216,score=54.9
 
-# #541 modelport.link (cn) -> M5 score=54.9
+# #542 modelport.link (cn) -> M5 score=54.9
 ::JUDGE{v5.0}
 V:[int=0.78,cap=0.83,csq=0.67,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.24,sov=0.94,ine=0.89,ext=0.84]
 M:M5|conf:0.24
 R:age=151d,models=53,gate=epistemic_hold,S=0.7876,score=54.9
 
-# #542 tokenmarket.cheap (cn) -> M5 score=54.9
+# #543 tokenmarket.cheap (cn) -> M5 score=54.9
 ::JUDGE{v5.0}
 V:[int=0.72,cap=1.00,csq=0.67,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.24,sov=0.94,ine=0.89,ext=0.84]
 M:M5|conf:0.24
 R:age=151d,models=135,gate=epistemic_hold,S=0.7956,score=54.9
 
-# #543 api.yunhe.one (cn) -> M5 score=54.9
+# #544 api.yunhe.one (cn) -> M5 score=54.9
 ::JUDGE{v5.0}
 V:[int=0.78,cap=0.88,csq=0.66,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.24,sov=0.94,ine=0.89,ext=0.84]
 M:M5|conf:0.24
 R:age=146d,models=48,gate=epistemic_hold,S=0.7906,score=54.9
 
-# #544 pqh.ai (cn) -> M5 score=54.9
+# #545 pqh.ai (cn) -> M5 score=54.9
 ::JUDGE{v5.0}
 V:[int=0.78,cap=0.81,csq=0.66,rel=0.70,cer=0.86,aut=0.88,rev=0.79,evd=0.24,sov=0.92,ine=0.89,ext=0.84]
 M:M5|conf:0.24
 R:age=135d,models=42,gate=epistemic_hold,S=0.7806,score=54.9
 
-# #545 api.modelrush.ai (cn) -> M5 score=54.9
+# #546 api.modelrush.ai (cn) -> M5 score=54.9
 ::JUDGE{v5.0}
 V:[int=0.54,cap=0.75,csq=0.66,rel=0.70,cer=0.29,aut=0.88,rev=0.62,evd=0.50,sov=0.66,ine=0.76,ext=0.84]
 M:M5|conf:0.29
 R:age=134d,models=35,gate=epistemic_hold,S=0.6557,score=54.9
 
-# #546 modelrush.ai (cn) -> M5 score=54.9
+# #547 modelrush.ai (cn) -> M5 score=54.9
 ::JUDGE{v5.0}
 V:[int=0.54,cap=0.75,csq=0.66,rel=0.70,cer=0.29,aut=0.88,rev=0.62,evd=0.50,sov=0.66,ine=0.76,ext=0.84]
 M:M5|conf:0.29
