@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use zzzlist in research or benchmarks, please cite it as below."
-title: "zzzlist: Open-Source iLang v5.0 LLM Gateway Judge, Google 4+3 GSP AdRank Engine, and Global Relay Dataset"
+title: "zzzlist: Open-Source iLang v5.0 LLM Gateway Judge, Google 4+3 AdRank Position Engine, and Global Relay Dataset"
 abstract: >-
   Open-source deterministic ranking engine, Google Search 4-Top + 3-Bottom Quality-Weighted
   AdRank escrowed position auction and minimum-clearing-threshold engine, homepage backlink verifier,
@@ -14,14 +14,14 @@ authors:
 repository-code: "https://github.com/adsorgcn/zzzlist"
 url: "https://zzzl.ist/en/"
 license: MIT
-version: "1.0.1"
+version: "1.0.2"
 date-released: 2026-12-21
 keywords:
   - LLM gateway benchmark
   - AI API router
   - iLang protocol
   - Wilson score interval
-  - generalized second-price auction
+  - quality-weighted position auction
   - quality score
   - OpenAI compatible API
   - Anthropic API
@@ -96,4 +96,4 @@ references:
         given-names: "Michael"
     year: 2007
     doi: "10.1257/aer.97.1.242"
-    notes: "foundation; Generalized Second-Price quality-adjusted clearing threshold"
+    notes: "foundation; quality-adjusted minimum clearing threshold in position auctions"

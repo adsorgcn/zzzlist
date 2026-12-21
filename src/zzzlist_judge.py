@@ -13,12 +13,12 @@ Three deterministic engines:
      judgment vector, applies MODULE::ROUTING (TRUST-WILSON-1 95% lower bound
      and DNA-2 honesty subtraction), and evaluates f_v5 -> M1..M8 + 0..100 score.
      Commercial sponsorship state is never an input.
-  2. Engine B (GSP-ADRANK-v1.0 - Google Search 4-Top + 3-Bottom AdRank Auction):
+  2. Engine B (ADRANK-POS-v1.1 - Google Search 4-Top + 3-Bottom Escrowed AdRank Position Auction):
      Implements Google Search SERP auction positions (4 Top Sponsored slots above
      organic listings + 3 Bottom Sponsored slots below organic listings = 7 slots;
      above-the-fold featured showcase cards are isolated from auction inventory).
      Ranks active bids by AdRank = DailyBid_USDT * QualityScore_QS, computes
-     Generalized Second-Price (GSP) clearing daily thresholds, and settles on a
+     live minimum clearing daily thresholds for escrowed AdRank, and settles on a
      UTC+8 daily ledger (immediate fractional-today + N integer days, 60-day
      scheduled booking, and mid-campaign boost).
   3. Engine C (BLV-v1.0 - Homepage Dofollow Backlink Anti-Cheat Verifier):
@@ -438,7 +438,7 @@ def judge_relay(rec: Dict[str, Any]) -> Dict[str, Any]:
 
 
 # ---------------------------------------------------------------------------
-# Engine B: Google Search SERP 4-Top + 3-Bottom AdRank GSP Auction (GSP-ADRANK-v1.0)
+# Engine B: Google Search SERP 4-Top + 3-Bottom Escrowed AdRank Position Auction (ADRANK-POS-v1.1)
 # ---------------------------------------------------------------------------
 # Above-the-fold featured showcase policy identifier.
 HERO_SHOWCASE_POLICY = "curated_non_auction"
@@ -610,7 +610,7 @@ def simulate_gsp_bid(
     now_utc: Optional[dt.datetime] = None,
 ) -> Dict[str, Any]:
     """
-    Google Generalized Second-Price (GSP) real-time quote & position simulator.
+    Quality-weighted escrowed AdRank real-time minimum-clearing-threshold & position simulator.
     Computes exact daily USDT thresholds for this advertiser's Quality Score QS to:
       1. Enter Bottom Sponsored Slots (#5..#7)
       2. Enter Top Sponsored Slots (#1..#4 above the organic list)
@@ -636,20 +636,20 @@ def simulate_gsp_bid(
     board = rank_serp_ads(peer_campaigns)
     top_ads, bottom_ads = board["top"], board["bottom"]
 
-    # GSP threshold to enter Bottom (#5..#7)
+    # Minimum clearing threshold to enter Bottom (#5..#7)
     if len(top_ads) + len(bottom_ads) < SERP_TOTAL_SLOTS and len(bottom_ads) < SERP_BOTTOM_SLOTS:
         req_ad_rank_bottom = ADRANK_RESERVE_BOTTOM
     else:
         last_vis = bottom_ads[-1] if bottom_ads else top_ads[-1]
         req_ad_rank_bottom = max(ADRANK_RESERVE_BOTTOM, last_vis["ad_rank"] + OUTBID_INCREMENT_ADRANK)
 
-    # GSP threshold to enter Top (#1..#4 above organic list)
+    # Minimum clearing threshold to enter Top (#1..#4 above organic list)
     if len(top_ads) < SERP_TOP_SLOTS:
         req_ad_rank_top = ADRANK_RESERVE_TOP
     else:
         req_ad_rank_top = max(ADRANK_RESERVE_TOP, top_ads[-1]["ad_rank"] + OUTBID_INCREMENT_ADRANK)
 
-    # GSP threshold to win Top #1
+    # Minimum clearing threshold to win Top #1
     if not top_ads:
         req_ad_rank_rank1 = ADRANK_RESERVE_TOP
     else:
@@ -718,6 +718,9 @@ def simulate_gsp_bid(
             "bottom_capacity": SERP_BOTTOM_SLOTS,
         },
     }
+
+
+simulate_adrank_bid = simulate_gsp_bid
 
 
 def compute_boost_daily_bid(old_daily_usdt: float, remaining_days: float, added_usdt: float) -> float:
@@ -995,7 +998,7 @@ def _selftest() -> int:
 
 
 def main(argv: Optional[List[str]] = None) -> int:
-    ap = argparse.ArgumentParser(description="zzzlist open-source ranking, Google 4+3 GSP auction, and backlink engine")
+    ap = argparse.ArgumentParser(description="zzzlist open-source ranking, Google 4+3 AdRank position auction, and backlink engine")
     ap.add_argument("--selftest", action="store_true")
     ap.add_argument("--judge-json", metavar="FILE")
     ap.add_argument("--sim-bid-json", metavar="FILE")

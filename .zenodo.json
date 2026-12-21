@@ -1,7 +1,7 @@
 {
-  "title": "zzzlist: Open-Source iLang v5.0 LLM Gateway Judge, Google 4+3 GSP AdRank Engine, and Global Relay Dataset",
+  "title": "zzzlist: Open-Source iLang v5.0 LLM Gateway Judge, Google 4+3 AdRank Position Engine, and Global Relay Dataset",
   "description": "<p>Open-source deterministic ranking engine, Google Search 4-Top + 3-Bottom Quality-Weighted AdRank escrowed position auction and minimum-clearing-threshold engine, homepage backlink verifier, and 546-gateway bilingual evaluation dataset powering <a href=\"https://zzzl.ist/en/\">zzzl.ist</a>, built on the <a href=\"https://ilang.ai\">iLang Protocol</a> (Concept DOI: 10.5281/zenodo.21821452).</p>",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "upload_type": "software",
   "license": "MIT",
   "access_right": "open",
@@ -16,7 +16,7 @@
     "AI API router",
     "iLang protocol",
     "Wilson score interval",
-    "generalized second-price auction",
+    "quality-weighted position auction",
     "quality score",
     "model routing"
   ],

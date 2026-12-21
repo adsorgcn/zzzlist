@@ -1,5 +1,5 @@
 ::ILANG::v5.0
-[TYPE:spec][ID:ZZZLIST-PROTOCOL][VERSION:1.0.1][DATE:2026-12-21][LANG:en]
+[TYPE:spec][ID:ZZZLIST-PROTOCOL][VERSION:1.0.2][DATE:2026-12-21][LANG:en]
 [FROM:adsorgcn][TO:@AGENT][STATUS:active]
 ::STATE{GATEWAY:https_llm_api_provider|LEADERBOARD:non_bribeable_organic_list|SERP_AD:google_4top_3bottom_auction_slot|HERO_CARD:curated_non_auction_slot}
 ::GENE{role:deterministic_gateway_judge_and_adrank_auction_engine|principle:model_perceives_code_decides,zero_paid_ranking}
