@@ -1,0 +1,99 @@
+cff-version: 1.2.0
+message: "If you use zzzlist in research or benchmarks, please cite it as below."
+title: "zzzlist: Open-Source iLang v5.0 LLM Gateway Judge, Google 4+3 GSP AdRank Engine, and Global Relay Dataset"
+abstract: >-
+  Open-source deterministic ranking engine, Google Search 4-Top + 3-Bottom Generalized
+  Second-Price (GSP) AdRank sponsorship clearing algorithm, homepage backlink verifier,
+  and 547-gateway bilingual evaluation dataset powering https://zzzl.ist/ and https://zzzl.ist/en/,
+  built on the iLang v5.0 judgment protocol (Concept DOI: 10.5281/zenodo.21821452).
+type: software
+authors:
+  - family-names: "Zhu"
+    given-names: "Long Quan"
+    orcid: "https://orcid.org/0009-0004-4540-8082"
+repository-code: "https://github.com/adsorgcn/zzzlist"
+url: "https://zzzl.ist/en/"
+license: MIT
+version: "0.9.0"
+date-released: 2026-12-20
+keywords:
+  - LLM gateway benchmark
+  - AI API router
+  - iLang protocol
+  - Wilson score interval
+  - generalized second-price auction
+  - quality score
+  - OpenAI compatible API
+  - Anthropic API
+references:
+  - type: software
+    title: "iLang Protocol Specification"
+    authors:
+      - name: "iLang Inc."
+    year: 2026
+    doi: "10.5281/zenodo.21821452"
+    notes: "foundation; Part II 11-D judgment vector, f_v5 cascade, MODULE::ROUTING, DNA-2 honesty subtraction"
+  - type: article
+    title: "Fuzzy sets"
+    authors:
+      - family-names: "Zadeh"
+        given-names: "L. A."
+    year: 1965
+    doi: "10.1016/S0019-9958(65)90241-X"
+    notes: "foundation; conjunctive min derived features"
+  - type: article
+    title: "Probable Inference, the Law of Succession, and Statistical Inference"
+    authors:
+      - family-names: "Wilson"
+        given-names: "E. B."
+    year: 1927
+    doi: "10.1080/01621459.1927.10502953"
+    notes: "instrument; 95% lower confidence bound for longitudinal probe reliability"
+  - type: article
+    title: "Information Theory and Statistical Mechanics"
+    authors:
+      - family-names: "Jaynes"
+        given-names: "E. T."
+    year: 1957
+    doi: "10.1103/PhysRev.106.620"
+    notes: "foundation; maximum-entropy unknown dimension routing to epistemic abstain M5"
+  - type: article
+    title: "Economic Quality Control of Manufactured Product"
+    authors:
+      - family-names: "Shewhart"
+        given-names: "W. A."
+    year: 1930
+    doi: "10.1002/j.1538-7305.1930.tb00373.x"
+    notes: "instrument; consistency flag for shared-backend clone clusters"
+  - type: article
+    title: "A survey of trust and reputation systems for online service provision"
+    authors:
+      - family-names: "Jøsang"
+        given-names: "Audun"
+      - family-names: "Ismail"
+        given-names: "Roslan"
+      - family-names: "Boyd"
+        given-names: "Colin"
+    year: 2007
+    doi: "10.1016/j.dss.2005.05.019"
+    notes: "foundation; online service trust aggregation"
+  - type: article
+    title: "Position auctions"
+    authors:
+      - family-names: "Varian"
+        given-names: "Hal R."
+    year: 2007
+    doi: "10.1016/j.ijindorg.2006.10.002"
+    notes: "foundation; Google 4-Top + 3-Bottom AdRank position auction design"
+  - type: article
+    title: "Internet Advertising and the Generalized Second-Price Auction: Selling Billions of Dollars Worth of Keywords"
+    authors:
+      - family-names: "Edelman"
+        given-names: "Benjamin"
+      - family-names: "Ostrovsky"
+        given-names: "Michael"
+      - family-names: "Schwarz"
+        given-names: "Michael"
+    year: 2007
+    doi: "10.1257/aer.97.1.242"
+    notes: "foundation; Generalized Second-Price quality-adjusted clearing threshold"

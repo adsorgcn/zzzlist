@@ -1,0 +1,49 @@
+name: Release on version change
+
+on:
+  push:
+    branches: [main]
+    paths: ['CITATION.cff']
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Read version from CITATION.cff and check .zenodo.json parity
+        id: read
+        run: |
+          version=$(sed -n 's/^version:[[:space:]]*"\{0,1\}\([^"[:space:]]*\)"\{0,1\}.*/\1/p' CITATION.cff | head -1)
+          if [ -z "$version" ]; then
+            exit 1
+          fi
+          if [ -f .zenodo.json ]; then
+            zenodo=$(sed -n 's/.*"version"[[:space:]]*:[[:space:]]*"\([^"]*\)".*/\1/p' .zenodo.json | head -1)
+            if [ -n "$zenodo" ] && [ "$zenodo" != "$version" ]; then
+              exit 1
+            fi
+          fi
+          echo "version=$version" >> "$GITHUB_OUTPUT"
+          if git rev-parse -q --verify "refs/tags/v$version" >/dev/null; then
+            echo "tagged=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "tagged=false" >> "$GITHUB_OUTPUT"
+          fi
+      - name: Tag and publish GitHub Release
+        if: steps.read.outputs.tagged == 'false'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          VERSION: ${{ steps.read.outputs.version }}
+          REPO_NAME: ${{ github.event.repository.name }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git tag -a "v$VERSION" -m "$REPO_NAME $VERSION"
+          git push origin "v$VERSION"
+          gh release create "v$VERSION" --verify-tag --latest --generate-notes --title "$REPO_NAME $VERSION"

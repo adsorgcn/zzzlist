@@ -1,0 +1,36 @@
+{
+  "title": "zzzlist: Open-Source iLang v5.0 LLM Gateway Judge, Google 4+3 GSP AdRank Engine, and Global Relay Dataset",
+  "description": "<p>Open-source deterministic ranking engine, Google Search 4-Top + 3-Bottom Generalized Second-Price (GSP) AdRank sponsorship clearing algorithm, homepage backlink verifier, and 547-gateway bilingual evaluation dataset powering <a href=\"https://zzzl.ist/en/\">zzzl.ist</a>, built on the <a href=\"https://ilang.ai\">iLang Protocol</a> (Concept DOI: 10.5281/zenodo.21821452).</p>",
+  "version": "0.9.0",
+  "upload_type": "software",
+  "license": "MIT",
+  "access_right": "open",
+  "creators": [
+    {
+      "name": "Zhu, Long Quan",
+      "orcid": "0009-0004-4540-8082"
+    }
+  ],
+  "keywords": [
+    "LLM gateway benchmark",
+    "AI API router",
+    "iLang protocol",
+    "Wilson score interval",
+    "generalized second-price auction",
+    "quality score",
+    "model routing"
+  ],
+  "related_identifiers": [
+    {"identifier": "https://zzzl.ist/en/", "relation": "isSupplementTo", "resource_type": "other", "scheme": "url"},
+    {"identifier": "https://adsorgcn.github.io/zzzlist/", "relation": "isDescribedBy", "resource_type": "other", "scheme": "url"},
+    {"identifier": "https://ilang.ai", "relation": "references", "resource_type": "other", "scheme": "url"},
+    {"identifier": "10.5281/zenodo.21821452", "relation": "references", "resource_type": "software", "scheme": "doi"},
+    {"identifier": "10.1016/S0019-9958(65)90241-X", "relation": "references", "resource_type": "publication-article", "scheme": "doi"},
+    {"identifier": "10.1080/01621459.1927.10502953", "relation": "references", "resource_type": "publication-article", "scheme": "doi"},
+    {"identifier": "10.1103/PhysRev.106.620", "relation": "references", "resource_type": "publication-article", "scheme": "doi"},
+    {"identifier": "10.1002/j.1538-7305.1930.tb00373.x", "relation": "references", "resource_type": "publication-article", "scheme": "doi"},
+    {"identifier": "10.1016/j.dss.2005.05.019", "relation": "references", "resource_type": "publication-article", "scheme": "doi"},
+    {"identifier": "10.1016/j.ijindorg.2006.10.002", "relation": "references", "resource_type": "publication-article", "scheme": "doi"},
+    {"identifier": "10.1257/aer.97.1.242", "relation": "references", "resource_type": "publication-article", "scheme": "doi"}
+  ]
+}
