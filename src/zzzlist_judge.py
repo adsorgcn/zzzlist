@@ -36,6 +36,7 @@ import json
 import math
 import re
 import sys
+import urllib.parse
 from typing import Any, Dict, List, Optional
 from typing import Any, Dict, List, Optional, Tuple
 
@@ -440,7 +441,7 @@ def judge_relay(rec: Dict[str, Any]) -> Dict[str, Any]:
 # Engine B: Google Search SERP 4-Top + 3-Bottom AdRank GSP Auction (GSP-ADRANK-v1.0)
 # ---------------------------------------------------------------------------
 # Above-the-fold featured showcase policy identifier.
-HERO_SHOWCASE_POLICY = "editorial_featured"
+HERO_SHOWCASE_POLICY = "curated_non_auction"
 
 SERP_TOP_SLOTS: int = 4       # Google Search standard: up to 4 Top Sponsored positions above list
 SERP_BOTTOM_SLOTS: int = 3    # Google Search standard: up to 3 Bottom Sponsored positions below list
@@ -538,14 +539,17 @@ def utc8_ledger_window(
 
 def rank_serp_ads(active_campaigns: List[Dict[str, Any]]) -> Dict[str, List[Dict[str, Any]]]:
     """
-    Google Search 4-Top + 3-Bottom deterministic auction sorter.
-    Each campaign carries: daily_bid_usdt, quality_score, total_spent_usdt, created_at_ts.
-    AdRank = round(daily_bid_usdt * quality_score, 4).
-      - Top 1..4: top 4 campaigns with AdRank >= ADRANK_RESERVE_TOP
-      - Bottom 5..7: next up to 3 campaigns (from remaining pool) with AdRank >= ADRANK_RESERVE_BOTTOM
-      - Overflow: active campaigns below top 7 cutoff
+    Google Search 4-Top + 3-Bottom quality-weighted AdRank position sorter.
+    Because orders settle via one-shot prepaid USDT (without postpaid credit-card rebilling),
+    each campaign ranks strictly by its escrowed paid daily rate:
+      AdRank = round(paid_daily_bid_usdt * quality_score, 4)
+    Active campaigns are deduplicated by normalized domain (at most 1 slot per domain,
+    keeping the highest-AdRank active entry).
+      - Top 1..4: top 4 distinct domains with AdRank >= ADRANK_RESERVE_TOP
+      - Bottom 5..7: next up to 3 distinct domains with AdRank >= ADRANK_RESERVE_BOTTOM
+      - Overflow: admissible active entries below the top-7 cutoff
     """
-    enriched: List[Dict[str, Any]] = []
+    candidates: List[Dict[str, Any]] = []
     for c in active_campaigns:
         qs = float(c.get("quality_score") or 0.0)
         bid = float(c.get("daily_bid_usdt") or 0.0)
@@ -556,15 +560,25 @@ def rank_serp_ads(active_campaigns: List[Dict[str, Any]]) -> Dict[str, List[Dict
             continue
         item = dict(c)
         item["ad_rank"] = ad_rank
-        enriched.append(item)
+        candidates.append(item)
 
-    enriched.sort(
+    candidates.sort(
         key=lambda x: (
             -x["ad_rank"],
             -float(x.get("total_spent_usdt") or 0.0),
             int(x.get("created_at_ts") or 0),
         )
     )
+
+    enriched: List[Dict[str, Any]] = []
+    seen_domains = set()
+    for item in candidates:
+        dom_key = str(item.get("domain") or "").strip().lower()
+        if dom_key:
+            if dom_key in seen_domains:
+                continue
+            seen_domains.add(dom_key)
+        enriched.append(item)
 
     top_ads: List[Dict[str, Any]] = []
     bottom_ads: List[Dict[str, Any]] = []
@@ -614,7 +628,12 @@ def simulate_gsp_bid(
 
     win = utc8_ledger_window(extra_days, booking_mode, start_date_str, now_utc)
     eff_days = float(win["effective_days"])
-    board = rank_serp_ads(active_campaigns)
+    cand_dom = str(rec.get("domain") or "").strip().lower()
+    peer_campaigns = [
+        c for c in active_campaigns
+        if not cand_dom or str(c.get("domain") or "").strip().lower() != cand_dom
+    ]
+    board = rank_serp_ads(peer_campaigns)
     top_ads, bottom_ads = board["top"], board["bottom"]
 
     # GSP threshold to enter Bottom (#5..#7)
@@ -658,7 +677,7 @@ def simulate_gsp_bid(
         "total_spent_usdt": eval_total,
         "created_at_ts": int(1e12),
     }
-    sim_board = rank_serp_ads(list(active_campaigns) + [cand])
+    sim_board = rank_serp_ads(peer_campaigns + [cand])
     proj_zone = "below_reserve"
     proj_pos = None
     for zname in ("top", "bottom", "overflow"):
@@ -709,27 +728,112 @@ def compute_boost_daily_bid(old_daily_usdt: float, remaining_days: float, added_
 
 
 # ---------------------------------------------------------------------------
-# Engine C: Homepage Dofollow Backlink Anti-Cheat Verifier (BLV-v1.0)
+# Engine C: Homepage Dofollow Backlink Anti-Cheat Verifier (BLV-v1.1)
 # ---------------------------------------------------------------------------
 HIDDEN_STYLE_PAT = re.compile(
-    r"(?:display\s*:\s*none|visibility\s*:\s*hidden|opacity\s*:\s*0(?:\.0+)?(?:\s|;|$)|font-size\s*:\s*0(?:px|rem|em)?(?:\s|;|$))",
+    r"(?:display\s*:\s*none"
+    r"|visibility\s*:\s*(?:hidden|collapse)"
+    r"|opacity\s*:\s*0(?:\.0+)?(?:\s|;|!|$)"
+    r"|font-size\s*:\s*0(?:px|rem|em|%)?(?:\s|;|!|$)"
+    r"|transform\s*:\s*scale\(\s*0(?:\.0+)?\s*\)"
+    r"|clip\s*:\s*rect\(\s*0"
+    r"|clip-path\s*:\s*inset\(\s*(?:50%|100%)"
+    r"|(?:left|top|text-indent)\s*:\s*-\d{3,}px"
+    r"|(?:max-width|max-height)\s*:\s*0(?:px)?(?:\s|;|!|$))",
     re.IGNORECASE,
 )
 
+HIDDEN_CLASS_TOKENS = {
+    "hidden",
+    "sr-only",
+    "visually-hidden",
+    "visuallyhidden",
+    "invisible",
+    "opacity-0",
+    "scale-0",
+    "text-[0px]",
+    "text-[0]",
+    "d-none",
+    "uk-hidden",
+    "v-cloak",
+    "w-0",
+    "h-0",
+}
+
+NON_RENDERED_TAGS = {"template", "noscript", "script", "style", "head", "title", "meta", "iframe"}
+
+
+def _extract_hidden_selectors_from_css(html_text: str) -> Tuple[set, set, set]:
+    """Extract #id, .class, and bare tag names declared hidden inside <style> blocks."""
+    hidden_ids: set = set()
+    hidden_classes: set = set()
+    hidden_tags: set = set()
+    for m in re.finditer(r"<style\b[^>]*>(.*?)</style>", html_text or "", re.IGNORECASE | re.DOTALL):
+        css = re.sub(r"/\*.*?\*/", "", m.group(1), flags=re.DOTALL)
+        for rule in re.finditer(r"([^{}]+)\{([^{}]*)\}", css):
+            selectors_raw, body = rule.group(1), rule.group(2)
+            if not HIDDEN_STYLE_PAT.search(body):
+                continue
+            for sel in selectors_raw.split(","):
+                s = sel.strip()
+                if not s or ":" in s or " " in s or ">" in s or "+" in s or "~" in s:
+                    # Only apply unconditional simple selectors to avoid false positives on :hover etc.
+                    continue
+                for cid in re.findall(r"#([A-Za-z0-9_-]+)", s):
+                    hidden_ids.add(cid.lower())
+                for ccls in re.findall(r"\.([A-Za-z0-9_-]+)", s):
+                    hidden_classes.add(ccls.lower())
+                if re.fullmatch(r"[a-zA-Z][a-zA-Z0-9-]*", s):
+                    hidden_tags.add(s.lower())
+    return hidden_ids, hidden_classes, hidden_tags
+
+
+def _href_matches_target_host(href: str, target_host: str) -> bool:
+    """Strict RFC URL hostname check: rejects zzzl.ist.attacker.com and query-string spoofing."""
+    raw = (href or "").strip()
+    if not raw:
+        return False
+    try:
+        parsed = urllib.parse.urlparse(raw)
+    except Exception:
+        return False
+    if parsed.scheme.lower() not in ("http", "https"):
+        return False
+    host = (parsed.hostname or "").lower().rstrip(".")
+    th = target_host.lower().rstrip(".")
+    return host == th or host.endswith("." + th)
+
 
 class _BacklinkHTMLParser(HTMLParser):
-    def __init__(self, target_host: str = "zzzl.ist") -> None:
+    def __init__(
+        self,
+        target_host: str = "zzzl.ist",
+        css_hidden_ids: Optional[set] = None,
+        css_hidden_classes: Optional[set] = None,
+        css_hidden_tags: Optional[set] = None,
+    ) -> None:
         super().__init__()
-        self.target_host = target_host.lower()
+        self.target_host = target_host.lower().rstrip(".")
+        self.css_hidden_ids = css_hidden_ids or set()
+        self.css_hidden_classes = css_hidden_classes or set()
+        self.css_hidden_tags = css_hidden_tags or set()
         self.stack: List[Tuple[str, bool]] = []
         self.in_anchor: bool = False
         self.cur_anchor: Optional[Dict[str, Any]] = None
         self.found_links: List[Dict[str, Any]] = []
 
-    def _is_hidden_attrs(self, attrs_dict: Dict[str, Optional[str]]) -> bool:
+    def _is_hidden_node(self, tag_low: str, attrs_dict: Dict[str, Optional[str]]) -> bool:
+        if tag_low in NON_RENDERED_TAGS or tag_low in self.css_hidden_tags:
+            return True
         if "hidden" in attrs_dict:
             return True
         if str(attrs_dict.get("aria-hidden") or "").lower() == "true":
+            return True
+        el_id = str(attrs_dict.get("id") or "").strip().lower()
+        if el_id and el_id in self.css_hidden_ids:
+            return True
+        cls_tokens = {c.strip().lower() for c in str(attrs_dict.get("class") or "").split() if c.strip()}
+        if cls_tokens.intersection(HIDDEN_CLASS_TOKENS) or cls_tokens.intersection(self.css_hidden_classes):
             return True
         style = str(attrs_dict.get("style") or "")
         if HIDDEN_STYLE_PAT.search(style):
@@ -737,12 +841,13 @@ class _BacklinkHTMLParser(HTMLParser):
         return False
 
     def handle_starttag(self, tag: str, attrs: List[Tuple[str, Optional[str]]]) -> None:
+        t_low = tag.lower()
         ad = {k.lower(): v for k, v in attrs}
         parent_hidden = self.stack[-1][1] if self.stack else False
-        this_hidden = parent_hidden or self._is_hidden_attrs(ad)
-        self.stack.append((tag.lower(), this_hidden))
+        this_hidden = parent_hidden or self._is_hidden_node(t_low, ad)
+        self.stack.append((t_low, this_hidden))
 
-        if tag.lower() == "a":
+        if t_low == "a":
             href = str(ad.get("href") or "").strip()
             rel = str(ad.get("rel") or "").lower().split()
             self.in_anchor = True
@@ -753,17 +858,21 @@ class _BacklinkHTMLParser(HTMLParser):
                 "text_parts": [],
                 "has_img": False,
             }
-        elif tag.lower() in ("img", "svg") and self.in_anchor and self.cur_anchor is not None:
-            self.cur_anchor["has_img"] = True
+        elif t_low in ("img", "svg") and self.in_anchor and self.cur_anchor is not None:
+            w = str(ad.get("width") or "").strip()
+            h = str(ad.get("height") or "").strip()
+            if not this_hidden and w not in ("0", "1") and h not in ("0", "1"):
+                self.cur_anchor["has_img"] = True
 
     def handle_data(self, data: str) -> None:
         if self.in_anchor and self.cur_anchor is not None:
-            self.cur_anchor["text_parts"].append(data)
+            if not (self.stack and self.stack[-1][0] in NON_RENDERED_TAGS):
+                self.cur_anchor["text_parts"].append(data)
 
     def handle_endtag(self, tag: str) -> None:
-        if tag.lower() == "a" and self.in_anchor and self.cur_anchor is not None:
-            href_low = self.cur_anchor["href"].lower()
-            if f"://{self.target_host}" in href_low or f".{self.target_host}" in href_low:
+        t_low = tag.lower()
+        if t_low == "a" and self.in_anchor and self.cur_anchor is not None:
+            if _href_matches_target_host(self.cur_anchor["href"], self.target_host):
                 anchor_text = re.sub(r"\s+", " ", "".join(self.cur_anchor["text_parts"])).strip()
                 self.found_links.append({
                     "href": self.cur_anchor["href"],
@@ -781,10 +890,18 @@ class _BacklinkHTMLParser(HTMLParser):
 def verify_homepage_backlink(html_text: str, target_host: str = "zzzl.ist") -> Dict[str, Any]:
     """
     Verify that a self-submitted station's homepage contains at least one visible,
-    dofollow <a href="https://zzzl.ist..."> link with non-empty text or badge image.
+    dofollow <a href="https://zzzl.ist..."> link with exact hostname match and
+    non-empty visible text or non-zero badge image.
     """
-    parser = _BacklinkHTMLParser(target_host=target_host)
-    parser.feed(html_text or "")
+    raw_html = html_text or ""
+    h_ids, h_cls, h_tags = _extract_hidden_selectors_from_css(raw_html)
+    parser = _BacklinkHTMLParser(
+        target_host=target_host,
+        css_hidden_ids=h_ids,
+        css_hidden_classes=h_cls,
+        css_hidden_tags=h_tags,
+    )
+    parser.feed(raw_html)
     if not parser.found_links:
         return {
             "ok": False,
@@ -869,6 +986,7 @@ def _selftest() -> int:
     assert verify_homepage_backlink('<a href="https://zzzl.ist/">zzzl.ist AI Benchmark</a>')["ok"] is True
     assert verify_homepage_backlink('<a href="https://zzzl.ist/" rel="nofollow">zzzl.ist</a>')["ok"] is False
     assert verify_homepage_backlink('<div style="display:none"><a href="https://zzzl.ist/">zzzl.ist</a></div>')["ok"] is False
+    assert verify_homepage_backlink('<a href="https://zzzl.ist.attacker.com/">spoof</a>')["ok"] is False
     print(
         f"SELFTEST OK | flagship={r1['mode']}({r1['rank_score']}) top4=${q_high['thresholds']['enter_top4_daily_usdt']}/d "
         f"| new_opaque={r2['mode']}({r2['rank_score']}) top4=${q_low['thresholds']['enter_top4_daily_usdt']}/d"

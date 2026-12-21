@@ -2,9 +2,9 @@ cff-version: 1.2.0
 message: "If you use zzzlist in research or benchmarks, please cite it as below."
 title: "zzzlist: Open-Source iLang v5.0 LLM Gateway Judge, Google 4+3 GSP AdRank Engine, and Global Relay Dataset"
 abstract: >-
-  Open-source deterministic ranking engine, Google Search 4-Top + 3-Bottom Generalized
-  Second-Price (GSP) AdRank sponsorship clearing algorithm, homepage backlink verifier,
-  and 547-gateway bilingual evaluation dataset powering https://zzzl.ist/ and https://zzzl.ist/en/,
+  Open-source deterministic ranking engine, Google Search 4-Top + 3-Bottom Quality-Weighted
+  AdRank escrowed position auction and minimum-clearing-threshold engine, homepage backlink verifier,
+  and 546-gateway bilingual evaluation dataset powering https://zzzl.ist/ and https://zzzl.ist/en/,
   built on the iLang v5.0 judgment protocol (Concept DOI: 10.5281/zenodo.21821452).
 type: software
 authors:
@@ -14,8 +14,8 @@ authors:
 repository-code: "https://github.com/adsorgcn/zzzlist"
 url: "https://zzzl.ist/en/"
 license: MIT
-version: "1.0.0"
-date-released: 2026-12-20
+version: "1.0.1"
+date-released: 2026-12-21
 keywords:
   - LLM gateway benchmark
   - AI API router
