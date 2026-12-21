@@ -1,0 +1,27 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run deterministic selftest and unit tests
+        run: |
+          python src/zzzlist_judge.py --selftest
+          python -m unittest discover -s tests -v
+      - name: Validate ::ILANG::v5.0 protocol and all 547 ::JUDGE{v5.0} blocks against upstream ilang-spec
+        run: |
+          git clone --depth 1 https://github.com/ilang-ai/ilang-spec.git /tmp/ilang-spec
+          python /tmp/ilang-spec/ilang_grammar_validator.py --lint spec/ZZZLIST-PROTOCOL-v1.0.ilang.md --strict
+          python /tmp/ilang-spec/ilang_judge_validator.py --check data/judgments.txt

@@ -1,0 +1,10 @@
+# zzzlist (Open-Source Algorithms & Dataset for zzzl.ist)
+
+> Open-source deterministic iLang v5.0 gateway judge (IRJ-v1.0), Google Search 4-Top + 3-Bottom Generalized Second-Price AdRank clearing engine (GSP-ADRANK-v1.0), homepage backlink anti-cheat verifier (BLV-v1.0), and sanitized dataset of 546 global & Chinese LLM API gateways.
+
+- Live English Leaderboard: https://zzzl.ist/en/
+- Live Chinese Leaderboard: https://zzzl.ist/
+- Self-Serve Google 4+3 AdRank Auction Console: https://zzzl.ist/en/commercial/
+- GitHub Repository: https://github.com/adsorgcn/zzzlist
+- Protocol Foundation: https://ilang.ai (Concept DOI: 10.5281/zenodo.21821452)
+- Open Dataset JSON: https://raw.githubusercontent.com/adsorgcn/zzzlist/main/data/relays-index.json

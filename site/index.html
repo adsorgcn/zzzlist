@@ -1,0 +1,254 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>zzzlist: Open-Source iLang v5.0 Gateway Judge, Google 4+3 GSP AdRank Engine &amp; Global Relay Dataset</title>
+  <meta name="description" content="Open-source iLang v5.0 11-dimensional LLM gateway ranking algorithm, Google Search 4-Top + 3-Bottom Generalized Second-Price (GSP) AdRank clearing engine, and 546 evaluated global API gateways.">
+  <link rel="canonical" href="https://adsorgcn.github.io/zzzlist/">
+  <link rel="alternate" hreflang="en" href="https://adsorgcn.github.io/zzzlist/">
+  <link rel="alternate" hreflang="zh-CN" href="https://adsorgcn.github.io/zzzlist/zh/">
+  <link rel="alternate" hreflang="x-default" href="https://adsorgcn.github.io/zzzlist/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="zzzlist: Open-Source iLang v5.0 Gateway Judge, Google 4+3 GSP AdRank Engine &amp; Global Relay Dataset">
+  <meta property="og:description" content="Open-source iLang v5.0 11-dimensional LLM gateway ranking algorithm, Google Search 4-Top + 3-Bottom Generalized Second-Price (GSP) AdRank clearing engine, and 546 evaluated global API gateways.">
+  <meta property="og:url" content="https://adsorgcn.github.io/zzzlist/">
+  <style>
+    :root {
+      --bg: #ffffff; --fg: #0f172a; --muted: #64748b; --card: #f8fafc; --border: #e2e8f0;
+      --purple: #9333ea; --pink: #db2777;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #09090f; --fg: #f8fafc; --muted: #94a3b8; --card: #13131f; --border: #242438;
+        --purple: #c084fc; --pink: #f472b6;
+      }
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--bg); color: var(--fg); font: 15px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "PingFang SC", sans-serif; }
+    .wrap { max-width: 1180px; margin: 0 auto; padding: 0 20px; }
+    header { border-bottom: 1px solid var(--border); padding: 16px 0; position: sticky; top: 0; background: var(--bg); z-index: 20; }
+    .nav { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+    .brand { font-weight: 800; font-size: 18px; text-decoration: none; color: var(--fg); display: inline-flex; align-items: center; gap: 8px; }
+    .pill { font-size: 12px; padding: 3px 10px; border-radius: 999px; border: 1px solid var(--border); background: var(--card); color: var(--muted); text-decoration: none; }
+    .btn { display: inline-flex; align-items: center; gap: 6px; padding: 9px 16px; border-radius: 10px; font-weight: 700; font-size: 13px; text-decoration: none; border: 1px solid var(--border); background: var(--card); color: var(--fg); }
+    .btn-primary { background: linear-gradient(90deg, #9333ea, #db2777); color: #fff; border: none; }
+    .hero { padding: 48px 0 32px; }
+    h1 { font-size: clamp(26px, 4vw, 40px); line-height: 1.18; margin: 14px 0; background: linear-gradient(90deg, var(--purple), var(--pink)); -webkit-background-clip: text; background-clip: text; color: transparent; }
+    .lead { color: var(--muted); max-width: 860px; font-size: 16px; margin-bottom: 22px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 16px; margin: 24px 0; }
+    .card { background: var(--card); border: 1px solid var(--border); border-radius: 16px; padding: 20px; min-width: 0; }
+    .card h2 { font-size: 17px; margin: 0 0 8px; }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 13px; }
+    .calc-row { display: flex; flex-direction: column; gap: 6px; margin-bottom: 12px; }
+    input[type=range] { width: 100%; accent-color: #9333ea; }
+    .out-box { background: var(--bg); border: 1px solid var(--border); border-radius: 12px; padding: 14px; }
+    .table-wrap { overflow-x: auto; border: 1px solid var(--border); border-radius: 16px; margin: 20px 0 48px; }
+    table { width: 100%; border-collapse: collapse; min-width: 780px; }
+    th, td { padding: 11px 14px; text-align: left; border-bottom: 1px solid var(--border); }
+    th { background: var(--card); font-size: 12px; color: var(--muted); text-transform: uppercase; letter-spacing: 0.04em; }
+    .brand-link { color: var(--fg); font-weight: 700; text-decoration: none; }
+    .brand-link:hover { color: var(--purple); text-decoration: underline; }
+    .sub { color: var(--muted); font-size: 12px; }
+    .score { font-weight: 800; color: var(--purple); }
+    .badge { display: inline-block; padding: 2px 8px; border-radius: 6px; font-size: 12px; font-weight: 700; font-family: ui-monospace, monospace; }
+    .mode-m1, .mode-m2 { background: rgba(16, 185, 129, 0.15); color: #10b981; }
+    .mode-m3, .mode-m4 { background: rgba(59, 130, 246, 0.15); color: #3b82f6; }
+    .mode-m5 { background: rgba(245, 158, 11, 0.16); color: #f59e0b; }
+    .mode-m8 { background: rgba(239, 68, 68, 0.16); color: #ef4444; }
+    footer { border-top: 1px solid var(--border); padding: 28px 0 44px; color: var(--muted); font-size: 13px; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap nav">
+      <a class="brand" href="https://adsorgcn.github.io/zzzlist/">
+        <span>zzzlist</span>
+        <span class="pill mono">v1.0.0 · MIT</span>
+      </a>
+      <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;">
+        <a class="pill" href="https://adsorgcn.github.io/zzzlist/zh/">中文</a>
+        <a class="btn" href="https://github.com/adsorgcn/zzzlist" target="_blank" rel="noopener">GitHub</a>
+        <a class="btn btn-primary" href="https://zzzl.ist/en/" target="_blank" rel="noopener">Open Live zzzl.ist Benchmark →</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="hero">
+      <span class="pill mono">Built on iLang v5.0 (DOI: 10.5281/zenodo.21821452)</span>
+      <h1>Non-Bribeable iLang v5.0 Gateway Judge &amp; Google 4+3 GSP AdRank Engine</h1>
+      <p class="lead">Open-source reference implementation and interactive AdRank simulator for zzzl.ist, publishing three stdlib-only deterministic Python engines and 546 evaluated gateways (46 global English routers + 500 CN-direct gateways). Organic rankings accept zero ad influence; 4 Top + 3 Bottom SERP sponsored slots clear via Google Generalized Second-Price (AdRank = DailyBid * QS).</p>
+      <div style="display:flex;gap:10px;flex-wrap:wrap;">
+        <a class="btn btn-primary" href="https://zzzl.ist/en/" target="_blank" rel="noopener">Explore Full 546-Gateway Live Leaderboard →</a>
+        <a class="btn" href="https://zzzl.ist/en/commercial/" target="_blank" rel="noopener">Google 4+3 AdRank Self-Serve Console →</a>
+        <a class="btn" href="https://zzzl.ist/en/verify/" target="_blank" rel="noopener">Local Model Adulteration Verifier →</a>
+        <a class="btn" href="https://ilang.ai" target="_blank" rel="noopener">iLang Protocol</a>
+      </div>
+    </section>
+
+    <section class="grid">
+      <div class="card">
+        <h2>1. Non-Bribeable Judge (IRJ-v1.0)</h2>
+        <p class="sub">Zero commercial inputs. Combines TLS longevity, effective per-1M USD rate vs. upstream baselines, Wilson 95% lower-bound reliability (TRUST-WILSON-1), and DNA-2 honesty subtraction. Opaque or bait-multiplier endpoints are held at M5; adulterated or dead endpoints trip M8.</p>
+      </div>
+      <div class="card">
+        <h2>2. Google 4-Top + 3-Bottom GSP Auction</h2>
+        <p class="sub">List pages allocate 4 Top Sponsored slots above the organic table (Reserve 15.0) + 3 Bottom Sponsored slots below (Reserve 6.0). Ranked by AdRank = DailyBid * QS with Generalized Second-Price thresholds and optional opt-out from organic rankings.</p>
+      </div>
+      <div class="card">
+        <h2>3. Interactive Google AdRank GSP Simulator</h2>
+        <div class="calc-row">
+          <label class="mono">Provider Quality Score (QS): <strong id="qs-val">8.5</strong> / 10</label>
+          <input id="qs-in" type="range" min="1.2" max="10" step="0.1" value="8.5">
+        </div>
+        <div class="calc-row">
+          <label class="mono">Daily Bid (USDT/day): <strong id="bid-val">2.50</strong> USDT</label>
+          <input id="bid-in" type="range" min="1.0" max="25.0" step="0.25" value="2.5">
+        </div>
+        <div class="out-box mono" id="sim-out"></div>
+      </div>
+    </section>
+
+    <section>
+      <div style="display:flex;align-items:baseline;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-top:28px;">
+        <h2 style="margin:0;">Open Dataset Snapshot (Top 80 of 546 Gateways in data/relays-index.json)</h2>
+        <a class="pill mono" href="https://github.com/adsorgcn/zzzlist/blob/main/data/relays-index.json" target="_blank" rel="noopener">data/relays-index.json →</a>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Rank</th>
+              <th>Gateway / Domain</th>
+              <th>Mode</th>
+              <th>iLang Score</th>
+              <th>QS</th>
+              <th>Cert Age</th>
+              <th>Models</th>
+              <th>Claude / GPT / DS (1M)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td class='mono'>#1</td><td><a href='https://zzzl.ist/en/relay/replicate-com/' target='_blank' rel='noopener' class='brand-link'>Replicate</a><div class='sub mono'>replicate.com · Global</div></td><td><span class='badge mode-m1'>M1</span></td><td class='mono score'>91.7</td><td class='mono'>9.1/10</td><td class='mono'>2607d</td><td class='mono'>400</td><td class='mono'>$15.00 / $10.00 / $0.35</td></tr>
+<tr><td class='mono'>#2</td><td><a href='https://zzzl.ist/en/relay/edenai-co/' target='_blank' rel='noopener' class='brand-link'>Eden AI Unified API</a><div class='sub mono'>edenai.co · Global</div></td><td><span class='badge mode-m1'>M1</span></td><td class='mono score'>91.2</td><td class='mono'>9.1/10</td><td class='mono'>2302d</td><td class='mono'>150</td><td class='mono'>$16.50 / $11.00 / -</td></tr>
+<tr><td class='mono'>#3</td><td><a href='https://zzzl.ist/en/relay/portkey-ai/' target='_blank' rel='noopener' class='brand-link'>Portkey AI Gateway</a><div class='sub mono'>portkey.ai · Global</div></td><td><span class='badge mode-m1'>M1</span></td><td class='mono score'>91.2</td><td class='mono'>9.0/10</td><td class='mono'>1382d</td><td class='mono'>250</td><td class='mono'>$15.00 / $10.00 / -</td></tr>
+<tr><td class='mono'>#4</td><td><a href='https://zzzl.ist/en/relay/openrouter-ai/' target='_blank' rel='noopener' class='brand-link'>OpenRouter</a><div class='sub mono'>openrouter.ai · Global</div></td><td><span class='badge mode-m1'>M1</span></td><td class='mono score'>91.2</td><td class='mono'>9.0/10</td><td class='mono'>1316d</td><td class='mono'>400</td><td class='mono'>$15.00 / $10.00 / $0.27</td></tr>
+<tr><td class='mono'>#5</td><td><a href='https://zzzl.ist/en/relay/helicone-ai/' target='_blank' rel='noopener' class='brand-link'>Helicone AI Gateway</a><div class='sub mono'>helicone.ai · Global</div></td><td><span class='badge mode-m1'>M1</span></td><td class='mono score'>91.1</td><td class='mono'>9.0/10</td><td class='mono'>1431d</td><td class='mono'>200</td><td class='mono'>$15.00 / $10.00 / -</td></tr>
+<tr><td class='mono'>#6</td><td><a href='https://zzzl.ist/en/relay/naga-ac/' target='_blank' rel='noopener' class='brand-link'>NagaAI</a><div class='sub mono'>naga.ac · Global</div></td><td><span class='badge mode-m1'>M1</span></td><td class='mono score'>90.6</td><td class='mono'>8.9/10</td><td class='mono'>1227d</td><td class='mono'>400</td><td class='mono'>$15.00 / $10.00 / $0.27</td></tr>
+<tr><td class='mono'>#7</td><td><a href='https://zzzl.ist/en/relay/requesty-ai/' target='_blank' rel='noopener' class='brand-link'>Requesty Router</a><div class='sub mono'>requesty.ai · Global</div></td><td><span class='badge mode-m1'>M1</span></td><td class='mono score'>90.6</td><td class='mono'>8.7/10</td><td class='mono'>1016d</td><td class='mono'>260</td><td class='mono'>$15.00 / $10.00 / $0.28</td></tr>
+<tr><td class='mono'>#8</td><td><a href='https://zzzl.ist/en/relay/withmartian-com/' target='_blank' rel='noopener' class='brand-link'>Martian Model Router</a><div class='sub mono'>withmartian.com · Global</div></td><td><span class='badge mode-m1'>M1</span></td><td class='mono score'>90.5</td><td class='mono'>9.0/10</td><td class='mono'>1360d</td><td class='mono'>274</td><td class='mono'>$15.00 / $10.00 / -</td></tr>
+<tr><td class='mono'>#9</td><td><a href='https://zzzl.ist/en/relay/aws-baby/' target='_blank' rel='noopener' class='brand-link'>企业级 AI</a><div class='sub mono'>aws.baby · CN-Direct</div></td><td><span class='badge mode-m1'>M1</span></td><td class='mono score'>90.2</td><td class='mono'>9.0/10</td><td class='mono'>2482d</td><td class='mono'>369</td><td class='mono'>$3.45 / $4.14 / $0.04</td></tr>
+<tr><td class='mono'>#10</td><td><a href='https://zzzl.ist/en/relay/unify-ai/' target='_blank' rel='noopener' class='brand-link'>Unify LLM Router</a><div class='sub mono'>unify.ai · Global</div></td><td><span class='badge mode-m1'>M1</span></td><td class='mono score'>90.1</td><td class='mono'>9.0/10</td><td class='mono'>1285d</td><td class='mono'>140</td><td class='mono'>$15.00 / $10.00 / $0.28</td></tr>
+<tr><td class='mono'>#11</td><td><a href='https://zzzl.ist/en/relay/nano-gpt-com/' target='_blank' rel='noopener' class='brand-link'>NanoGPT</a><div class='sub mono'>nano-gpt.com · Global</div></td><td><span class='badge mode-m1'>M1</span></td><td class='mono score'>90.1</td><td class='mono'>8.7/10</td><td class='mono'>1041d</td><td class='mono'>400</td><td class='mono'>$15.00 / $10.00 / $0.28</td></tr>
+<tr><td class='mono'>#12</td><td><a href='https://zzzl.ist/en/relay/new-12ai-org/' target='_blank' rel='noopener' class='brand-link'>12API</a><div class='sub mono'>new.12ai.org · CN-Direct</div></td><td><span class='badge mode-m1'>M1</span></td><td class='mono score'>90.0</td><td class='mono'>9.1/10</td><td class='mono'>3687d</td><td class='mono'>63</td><td class='mono'>$15.00 / $3.60 / $0.60</td></tr>
+<tr><td class='mono'>#13</td><td><a href='https://zzzl.ist/en/relay/electronhub-ai/' target='_blank' rel='noopener' class='brand-link'>Electron Hub</a><div class='sub mono'>electronhub.ai · Global</div></td><td><span class='badge mode-m1'>M1</span></td><td class='mono score'>89.9</td><td class='mono'>8.7/10</td><td class='mono'>945d</td><td class='mono'>400</td><td class='mono'>$14.00 / $9.00 / $0.25</td></tr>
+<tr><td class='mono'>#14</td><td><a href='https://zzzl.ist/en/relay/api-tokenrouter-com/' target='_blank' rel='noopener' class='brand-link'>TokenRouter</a><div class='sub mono'>api.tokenrouter.com · CN-Direct</div></td><td><span class='badge mode-m1'>M1</span></td><td class='mono score'>89.6</td><td class='mono'>8.9/10</td><td class='mono'>1873d</td><td class='mono'>151</td><td class='mono'>$25.00 / $1.20 / $0.30</td></tr>
+<tr><td class='mono'>#15</td><td><a href='https://zzzl.ist/en/relay/api-xgapi-top/' target='_blank' rel='noopener' class='brand-link'>OmniallAI</a><div class='sub mono'>api.xgapi.top · CN-Direct</div></td><td><span class='badge mode-m1'>M1</span></td><td class='mono score'>89.4</td><td class='mono'>8.9/10</td><td class='mono'>1600d</td><td class='mono'>234</td><td class='mono'>$37.50 / $0.30 / $0.09</td></tr>
+<tr><td class='mono'>#16</td><td><a href='https://zzzl.ist/en/relay/dapicloud-com/' target='_blank' rel='noopener' class='brand-link'>DAPI</a><div class='sub mono'>dapicloud.com · CN-Direct</div></td><td><span class='badge mode-m1'>M1</span></td><td class='mono score'>89.3</td><td class='mono'>8.9/10</td><td class='mono'>1916d</td><td class='mono'>111</td><td class='mono'>$17.50 / $10.50 / $0.31</td></tr>
+<tr><td class='mono'>#17</td><td><a href='https://zzzl.ist/en/relay/together-ai/' target='_blank' rel='noopener' class='brand-link'>Together AI</a><div class='sub mono'>together.ai · Global</div></td><td><span class='badge mode-m1'>M1</span></td><td class='mono score'>89.3</td><td class='mono'>9.0/10</td><td class='mono'>1645d</td><td class='mono'>180</td><td class='mono'>- / - / $0.30</td></tr>
+<tr><td class='mono'>#18</td><td><a href='https://zzzl.ist/en/relay/routeway-ai/' target='_blank' rel='noopener' class='brand-link'>Routeway AI</a><div class='sub mono'>routeway.ai · Global</div></td><td><span class='badge mode-m1'>M1</span></td><td class='mono score'>89.3</td><td class='mono'>8.7/10</td><td class='mono'>858d</td><td class='mono'>194</td><td class='mono'>$15.00 / $10.00 / $0.27</td></tr>
+<tr><td class='mono'>#19</td><td><a href='https://zzzl.ist/en/relay/deepinfra-com/' target='_blank' rel='noopener' class='brand-link'>DeepInfra</a><div class='sub mono'>deepinfra.com · Global</div></td><td><span class='badge mode-m1'>M1</span></td><td class='mono score'>89.2</td><td class='mono'>9.0/10</td><td class='mono'>1599d</td><td class='mono'>164</td><td class='mono'>- / - / $0.26</td></tr>
+<tr><td class='mono'>#20</td><td><a href='https://zzzl.ist/en/relay/api-zyai-online/' target='_blank' rel='noopener' class='brand-link'>Yun API</a><div class='sub mono'>api.zyai.online · CN-Direct</div></td><td><span class='badge mode-m1'>M1</span></td><td class='mono score'>89.0</td><td class='mono'>8.8/10</td><td class='mono'>1289d</td><td class='mono'>633</td><td class='mono'>$15.00 / $3.00 / $0.40</td></tr>
+<tr><td class='mono'>#21</td><td><a href='https://zzzl.ist/en/relay/api-xi-ai-cn/' target='_blank' rel='noopener' class='brand-link'>Xi-Api</a><div class='sub mono'>api.xi-ai.cn · CN-Direct</div></td><td><span class='badge mode-m1'>M1</span></td><td class='mono score'>89.0</td><td class='mono'>8.8/10</td><td class='mono'>1269d</td><td class='mono'>670</td><td class='mono'>$3.00 / $4.00 / $0.40</td></tr>
+<tr><td class='mono'>#22</td><td><a href='https://zzzl.ist/en/relay/featherless-ai/' target='_blank' rel='noopener' class='brand-link'>Featherless AI</a><div class='sub mono'>featherless.ai · Global</div></td><td><span class='badge mode-m1'>M1</span></td><td class='mono score'>89.0</td><td class='mono'>8.7/10</td><td class='mono'>983d</td><td class='mono'>2400</td><td class='mono'>- / - / $0.30</td></tr>
+<tr><td class='mono'>#23</td><td><a href='https://zzzl.ist/en/relay/voidai-app/' target='_blank' rel='noopener' class='brand-link'>VoidAI</a><div class='sub mono'>voidai.app · Global</div></td><td><span class='badge mode-m1'>M1</span></td><td class='mono score'>88.9</td><td class='mono'>8.7/10</td><td class='mono'>903d</td><td class='mono'>99</td><td class='mono'>$12.50 / $8.00 / -</td></tr>
+<tr><td class='mono'>#24</td><td><a href='https://zzzl.ist/en/relay/friendli-ai/' target='_blank' rel='noopener' class='brand-link'>FriendliAI</a><div class='sub mono'>friendli.ai · Global</div></td><td><span class='badge mode-m1'>M1</span></td><td class='mono score'>88.7</td><td class='mono'>9.1/10</td><td class='mono'>2060d</td><td class='mono'>68</td><td class='mono'>- / - / $0.30</td></tr>
+<tr><td class='mono'>#25</td><td><a href='https://zzzl.ist/en/relay/one-ooo-cool/' target='_blank' rel='noopener' class='brand-link'>ocoolAI</a><div class='sub mono'>one.ooo.cool · CN-Direct</div></td><td><span class='badge mode-m1'>M1</span></td><td class='mono score'>88.6</td><td class='mono'>8.8/10</td><td class='mono'>1095d</td><td class='mono'>609</td><td class='mono'>$7.50 / $7.50 / $0.30</td></tr>
+<tr><td class='mono'>#26</td><td><a href='https://zzzl.ist/en/relay/novita-ai/' target='_blank' rel='noopener' class='brand-link'>Novita AI</a><div class='sub mono'>novita.ai · Global</div></td><td><span class='badge mode-m1'>M1</span></td><td class='mono score'>88.5</td><td class='mono'>9.0/10</td><td class='mono'>1252d</td><td class='mono'>125</td><td class='mono'>- / - / $0.27</td></tr>
+<tr><td class='mono'>#27</td><td><a href='https://zzzl.ist/en/relay/moyuu-cc/' target='_blank' rel='noopener' class='brand-link'>Moyuu</a><div class='sub mono'>moyuu.cc · CN-Direct</div></td><td><span class='badge mode-m1'>M1</span></td><td class='mono score'>88.4</td><td class='mono'>8.8/10</td><td class='mono'>1533d</td><td class='mono'>62</td><td class='mono'>$1.25 / $22.50 / $0.15</td></tr>
+<tr><td class='mono'>#28</td><td><a href='https://zzzl.ist/en/relay/147ai-com/' target='_blank' rel='noopener' class='brand-link'>147 AI</a><div class='sub mono'>147ai.com · CN-Direct</div></td><td><span class='badge mode-m1'>M1</span></td><td class='mono score'>88.2</td><td class='mono'>9.1/10</td><td class='mono'>3758d</td><td class='mono'>185</td><td class='mono'>$15.00 / $0.96 / $2.40</td></tr>
+<tr><td class='mono'>#29</td><td><a href='https://zzzl.ist/en/relay/baseten-co/' target='_blank' rel='noopener' class='brand-link'>Baseten Model APIs</a><div class='sub mono'>baseten.co · Global</div></td><td><span class='badge mode-m1'>M1</span></td><td class='mono score'>88.2</td><td class='mono'>9.2/10</td><td class='mono'>2760d</td><td class='mono'>45</td><td class='mono'>- / - / $0.30</td></tr>
+<tr><td class='mono'>#30</td><td><a href='https://zzzl.ist/en/relay/fal-ai/' target='_blank' rel='noopener' class='brand-link'>fal.ai</a><div class='sub mono'>fal.ai · Global</div></td><td><span class='badge mode-m1'>M1</span></td><td class='mono score'>88.2</td><td class='mono'>9.1/10</td><td class='mono'>1959d</td><td class='mono'>280</td><td class='mono'>- / - / $0.35</td></tr>
+<tr><td class='mono'>#31</td><td><a href='https://zzzl.ist/en/relay/relaybases-com/' target='_blank' rel='noopener' class='brand-link'>RelayBases</a><div class='sub mono'>relaybases.com · CN-Direct</div></td><td><span class='badge mode-m1'>M1</span></td><td class='mono score'>88.1</td><td class='mono'>9.1/10</td><td class='mono'>3372d</td><td class='mono'>78</td><td class='mono'>$12.50 / $7.00 / $1.50</td></tr>
+<tr><td class='mono'>#32</td><td><a href='https://zzzl.ist/en/relay/fireworks-ai/' target='_blank' rel='noopener' class='brand-link'>Fireworks AI</a><div class='sub mono'>fireworks.ai · Global</div></td><td><span class='badge mode-m1'>M1</span></td><td class='mono score'>88.1</td><td class='mono'>9.0/10</td><td class='mono'>1531d</td><td class='mono'>140</td><td class='mono'>- / - / $0.28</td></tr>
+<tr><td class='mono'>#33</td><td><a href='https://zzzl.ist/en/relay/lambda-ai/' target='_blank' rel='noopener' class='brand-link'>Lambda Inference API</a><div class='sub mono'>lambda.ai · Global</div></td><td><span class='badge mode-m1'>M1</span></td><td class='mono score'>88.0</td><td class='mono'>9.2/10</td><td class='mono'>3627d</td><td class='mono'>24</td><td class='mono'>- / - / $0.28</td></tr>
+<tr><td class='mono'>#34</td><td><a href='https://zzzl.ist/en/relay/aimlapi-com/' target='_blank' rel='noopener' class='brand-link'>AI/ML API</a><div class='sub mono'>aimlapi.com · Global</div></td><td><span class='badge mode-m1'>M1</span></td><td class='mono score'>87.7</td><td class='mono'>8.9/10</td><td class='mono'>1127d</td><td class='mono'>250</td><td class='mono'>$19.50 / $13.00 / $0.45</td></tr>
+<tr><td class='mono'>#35</td><td><a href='https://zzzl.ist/en/relay/aiberm-com/' target='_blank' rel='noopener' class='brand-link'>Aiberm</a><div class='sub mono'>aiberm.com · CN-Direct</div></td><td><span class='badge mode-m1'>M1</span></td><td class='mono score'>87.7</td><td class='mono'>8.5/10</td><td class='mono'>759d</td><td class='mono'>143</td><td class='mono'>$18.40 / $1.43 / $0.21</td></tr>
+<tr><td class='mono'>#36</td><td><a href='https://zzzl.ist/en/relay/ai-bytonsec-com/' target='_blank' rel='noopener' class='brand-link'>91claude</a><div class='sub mono'>ai.bytonsec.com · CN-Direct</div></td><td><span class='badge mode-m1'>M1</span></td><td class='mono score'>87.6</td><td class='mono'>8.5/10</td><td class='mono'>653d</td><td class='mono'>668</td><td class='mono'>$7.50 / $22.50 / $0.06</td></tr>
+<tr><td class='mono'>#37</td><td><a href='https://zzzl.ist/en/relay/siliconflow-com/' target='_blank' rel='noopener' class='brand-link'>SiliconFlow Global</a><div class='sub mono'>siliconflow.com · Global</div></td><td><span class='badge mode-m1'>M1</span></td><td class='mono score'>87.5</td><td class='mono'>8.9/10</td><td class='mono'>1217d</td><td class='mono'>115</td><td class='mono'>- / - / $0.27</td></tr>
+<tr><td class='mono'>#38</td><td><a href='https://zzzl.ist/en/relay/hyperbolic-xyz/' target='_blank' rel='noopener' class='brand-link'>Hyperbolic</a><div class='sub mono'>hyperbolic.xyz · Global</div></td><td><span class='badge mode-m1'>M1</span></td><td class='mono score'>87.4</td><td class='mono'>8.9/10</td><td class='mono'>1207d</td><td class='mono'>48</td><td class='mono'>- / - / $0.25</td></tr>
+<tr><td class='mono'>#39</td><td><a href='https://zzzl.ist/en/relay/36niu-com/' target='_blank' rel='noopener' class='brand-link'>三头牛</a><div class='sub mono'>36niu.com · CN-Direct</div></td><td><span class='badge mode-m1'>M1</span></td><td class='mono score'>87.3</td><td class='mono'>9.1/10</td><td class='mono'>3512d</td><td class='mono'>37</td><td class='mono'>$1.50 / $27.00 / $0.03</td></tr>
+<tr><td class='mono'>#40</td><td><a href='https://zzzl.ist/en/relay/9m8m-com/' target='_blank' rel='noopener' class='brand-link'>智脑API平台</a><div class='sub mono'>9m8m.com · CN-Direct</div></td><td><span class='badge mode-m1'>M1</span></td><td class='mono score'>87.3</td><td class='mono'>8.9/10</td><td class='mono'>1680d</td><td class='mono'>43</td><td class='mono'>$2.50 / $7.50 / -</td></tr>
+<tr><td class='mono'>#41</td><td><a href='https://zzzl.ist/en/relay/nebius-com/' target='_blank' rel='noopener' class='brand-link'>Nebius AI Studio</a><div class='sub mono'>nebius.com · Global</div></td><td><span class='badge mode-m1'>M1</span></td><td class='mono score'>87.3</td><td class='mono'>9.0/10</td><td class='mono'>1436d</td><td class='mono'>64</td><td class='mono'>- / - / $0.27</td></tr>
+<tr><td class='mono'>#42</td><td><a href='https://zzzl.ist/en/relay/parasail-io/' target='_blank' rel='noopener' class='brand-link'>Parasail</a><div class='sub mono'>parasail.io · Global</div></td><td><span class='badge mode-m1'>M1</span></td><td class='mono score'>87.3</td><td class='mono'>8.7/10</td><td class='mono'>1025d</td><td class='mono'>75</td><td class='mono'>- / - / $0.24</td></tr>
+<tr><td class='mono'>#43</td><td><a href='https://zzzl.ist/en/relay/aifast-site/' target='_blank' rel='noopener' class='brand-link'>速擎智能API</a><div class='sub mono'>aifast.site · CN-Direct</div></td><td><span class='badge mode-m1'>M1</span></td><td class='mono score'>87.2</td><td class='mono'>8.4/10</td><td class='mono'>530d</td><td class='mono'>222</td><td class='mono'>$11.25 / $1.20 / $0.60</td></tr>
+<tr><td class='mono'>#44</td><td><a href='https://zzzl.ist/en/relay/api-new-bi/' target='_blank' rel='noopener' class='brand-link'>New.bi</a><div class='sub mono'>api.new.bi · CN-Direct</div></td><td><span class='badge mode-m1'>M1</span></td><td class='mono score'>87.1</td><td class='mono'>8.8/10</td><td class='mono'>1288d</td><td class='mono'>301</td><td class='mono'>$9.50 / $3.04 / $3.42</td></tr>
+<tr><td class='mono'>#45</td><td><a href='https://zzzl.ist/en/relay/kfcv50-link/' target='_blank' rel='noopener' class='brand-link'>KFC V50 API</a><div class='sub mono'>kfcv50.link · CN-Direct</div></td><td><span class='badge mode-m1'>M1</span></td><td class='mono score'>87.1</td><td class='mono'>8.8/10</td><td class='mono'>1253d</td><td class='mono'>1400</td><td class='mono'>$3.75 / $3.75 / $1.00</td></tr>
+<tr><td class='mono'>#46</td><td><a href='https://zzzl.ist/en/relay/chutes-ai/' target='_blank' rel='noopener' class='brand-link'>Chutes Serverless</a><div class='sub mono'>chutes.ai · Global</div></td><td><span class='badge mode-m1'>M1</span></td><td class='mono score'>87.1</td><td class='mono'>8.7/10</td><td class='mono'>832d</td><td class='mono'>85</td><td class='mono'>- / - / $0.18</td></tr>
+<tr><td class='mono'>#47</td><td><a href='https://zzzl.ist/en/relay/tiantianai-pro/' target='_blank' rel='noopener' class='brand-link'>TianTian API</a><div class='sub mono'>tiantianai.pro · CN-Direct</div></td><td><span class='badge mode-m1'>M1</span></td><td class='mono score'>87.1</td><td class='mono'>8.5/10</td><td class='mono'>721d</td><td class='mono'>70</td><td class='mono'>$18.75 / $22.50 / $0.02</td></tr>
+<tr><td class='mono'>#48</td><td><a href='https://zzzl.ist/en/relay/xiaoma-best/' target='_blank' rel='noopener' class='brand-link'>小马API</a><div class='sub mono'>xiaoma.best · CN-Direct</div></td><td><span class='badge mode-m1'>M1</span></td><td class='mono score'>87.0</td><td class='mono'>8.9/10</td><td class='mono'>2067d</td><td class='mono'>251</td><td class='mono'>$12.50 / $15.00 / $1.00</td></tr>
+<tr><td class='mono'>#49</td><td><a href='https://zzzl.ist/en/relay/cn-happyapi-org/' target='_blank' rel='noopener' class='brand-link'>Happy API</a><div class='sub mono'>cn.happyapi.org · CN-Direct</div></td><td><span class='badge mode-m1'>M1</span></td><td class='mono score'>87.0</td><td class='mono'>8.9/10</td><td class='mono'>2037d</td><td class='mono'>361</td><td class='mono'>$15.00 / $18.00 / $0.60</td></tr>
+<tr><td class='mono'>#50</td><td><a href='https://zzzl.ist/en/relay/open-cherryin-net/' target='_blank' rel='noopener' class='brand-link'>CherryIN</a><div class='sub mono'>open.cherryin.net · CN-Direct</div></td><td><span class='badge mode-m1'>M1</span></td><td class='mono score'>87.0</td><td class='mono'>8.4/10</td><td class='mono'>501d</td><td class='mono'>173</td><td class='mono'>$25.00 / $1.80 / $0.29</td></tr>
+<tr><td class='mono'>#51</td><td><a href='https://zzzl.ist/en/relay/crusoe-ai/' target='_blank' rel='noopener' class='brand-link'>Crusoe Cloud Inference</a><div class='sub mono'>crusoe.ai · Global</div></td><td><span class='badge mode-m1'>M1</span></td><td class='mono score'>86.9</td><td class='mono'>9.1/10</td><td class='mono'>2090d</td><td class='mono'>20</td><td class='mono'>- / - / $0.27</td></tr>
+<tr><td class='mono'>#52</td><td><a href='https://zzzl.ist/en/relay/vakv-cn/' target='_blank' rel='noopener' class='brand-link'>晴辰云川-API</a><div class='sub mono'>vakv.cn · CN-Direct</div></td><td><span class='badge mode-m1'>M1</span></td><td class='mono score'>86.9</td><td class='mono'>8.5/10</td><td class='mono'>639d</td><td class='mono'>189</td><td class='mono'>$4.50 / $10.80 / -</td></tr>
+<tr><td class='mono'>#53</td><td><a href='https://zzzl.ist/en/relay/elysiver-h-e-top/' target='_blank' rel='noopener' class='brand-link'>烁</a><div class='sub mono'>elysiver.h-e.top · CN-Direct</div></td><td><span class='badge mode-m1'>M1</span></td><td class='mono score'>86.8</td><td class='mono'>8.8/10</td><td class='mono'>1471d</td><td class='mono'>31</td><td class='mono'>- / - / $0.26</td></tr>
+<tr><td class='mono'>#54</td><td><a href='https://zzzl.ist/en/relay/api-aiskt-com/' target='_blank' rel='noopener' class='brand-link'>AiSKT API</a><div class='sub mono'>api.aiskt.com · CN-Direct</div></td><td><span class='badge mode-m1'>M1</span></td><td class='mono score'>86.8</td><td class='mono'>8.8/10</td><td class='mono'>1302d</td><td class='mono'>400</td><td class='mono'>$2.50 / $1.50 / $0.20</td></tr>
+<tr><td class='mono'>#55</td><td><a href='https://zzzl.ist/en/relay/hahacode-com/' target='_blank' rel='noopener' class='brand-link'>HaHa Code</a><div class='sub mono'>hahacode.com · CN-Direct</div></td><td><span class='badge mode-m1'>M1</span></td><td class='mono score'>86.7</td><td class='mono'>9.0/10</td><td class='mono'>2521d</td><td class='mono'>44</td><td class='mono'>$2.00 / $1.50 / -</td></tr>
+<tr><td class='mono'>#56</td><td><a href='https://zzzl.ist/en/relay/api-aigc-bar/' target='_blank' rel='noopener' class='brand-link'>AIGCBAR</a><div class='sub mono'>api.aigc.bar · CN-Direct</div></td><td><span class='badge mode-m1'>M1</span></td><td class='mono score'>86.7</td><td class='mono'>8.8/10</td><td class='mono'>1347d</td><td class='mono'>103</td><td class='mono'>$12.00 / $11.20 / $1.06</td></tr>
+<tr><td class='mono'>#57</td><td><a href='https://zzzl.ist/en/relay/jojocode-com/' target='_blank' rel='noopener' class='brand-link'>JOJO Code</a><div class='sub mono'>jojocode.com · CN-Direct</div></td><td><span class='badge mode-m1'>M1</span></td><td class='mono score'>86.6</td><td class='mono'>9.1/10</td><td class='mono'>3774d</td><td class='mono'>23</td><td class='mono'>$4.25 / $5.10 / -</td></tr>
+<tr><td class='mono'>#58</td><td><a href='https://zzzl.ist/en/relay/newapi-makelove-cloud/' target='_blank' rel='noopener' class='brand-link'>年华 API 中转站</a><div class='sub mono'>newapi.makelove.cloud · CN-Direct</div></td><td><span class='badge mode-m1'>M1</span></td><td class='mono score'>86.6</td><td class='mono'>9.0/10</td><td class='mono'>2555d</td><td class='mono'>89</td><td class='mono'>$1.25 / $1.50 / -</td></tr>
+<tr><td class='mono'>#59</td><td><a href='https://zzzl.ist/en/relay/inference-net/' target='_blank' rel='noopener' class='brand-link'>Inference.net</a><div class='sub mono'>inference.net · Global</div></td><td><span class='badge mode-m1'>M1</span></td><td class='mono score'>86.6</td><td class='mono'>8.7/10</td><td class='mono'>1066d</td><td class='mono'>74</td><td class='mono'>- / - / $0.22</td></tr>
+<tr><td class='mono'>#60</td><td><a href='https://zzzl.ist/en/relay/awanllm-com/' target='_blank' rel='noopener' class='brand-link'>Awan LLM</a><div class='sub mono'>awanllm.com · Global</div></td><td><span class='badge mode-m1'>M1</span></td><td class='mono score'>86.6</td><td class='mono'>8.7/10</td><td class='mono'>1037d</td><td class='mono'>34</td><td class='mono'>- / - / $0.30</td></tr>
+<tr><td class='mono'>#61</td><td><a href='https://zzzl.ist/en/relay/codez-zwenooo-link/' target='_blank' rel='noopener' class='brand-link'>CodeZ</a><div class='sub mono'>codez.zwenooo.link · CN-Direct</div></td><td><span class='badge mode-m1'>M1</span></td><td class='mono score'>86.6</td><td class='mono'>8.5/10</td><td class='mono'>717d</td><td class='mono'>50</td><td class='mono'>$6.25 / $0.15 / $0.50</td></tr>
+<tr><td class='mono'>#62</td><td><a href='https://zzzl.ist/en/relay/token-x-com/' target='_blank' rel='noopener' class='brand-link'>Token-X</a><div class='sub mono'>token-x.com · CN-Direct</div></td><td><span class='badge mode-m1'>M1</span></td><td class='mono score'>86.5</td><td class='mono'>9.1/10</td><td class='mono'>3766d</td><td class='mono'>19</td><td class='mono'>$4.50 / $1.50 / -</td></tr>
+<tr><td class='mono'>#63</td><td><a href='https://zzzl.ist/en/relay/api-132999-xyz/' target='_blank' rel='noopener' class='brand-link'>加菲猫-API</a><div class='sub mono'>api.132999.xyz · CN-Direct</div></td><td><span class='badge mode-m1'>M1</span></td><td class='mono score'>86.5</td><td class='mono'>8.8/10</td><td class='mono'>1231d</td><td class='mono'>116</td><td class='mono'>$15.00 / $10.00 / $4.00</td></tr>
+<tr><td class='mono'>#64</td><td><a href='https://zzzl.ist/en/relay/once-novai-su/' target='_blank' rel='noopener' class='brand-link'>Nova AI</a><div class='sub mono'>once.novai.su · CN-Direct</div></td><td><span class='badge mode-m1'>M1</span></td><td class='mono score'>86.5</td><td class='mono'>8.3/10</td><td class='mono'>447d</td><td class='mono'>108</td><td class='mono'>$7.50 / $4.50 / $0.21</td></tr>
+<tr><td class='mono'>#65</td><td><a href='https://zzzl.ist/en/relay/arliai-com/' target='_blank' rel='noopener' class='brand-link'>Arli AI</a><div class='sub mono'>arliai.com · Global</div></td><td><span class='badge mode-m1'>M1</span></td><td class='mono score'>86.4</td><td class='mono'>8.7/10</td><td class='mono'>990d</td><td class='mono'>52</td><td class='mono'>- / - / $0.32</td></tr>
+<tr><td class='mono'>#66</td><td><a href='https://zzzl.ist/en/relay/bf16-ai/' target='_blank' rel='noopener' class='brand-link'>BF16 Uncensored Cloud</a><div class='sub mono'>bf16.ai · Global</div></td><td><span class='badge mode-m1'>M1</span></td><td class='mono score'>86.4</td><td class='mono'>8.7/10</td><td class='mono'>811d</td><td class='mono'>42</td><td class='mono'>- / - / $0.25</td></tr>
+<tr><td class='mono'>#67</td><td><a href='https://zzzl.ist/en/relay/newapi-gancmcs-top/' target='_blank' rel='noopener' class='brand-link'>秋叶中转站</a><div class='sub mono'>newapi.gancmcs.top · CN-Direct</div></td><td><span class='badge mode-m1'>M1</span></td><td class='mono score'>86.4</td><td class='mono'>8.5/10</td><td class='mono'>679d</td><td class='mono'>107</td><td class='mono'>- / $9.00 / $0.06</td></tr>
+<tr><td class='mono'>#68</td><td><a href='https://zzzl.ist/en/relay/api-xpluse-plus/' target='_blank' rel='noopener' class='brand-link'>诺玛AI</a><div class='sub mono'>api.xpluse.plus · CN-Direct</div></td><td><span class='badge mode-m1'>M1</span></td><td class='mono score'>86.4</td><td class='mono'>8.3/10</td><td class='mono'>417d</td><td class='mono'>102</td><td class='mono'>$4.20 / $5.60 / $0.04</td></tr>
+<tr><td class='mono'>#69</td><td><a href='https://zzzl.ist/en/relay/new-hahajimi-top/' target='_blank' rel='noopener' class='brand-link'>hahajimi</a><div class='sub mono'>new.hahajimi.top · CN-Direct</div></td><td><span class='badge mode-m1'>M1</span></td><td class='mono score'>86.4</td><td class='mono'>8.3/10</td><td class='mono'>380d</td><td class='mono'>121</td><td class='mono'>- / - / -</td></tr>
+<tr><td class='mono'>#70</td><td><a href='https://zzzl.ist/en/relay/ai-api-loft-games/' target='_blank' rel='noopener' class='brand-link'>Loft AI API</a><div class='sub mono'>ai-api.loft.games · CN-Direct</div></td><td><span class='badge mode-m1'>M1</span></td><td class='mono score'>86.2</td><td class='mono'>9.0/10</td><td class='mono'>2401d</td><td class='mono'>71</td><td class='mono'>$2.00 / $0.13 / $0.11</td></tr>
+<tr><td class='mono'>#71</td><td><a href='https://zzzl.ist/en/relay/s-lconai-com/' target='_blank' rel='noopener' class='brand-link'>智创聚合API</a><div class='sub mono'>s.lconai.com · CN-Direct</div></td><td><span class='badge mode-m1'>M1</span></td><td class='mono score'>86.2</td><td class='mono'>8.8/10</td><td class='mono'>1267d</td><td class='mono'>526</td><td class='mono'>$22.50 / $4.20 / $0.60</td></tr>
+<tr><td class='mono'>#72</td><td><a href='https://zzzl.ist/en/relay/ai-kisekiremi-moe/' target='_blank' rel='noopener' class='brand-link'>AI Rocket - ai.kisekiremi.moe</a><div class='sub mono'>ai.kisekiremi.moe · CN-Direct</div></td><td><span class='badge mode-m1'>M1</span></td><td class='mono score'>86.1</td><td class='mono'>9.0/10</td><td class='mono'>2449d</td><td class='mono'>13</td><td class='mono'>$3.40 / $4.16 / -</td></tr>
+<tr><td class='mono'>#73</td><td><a href='https://zzzl.ist/en/relay/api-v3-cm/' target='_blank' rel='noopener' class='brand-link'>V-API</a><div class='sub mono'>api.v3.cm · CN-Direct</div></td><td><span class='badge mode-m1'>M1</span></td><td class='mono score'>86.1</td><td class='mono'>9.0/10</td><td class='mono'>2196d</td><td class='mono'>562</td><td class='mono'>$4.50 / $0.60 / $0.30</td></tr>
+<tr><td class='mono'>#74</td><td><a href='https://zzzl.ist/en/relay/api-hubagi-ai/' target='_blank' rel='noopener' class='brand-link'>HubAgi</a><div class='sub mono'>api.hubagi.ai · CN-Direct</div></td><td><span class='badge mode-m1'>M1</span></td><td class='mono score'>86.1</td><td class='mono'>8.4/10</td><td class='mono'>472d</td><td class='mono'>69</td><td class='mono'>$2.25 / $2.25 / $0.23</td></tr>
+<tr><td class='mono'>#75</td><td><a href='https://zzzl.ist/en/relay/zen-ai-top/' target='_blank' rel='noopener' class='brand-link'>ZEN-AI</a><div class='sub mono'>zen-ai.top · CN-Direct</div></td><td><span class='badge mode-m1'>M1</span></td><td class='mono score'>86.0</td><td class='mono'>8.8/10</td><td class='mono'>1151d</td><td class='mono'>653</td><td class='mono'>$7.50 / $90.00 / $0.60</td></tr>
+<tr><td class='mono'>#76</td><td><a href='https://zzzl.ist/en/relay/ai-burncloud-com/' target='_blank' rel='noopener' class='brand-link'>BurnCloud AI API</a><div class='sub mono'>ai.burncloud.com · CN-Direct</div></td><td><span class='badge mode-m1'>M1</span></td><td class='mono score'>86.0</td><td class='mono'>8.5/10</td><td class='mono'>885d</td><td class='mono'>423</td><td class='mono'>$4.20 / $0.11 / $0.84</td></tr>
+<tr><td class='mono'>#77</td><td><a href='https://zzzl.ist/en/relay/api-kbq-de5-net/' target='_blank' rel='noopener' class='brand-link'>空悲切 API</a><div class='sub mono'>api.kbq.de5.net · CN-Direct</div></td><td><span class='badge mode-m1'>M1</span></td><td class='mono score'>85.9</td><td class='mono'>8.3/10</td><td class='mono'>373d</td><td class='mono'>213</td><td class='mono'>$3.00 / $2.40 / $0.28</td></tr>
+<tr><td class='mono'>#78</td><td><a href='https://zzzl.ist/en/relay/api-lingyaai-cn/' target='_blank' rel='noopener' class='brand-link'>灵芽API</a><div class='sub mono'>api.lingyaai.cn · CN-Direct</div></td><td><span class='badge mode-m1'>M1</span></td><td class='mono score'>85.8</td><td class='mono'>8.8/10</td><td class='mono'>1157d</td><td class='mono'>77</td><td class='mono'>- / - / $0.25</td></tr>
+<tr><td class='mono'>#79</td><td><a href='https://zzzl.ist/en/relay/api-guaiyun-cc/' target='_blank' rel='noopener' class='brand-link'>怪云 API</a><div class='sub mono'>api.guaiyun.cc · CN-Direct</div></td><td><span class='badge mode-m1'>M1</span></td><td class='mono score'>85.7</td><td class='mono'>8.9/10</td><td class='mono'>2013d</td><td class='mono'>118</td><td class='mono'>$1.50 / $1.40 / -</td></tr>
+<tr><td class='mono'>#80</td><td><a href='https://zzzl.ist/en/relay/api1-zhiyunai168-com/' target='_blank' rel='noopener' class='brand-link'>智云API</a><div class='sub mono'>api1.zhiyunai168.com · CN-Direct</div></td><td><span class='badge mode-m1'>M1</span></td><td class='mono score'>85.7</td><td class='mono'>8.8/10</td><td class='mono'>1100d</td><td class='mono'>164</td><td class='mono'>$25.00 / $14.00 / -</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <p>MIT Licensed · Open-Source Code & Dataset: <a href="https://github.com/adsorgcn/zzzlist" target="_blank" rel="noopener">github.com/adsorgcn/zzzlist</a> · Live Bilingual Platform: <a href="https://zzzl.ist/" target="_blank" rel="noopener">zzzl.ist</a> / <a href="https://zzzl.ist/en/" target="_blank" rel="noopener">zzzl.ist/en/</a> · Judgment Layer: <a href="https://ilang.ai" target="_blank" rel="noopener">iLang Protocol (10.5281/zenodo.21821452)</a></p>
+    </div>
+  </footer>
+
+  <script>
+    (function() {
+      var qsIn = document.getElementById('qs-in');
+      var bidIn = document.getElementById('bid-in');
+      var qsVal = document.getElementById('qs-val');
+      var bidVal = document.getElementById('bid-val');
+      var out = document.getElementById('sim-out');
+      var isZh = false;
+      function upd() {
+        var qs = parseFloat(qsIn.value);
+        var bid = parseFloat(bidIn.value);
+        qsVal.textContent = qs.toFixed(1);
+        bidVal.textContent = bid.toFixed(2);
+        var adRank = bid * qs;
+        var minTop = Math.max(1.0, 15.0 / qs);
+        var minBot = Math.max(1.0, 6.0 / qs);
+        var zone = adRank >= 15.0 ? (isZh ? '列表顶部黄金赞助区 (Top #1~#4)' : 'Top Sponsored Zone (#1..#4 above list)')
+                 : (adRank >= 6.0 ? (isZh ? '列表底部赞助区 (Bottom #5~#7)' : 'Bottom Sponsored Zone (#5..#7 below list)')
+                 : (isZh ? '未达保留门槛 (需提高日出价或质量分)' : 'Below Reserve (raise daily bid or QS)'));
+        out.innerHTML = 'AdRank = <strong>' + adRank.toFixed(2) + '</strong> -> ' + zone +
+          '<br>' + (isZh ? '进顶部 4 席最低日租: ' : 'Top-4 Min Daily: ') + '<strong>$' + minTop.toFixed(2) + '/d</strong> · ' +
+          (isZh ? '进底部 3 席最低日租: ' : 'Bottom-3 Min Daily: ') + '<strong>$' + minBot.toFixed(2) + '/d</strong>';
+      }
+      qsIn.addEventListener('input', upd);
+      bidIn.addEventListener('input', upd);
+      upd();
+    })();
+  </script>
+</body>
+</html>
